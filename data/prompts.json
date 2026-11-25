@@ -1,6 +1,6 @@
 {
   "slug": "gpt-image-2-6",
-  "synced_at": "2026-11-18T21:04:36.360Z",
+  "synced_at": "2026-11-25T05:02:48.959Z",
   "sources": [
     {
       "key": "x-direct",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": {
-    "portrait": 39,
-    "other": 40,
+    "portrait": 55,
+    "other": 54,
     "ad-creative": 1,
     "character": 12,
     "ui": 1,
@@ -3711,6 +3711,1215 @@
         "note": {
           "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
           "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2122910229214167504-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create an exceptionally beautiful fine-art architectural photograph featuring LANDMARK / BUILDING / CITY, COUNTRY.\n\n1. Architectural composition\n\nFeature striking white geometric architecture with clean cubic forms, sharp edges and sculptural volumes.\nIncorporate asymmetrical walls, recessed windows, rectangular openings and minimal architectural details.\nUse overlapping structures to create interesting depth and perspective.\nHighlight the contrast between solid architectural forms and open sky.\nPreserve the distinctive identity of the chosen landmark.\n\n2. Colour and atmosphere\n\nBrilliant Mediterranean cobalt-blue sky.\nPure white and soft ivory architectural surfaces.\nSubtle cool grey shadows.\nNatural sunlight creating beautiful tonal transitions.\nA restrained palette with no unnecessary colours.\n\n3. Photography style\n\nHigh-end architectural fine-art photography.\nMinimalist editorial composition.\nStrong geometric lines and negative space.\nCrisp details and realistic plaster textures.\nBeautiful natural daylight.\nSlightly dreamy yet photorealistic atmosphere.\nSophisticated contemporary art-gallery aesthetic.\n\n4. Composition\n\nPortrait 4:5 format.\nArchitectural structure occupying the right and lower portions.\nLarge uninterrupted blue sky providing negative space.\nInteresting close-up perspective, slightly looking upwards.\nNo people, cars, flowers or unnecessary decorations.\n\nOverall aesthetic: Mediterranean modernism meets contemporary fine-art photography. Timeless, serene, elegant, minimal and visually captivating.",
+      "images": [
+        "/lab/media/prompts/blobs/10e445b01eb5a375109eefda72e2c03a48d55c58a182f200692d4c8e67166888.jpg",
+        "/lab/media/prompts/blobs/83b09fba3365f4872829674b736e68f7f40ceaa8cb26a1d6d91be4c09c8edaee.jpg",
+        "/lab/media/prompts/blobs/887093f4c4693fda0f0801dce1c17a028dabdef82ec291b6f61f924abaa50ea4.jpg",
+        "/lab/media/prompts/blobs/9d8876acd1959d0c1b56e9a40cbf10a2add3496dad20a17f5136389958bfa05b.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2122910229214167504",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2122910229214167504",
+        "published_at": "Wed Nov 18 04:30:15 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a5215ca3b8ef806a9b10249adae95894052302a428cf36b2dba003fb6b5c6431",
+        "run_id": "812266d6-67ab-4a3d-a1ad-196e80fb7bbe",
+        "raw_sha256": "5e7c02f7da0c220edc67dd28f50a50892d21962da9f176f38f360229aefc6668",
+        "result_media_ids": [
+          "2122910217335881728",
+          "2122910217222639616",
+          "2122910217390440448",
+          "2122910219298840576"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123104862523306337-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "GRAND THEFT AUTO VI CHARACTER TRANSFORMATION | CINEMATIC GAME LOADING SCREEN\n\nTransform the person in the uploaded photograph into a highly detailed, visually striking character illustration inspired by the official Grand Theft Auto VI promotional artwork and its distinctive visual aesthetic. Reimagine the person as if they were an actual character living inside the GTA VI universe, with authentic illustrated textures, bold outlines, expressive details, vibrant colors, and polished video-game promotional artwork.\n\nCHARACTER TRANSFORMATION & IDENTITY\n\nPreserve the person's recognizable identity, facial structure, hairstyle, skin tone, expression, and defining physical features while naturally adapting their appearance into the GTA-inspired illustrated art style. Maintain the original person's overall appearance, but allow creative freedom in styling, clothing details, accessories, and character presentation where appropriate. The character should feel like an authentic protagonist from an open-world crime-action game rather than a generic cartoon illustration.\n\nENVIRONMENT & BACKGROUND\n\nCreate an immersive Vice City-inspired environment that complements the character. Use atmospheric sunset skies, tropical palm trees, stylish architecture, urban landscapes, coastal scenery, neon accents, or other cinematic surroundings that suit the subject. Introduce dramatic lighting, rich pink, purple, orange, and warm golden tones, detailed environmental elements, and the unmistakable atmosphere of a modern open-world game.\n\nGTA VI GRAPHIC ELEMENTS\n\nIntegrate a prominent Grand Theft Auto VI logo near the upper-right corner, styled like official game promotional artwork. Include authentic-looking graphic elements and a cinematic loading-screen aesthetic. Near the bottom of the composition, incorporate a subtle loading indicator with the text \"LOADING...\" and a sleek horizontal progress bar with a vibrant pink or purple gradient.\n\nORIGINAL PHOTO — PICTURE-IN-PICTURE INSET\n\nPlace the untouched original uploaded photograph inside a small rectangular picture-in-picture frame positioned in the bottom-right area of the main artwork. Give the inset a clean, slightly thick white border, softly rounded corners, and a subtle shadow for a raised photographic appearance. The original image must remain completely photographic and unedited, preserving its actual colors, appearance, and composition. Keep the inset clearly visible without obstructing the main character.\n\nFINAL COMPOSITION & QUALITY\n\nThe transformed character and cinematic environment should occupy the entire canvas, with the original photograph appearing as a smaller reference window integrated naturally into the artwork. Maintain professional composition, accurate proportions, crisp illustration details, rich color grading, and a cohesive visual identity. The result should resemble a premium GTA VI character reveal or official game loading-screen poster.\n\nVertical 4:5 composition, high resolution, sharp details, polished cinematic game artwork.",
+      "images": [
+        "/lab/media/prompts/blobs/b97feb756e1e00016647e6a1103b856e54e0c07b17bcfc65c3fafecc5721f538.jpg",
+        "/lab/media/prompts/blobs/f6fc71ea4f51caf1a25ce2b3a94cc10140b7f6db62e583eee6205cbc947be526.jpg",
+        "/lab/media/prompts/blobs/e705ff0147e2e6437e9e9aaac1e15ad4687dd0cd754ef0fdbd18c5278cf0cc2c.jpg",
+        "/lab/media/prompts/blobs/0aa21ef722fc2d18d174eb051ed1804f9b2aac4ed1a6586d2ef2a87f14b01044.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2123104862523306337",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123104862523306337",
+        "published_at": "Wed Nov 18 17:23:39 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "b1b1196c11d63035270158f302261ef692bd612c50118f738f270721fc3a3da5",
+        "run_id": "0e2c141c-470a-4388-ac60-7dfbdb242abf",
+        "raw_sha256": "5f68c0a64b3f4e2bb53eb66ac67ed24e8420bffd8b0dc899aa040631a4828e19",
+        "result_media_ids": [
+          "2123104813315686400",
+          "2123104825575690241",
+          "2123104837080592384",
+          "2123104849265086464"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2123237348729397709-body-prompt",
+      "title": "Image prompt by @WanderingC76",
+      "title_zh": "@WanderingC76 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Prompt\nCreate a single vertical 4:5 fashion editorial photograph for the print edition of an arts and culture magazine. A fictional 28-year-old woman is seated sideways on a broad windowsill in a fully opaque, elegant charcoal satin midi dress, with a high neckline and sleeveless cut. One knee is bent on the sill beneath the skirt, and her left hand rests on the sill behind her. In rear three-quarter view, she turns to meet the lens over her shoulder with the hint of a smile. Position the figure in the lower right two-thirds of the frame and reserve a quiet patch of softly lit plaster wall at upper left for a headline to be placed in layout. Narrow bands of warm evening sunlight from half-open blinds fall across the plaster, the shoulder of the dress and the sill. Photorealistic 35 mm portrait, natural skin texture, subtle grain, warm midtones, rich detailed shadows. Graceful full seated pose, magazine-quality composition. No lettering, logos, or watermark.",
+      "images": [
+        "/lab/media/prompts/blobs/adae4404b1ea4a47bbd5dc87c88cdf9bc9c01a858f7d2961b42718623dfe954b.jpg"
+      ],
+      "author": "WanderingC76",
+      "source_url": "https://x.com/WanderingC76/status/2123237348729397709",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123237348729397709",
+        "published_at": "Thu Nov 19 02:10:06 +0000 2026",
+        "prompt_source": "self-thread",
+        "model_claim": "Created with GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "self-thread-single-v3",
+        "source_text_sha256": "2b3c4c773ffa3195744f832ea0803a19af3eeeacc086be281b09dda54616e4b9",
+        "run_id": "2830646b-ec6a-4ac5-9037-97fcdf428c3d",
+        "raw_sha256": "4ad1c0d1f1f9bf21dfd16812f3947387aa479aa28dc2c65aa2cf511249fe5021",
+        "result_media_ids": [
+          "2123236832985182209"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123483824868954239-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "GTA VI | PERSONALIZED PLAYABLE CHARACTER POSTER\n\nTransform the person in the uploaded reference photo into a stunning, ultra-detailed Grand Theft Auto VI-inspired character poster, designed like an official Vice City character introduction screen.\n\nPreserve the person's recognizable facial identity, hairstyle, skin tone and natural features while adapting their appearance into GTA VI's signature illustrated, semi-realistic promotional artwork style.\n\nSCENE & BACKGROUND: Place the character in a vibrant Vice City-inspired tropical environment featuring a beautiful sunset, palm trees, luxury cars, waterfront views, modern skyscrapers and subtle cinematic details.\n\nCHARACTER DESIGN: Give the person a stylish outfit that suits their personality, with a confident natural pose and expressive attitude. Use rich colors, dramatic lighting, detailed textures and polished Rockstar-inspired artwork aesthetics.\n\nPOSTER LAYOUT:\n\n- Top corner: Bold Grand Theft Auto VI-inspired logo.\n- Opposite corner: Character's name in elegant neon-pink typography.\n- Side panel: PLAYABLE CHARACTER with customizable details:\n  - Age\n  - From\n  - Role\n  - Skills with visual progress bars (Driving, Shooting, Stealth, Charisma and other suitable abilities).\n- Bottom corner: A short, stylish character quote in neon handwritten typography.\n- Include a small gaming-inspired emblem near the bottom.\n\nIMPORTANT: Automatically personalize the character name, profile, role, outfit and quote based on the uploaded person wherever appropriate. Keep all text clean, correctly spelled and readable.\n\nFINAL STYLE: Premium GTA VI promotional poster, cinematic Vice City atmosphere, vibrant pink and purple sunset palette, sophisticated character illustration, crisp details, balanced composition and professional graphic design.\n\nFORMAT: 4:5 vertical poster, high resolution, no watermark.",
+      "images": [
+        "/lab/media/prompts/blobs/1b4e02958ccef2a88b28578d7118b0bda8ebb1658cc8f1ffbb5264e6226c741b.jpg",
+        "/lab/media/prompts/blobs/46427195bdfd3712c7f15dba310c6f1b12385067165e33e046b438e9cb3889b3.jpg",
+        "/lab/media/prompts/blobs/5fe37650c9ec95405527df378f384b73a5c404e0065d0c272c041adedffea6e1.jpg",
+        "/lab/media/prompts/blobs/d188e83568fb5600d441fd045314f7976a642e18b35671139a359df928e66ce4.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2123483824868954239",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123483824868954239",
+        "published_at": "Thu Nov 19 18:29:30 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "0bbd1960338093649fa574412ccbd75823a870b0ac2594947449e1701c8c132f",
+        "run_id": "3c336d45-6f81-449e-873d-1502d6b44fbc",
+        "raw_sha256": "ccc90b958a54b86e964802fb2e0b0cba6b26582d82242f36e4078e13b375ed56",
+        "result_media_ids": [
+          "2123483782967947264",
+          "2123483793801826304",
+          "2123483804425936896",
+          "2123483815180136448"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2123635139473199611-body-prompt",
+      "title": "Image prompt by @johnAGI168",
+      "title_zh": "@johnAGI168 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A cinematic fashion still photograph captured on a 35mm motion picture camera — an intimate medium portrait of an extraordinarily stunning, movie-star-caliber young woman in a deep crimson bustier dress, standing against a cool slate-gray staircase at night, framed vertically from the waist up in a sultry, breathtaking, and emotionally intense mood.\n\nShe possesses top-tier aristocratic bone structure with a razor-sharp V-line jaw, slender swan neck, deeply sculpted collarbones, and fair porcelain skin flushed with a vivid, feverish pink blush across her cheeks and the bridge of her nose. Her elongated, seductive cat-like almond eyes feature ruby-amber irises and heavy, drowsy eyelids looking forward in a breathless half-lidded gaze, paired with plump, glossy cherry-red lips parted slightly to reveal a glimpse of white upper teeth. Her voluminous strawberry-blonde hair flows in soft messy waves, with a single delicate curtain strand draping down between her eyes to the bridge of her nose.\n\nShe wears a tailored deep crimson wine-red sweetheart bustier slip dress crafted from rich matte stretch silk, supported by gossamer-thin spaghetti straps, featuring structured boning lines and delicate micro-ruching that accentuate her curvaceous, sculpted silhouette.\n\nThe setting is a minimalist, dimly lit architectural hallway in cool slate-blue tones, creating a stark, dramatic color contrast with her warm golden hair and crimson dress. Soft cinematic top-lighting sculpts her facial planes and shoulders, while floating golden dust particles catch the light like shimmering bokeh in the air.\n\nCaptured on an 85mm prime lens at f/1.6 for intense subject separation. Real human skin with fine visible pores, soft peach fuzz along the jawline, realistic biological subsurface scattering, detailed flying hair strands, and fine 35mm film grain. Balanced highlight roll-off and velvety shadow tones — photographed on real film, never CGI, never plastic, never 3D render.",
+      "images": [
+        "/lab/media/prompts/blobs/dded1858f69e393d764534d60c8a13bd0b8caed7eed93c85220d89448c2d367c.jpg"
+      ],
+      "author": "johnAGI168",
+      "source_url": "https://x.com/johnAGI168/status/2123635139473199611",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123635139473199611",
+        "published_at": "Fri Nov 20 04:30:47 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "ChatGPT Images 2.6  📷 prompt 👇",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a80b61fc459dd25851b3d9c8cd1e787a3c0f51218665f556d7f39ce5a5ed88ce",
+        "run_id": "be1027f3-2922-4f38-968f-2b727d755044",
+        "raw_sha256": "b31e497c4937bd52e57d631baa8035569ace27c9c0460e303319b41436545b13",
+        "result_media_ids": [
+          "2123635088202117120"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123816138735804606-body-prompt",
+      "title": "Image prompt by @johnAGI168",
+      "title_zh": "@johnAGI168 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.\n\nFramed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.\n\nHis textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.\n\nHe wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.\n\nThe setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.\n\nCaptured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.",
+      "images": [
+        "/lab/media/prompts/blobs/ca9a76dce73e873afbe1e0226156c20cd2241715a466972ef915a303a7315319.jpg"
+      ],
+      "author": "johnAGI168",
+      "source_url": "https://x.com/johnAGI168/status/2123816138735804606",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123816138735804606",
+        "published_at": "Fri Nov 20 16:30:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "ChatGPT Images 2.6  prompt 👇",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "1dc05ff429f2778085565f7de470d55f045556a86e2daa4f731cc013a1b3b8d1",
+        "run_id": "9f48584c-92e0-4ed2-8e78-5e33fc0b9332",
+        "raw_sha256": "586fbe26afd318cd35cfc93c5f95f73e252bfb184fabb3530f4255b050ae6fe1",
+        "result_media_ids": [
+          "2123801060305174528"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123819465796206817-body-prompt",
+      "videos": [
+        "/lab/media/prompts/blobs/6d8df70ba2d5789332e8576b08c0e0d6cf8929df3a4fb261049aae32af6e09ca.mp4"
+      ],
+      "title": "Image prompt by @churvikv",
+      "title_zh": "@churvikv 分享的图片提示词",
+      "category": "other",
+      "prompt": "High-contrast black-and-white conceptual artwork, tall 9:16 vertical composition, mixed-media graphic style. Full bleed edge to edge, no frame, no border, no lettering.\nBACKGROUND: a rich matte black surface with a fine pebbled leather grain and subtle diagonal texture, deepening to pure black at the corners and edges.\nFINGERPRINT: one enormous white fingerprint fills the frame as the dominant graphic element, its outline a wide oval, slightly tapering toward the top. It is drawn not as solid lines but as hundreds of broken dashed strokes and short parallel bars with softly rounded ends, hand-painted with slight thickness variation, some strokes irregular and chipped. The ridges sweep in long concentric arches and whorls, curving up over the crown and down both sides, with a dense tight cluster of concentric rings in the centre.\nTUNNEL: dead centre, the fingerprint ridges part to form a glowing opening — a soft luminous white corridor receding into the distance, its walls a smooth radiant gradient of blurred white and pale grey, brightest at the far end, dissolving into a bright misty haze that halos the centre of the print.\nZEBRA: inside that opening walks a single zebra, seen from directly behind, moving away from the viewer toward the light. Its body is compact and symmetrical, coat a crisp pattern of black and white vertical stripes, a dark mane standing up in a short brush between two rounded ears, a long thin tail hanging straight down the middle of its back, hindquarters rounded and hind hooves faintly visible in the haze. Its silhouette is sharp and dark against the glowing tunnel, its stripes echoing the ridges of the fingerprint around it.\nLIGHT: soft white backlight pouring out from the tunnel mouth onto the zebra, rim-lighting its ears and flanks, a gentle glow bleeding into the surrounding ridges.\nPALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, minimalist, surreal.",
+      "images": [
+        "/lab/media/prompts/blobs/6bdcfb65ba19f1e78fcffa513e1e2acd21aaa023b6400b6e8e5855d924034eef.jpg",
+        "/lab/media/prompts/blobs/e822178d763c26e4347a5d06556e73edfe719dc2bcfba1c85a984f7d26fec3ee.jpg",
+        "/lab/media/prompts/blobs/e0b6387e1bfc241b6e1ba373c5b0286ee31a007f3faa57d39053263bef93e96b.jpg"
+      ],
+      "author": "churvikv",
+      "source_url": "https://x.com/churvikv/status/2123819465796206817",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123819465796206817",
+        "published_at": "Fri Nov 20 16:43:13 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Model: GPT Image 2.6 Sunburst",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "de2ea5e6d7bf8afd05aa2168f8158ea9741772edc3450d193c6d0f4645b78853",
+        "run_id": "ff63d989-395b-4b42-ad16-94e65de413ac",
+        "raw_sha256": "42156e4f1e289c8d078b218fac2ef4fb9e51b39dd1a8cf9b2ff8c6307275fa6c",
+        "result_media_ids": [
+          "2123819373848584192",
+          "2123819414344593408",
+          "2123819425686065152"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123829307579785405-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "GTA VI | BOLD VICE CITY CHARACTER POSTER\n\nTransform the person in the uploaded reference photograph into a stunning Grand Theft Auto VI-inspired character poster, capturing the bold, glamorous, rebellious atmosphere of Vice City and the iconic Rockstar promotional artwork aesthetic.\n\n1. SUBJECT & IDENTITY\n\nPreserve the person's exact facial identity, facial structure, eyes, nose, lips, hairstyle, skin tone, and recognizable features. Maintain natural proportions and realistic anatomy. The person must remain immediately recognizable.\n\n2. EXPRESSION & ATTITUDE\n\nGive the subject a bold, fearless, confident personality.\n\n- Intense, captivating eye contact with the camera.\n- Slightly raised chin and a powerful expression.\n- Effortless charisma with a hint of rebellious attitude.\n- No innocent smiles, shy expressions, or overly cute poses.\n\n3. FASHION & POSE\n\nChoose stylish, luxury Miami-inspired clothing such as a premium open-collar shirt, elegant summer outfit, or fashionable streetwear. Add subtle statement accessories where appropriate. Use a confident, natural pose with slightly angled shoulders, expressive body language, and naturally flowing hair.\n\n4. VICE CITY ENVIRONMENT\n\nCreate a vibrant Miami-inspired nighttime or sunset background featuring:\n\n- Tropical palm trees and illuminated skyscrapers.\n- A spectacular pink, purple, and orange sunset.\n- Neon-lit streets and glowing Vice City signs.\n- Luxury sports cars with glossy reflections.\n- A helicopter flying across the skyline.\n- A glamorous tropical nightlife atmosphere.\n\n5. ART STYLE & LIGHTING\n\nUse a premium GTA VI-inspired digital illustration style, combining stylized realism with highly detailed painterly rendering. Add dramatic magenta and purple lighting, warm sunset highlights, deep cinematic shadows, realistic skin textures, and beautiful reflections.\n\nThe artwork should resemble high-end video-game promotional art, not generic anime or an ordinary photograph with a filter.\n\n6. GTA VI POSTER DESIGN\n\nIntegrate prominent GRAND THEFT AUTO VI typography:\n\n- Recognizable stacked GTA-style lettering.\n- Large VI with a vibrant pink-purple gradient.\n- Bold white lettering with dark outlines.\n- Small Rockstar-inspired yellow star emblem.\n- Keep typography sharp, balanced, and away from the subject's face.\n\n7. FINAL OUTPUT\n\n- Portrait 4:5 aspect ratio.\n- Ultra-detailed, high-resolution artwork.\n- Bold cinematic composition.\n- Vibrant Vice City color palette.\n- Realistic facial identity and anatomy.\n- No watermarks, random text, distorted hands, or unwanted artifacts.\n\nFINAL CREATIVE DIRECTION: The subject should look like the main protagonist of GTA VI — powerful, mysterious, glamorous, fearless, and effortlessly stylish. Combine Rockstar-inspired promotional artwork, luxury Miami fashion, and the rebellious attitude of Vice City into one unforgettable character poster.",
+      "images": [
+        "/lab/media/prompts/blobs/8d949c51675291ba2955f156af82cd8564bdfbecba951a41c8f671e2b8e9b9b1.jpg",
+        "/lab/media/prompts/blobs/8986a7a7d3804d3b862657481d154749294fb1fa3f9b6cb07510f253d94e555a.jpg",
+        "/lab/media/prompts/blobs/2641bcba50650dd90cf02b097a26329ec6e1f14af8380aeda4a89a6d3a43ae7b.jpg",
+        "/lab/media/prompts/blobs/1f8220c969dc5a38f786dd6777e95cf8bbf66e21e2bfd6e49bdddeea8b5c1a84.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2123829307579785405",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123829307579785405",
+        "published_at": "Fri Nov 20 17:22:20 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "dee6d58a229daec3b600ec181b42998241f71f65bdcfcc860ae68f43a57c1a60",
+        "run_id": "dd0aad05-f44b-4ef5-8fa5-c7e88dd1a4c6",
+        "raw_sha256": "29206b6f4c73c536b680321b412a329a733728b5c5f6e908cf63d5ade656f237",
+        "result_media_ids": [
+          "2123829259395563520",
+          "2123829272431472640",
+          "2123829284209057792",
+          "2123829296385200128"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2123836134866444794-body-prompt",
+      "title": "Image prompt by @chandrapie",
+      "title_zh": "@chandrapie 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "ChatGPT Images 2.6  prompt 👇\n\nA cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.\n\nFramed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.\n\nHis textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.\n\nHe wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.\n\nThe setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.\n\nCaptured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.",
+      "images": [
+        "/lab/media/prompts/blobs/26c799e5ce19cc1f10eb81f4f5bfdc8ce15e8556a561f83536fafa4aeb1b84a7.jpg",
+        "/lab/media/prompts/blobs/d4d7eff0ac13ddecf95706b46aea54990550952604603a81751af9a6965afa09.jpg",
+        "/lab/media/prompts/blobs/7f3374f5e51c2ef7780d39f9f3a8375d8d57bf00cefe65c63912dd48b31af39c.jpg"
+      ],
+      "author": "chandrapie",
+      "source_url": "https://x.com/chandrapie/status/2123836134866444794",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123836134866444794",
+        "published_at": "Fri Nov 20 17:49:28 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "ChatGPT Images 2.6  prompt 👇",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a69df558f20644707763a55b65cede94970679090ee45eaf8da7c08d1f19d8d5",
+        "run_id": "c18be9c0-3cc0-4a46-b123-6a11bdaec505",
+        "raw_sha256": "a6eab9101ee134525d72c0e9996f6823fd0f6ac5e1fc5e40aef680b0413123ea",
+        "result_media_ids": [
+          "2123836098363392000",
+          "2123836111361581056",
+          "2123836124284280832"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2123982388397261268-body-prompt",
+      "title": "GPT Image 2.6 work by @cheoneusin",
+      "title_zh": "@cheoneusin 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/2ed84e4a81e1c17f271fe683cc10dfbeaff84b58cf16f14b87ed9e4ece3b0610.jpg",
+        "/lab/media/prompts/blobs/2ff130b6834707053219b3775156818f11209a9f7a2ca1868fac315b6c0d435c.jpg",
+        "/lab/media/prompts/blobs/be5626d2cd995678c3c63b16044c8b43d5a31b95f930af4e3df010113f61f51c.jpg",
+        "/lab/media/prompts/blobs/daa416809fb94ec31ef3efdf318df1bbd1bc17577edf300cba44dbb2105614a5.jpg"
+      ],
+      "author": "cheoneusin",
+      "source_url": "https://x.com/cheoneusin/status/2123982388397261268",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123982388397261268",
+        "published_at": "Sat Nov 21 03:30:37 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Model used: GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "8cf58ddddf95b9515a135e911393ea05dfe430ca9fa521b05a6834eac90684c7",
+        "run_id": "4f82cd30-27ec-44c7-aa69-548dd775a841",
+        "raw_sha256": "43458d36bde111063bf6d346bdc818f6cff3fce1817e9c8ab1edc1af343387c3",
+        "result_media_ids": [
+          "2123982327105863680",
+          "2123982327105904640",
+          "2123982327122685952",
+          "2123982327114301440"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2124000845410730443-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Preserve the subject’s likeness and surroundings from the reference image, restyled as a candid 1970-1975 slide portrait: era-appropriate sunglasses and accessories, dated fashion, early-70s hair, and environmental details updated to match. Add warm faded reds, slightly crushed blacks, fine analog film grain and a soft vignette. Give it the slightly yellowed, sun-bleached tone of an old family slide, with gentle color shifts in the shadows.",
+      "images": [
+        "/lab/media/prompts/blobs/e9dbc2cb4f3c9b9b7781d70a7a93b48db3d6ff44c3634efd51666a91d296822f.jpg",
+        "/lab/media/prompts/blobs/39268477ebda7e310b66176c063284ee57ca21ce02d030a12cbcff2e6ebd81b7.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2124000845410730443",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124000845410730443",
+        "published_at": "Sat Nov 21 04:43:58 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "42367aeedd3a8e35b59e55fe07365bb3ef2bcf272b6dcb7e9c75f37185ca2ccc",
+        "run_id": "01b3c893-376b-4092-a831-08d20b3193d0",
+        "raw_sha256": "8697b3c2730bdcbf3315ca91b0304769dd46a65fd0755984558e3645924e28cb",
+        "result_media_ids": [
+          "2124000835525132288",
+          "2124000835990626304"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2124264088356458941-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "动漫或游戏女性角色 × Q版水彩绘本 × 治愈互动\n\n每张选择两位或多位成年动漫或游戏女性角色，可以来自同一作品，也可以跨作品同框。\n\n保留每位角色标志性的发型、服饰轮廓、配饰与代表色，将其转译为圆润简洁的Q版形象，使角色清晰可辨。人物造型、服饰细节与整体画风统一。\n\n结合角色的性格、能力或经历，设计一个温柔、有趣的共同事件。每位角色以符合自身特点的方式参与，通过动作、视线与彼此的回应，让互动自然可见。\n\n以手绘水彩绘本的方式描绘人物与环境。用轻盈线条、透明叠色和柔和色彩表现形体，保留自然的纸张与水彩质感。\n\n根据事件安排人物数量、距离和位置，可以亲密同框，也可以分布在画面的不同空间。自由变化景别、视角与画面结构，让环境参与叙事，突出人物互动并保留自然的呼吸空间。\n\n每张变化角色组合、互动事件、场景与画面结构。\n\n竖版 9:16，n=10。每次生成一张独立单图，不拼图。\n\n左下签名：深蓝色实心圆点在前，白色手写体 DeepBlue 在后",
+      "images": [
+        "/lab/media/prompts/blobs/38301f87af5cc92b867658a9930ddd9d50b895d334a4f2b4baac70b38f92a8ae.jpg",
+        "/lab/media/prompts/blobs/3e3b71139671472b9028b5174ec6227a945a6740c0572f7c1b8dc4cb6111d2a4.jpg",
+        "/lab/media/prompts/blobs/db769e0de816094293bc3a96654a0c30cb4ddb1a45c3e911b55207cdea7fe0ca.jpg",
+        "/lab/media/prompts/blobs/6ca9f48fa6266dbbe6ac6341541d1ebce379e457472ad6d857228df53605e848.jpg",
+        "/lab/media/prompts/blobs/841fe9a1338ca7dfb5e6ed07f47bbed402761c0f269482a2dcec17bb69914d62.jpg",
+        "/lab/media/prompts/blobs/9f1ce1c5df02048e720057bc80f6f97bb9a0cae87224e9196d2c4e5ae6409205.jpg",
+        "/lab/media/prompts/blobs/3011c37617d95e5d02e9a8e4c10fd462280cb5e52b60482d51337afbe50c748a.jpg",
+        "/lab/media/prompts/blobs/c9f5355ed0a670b33dd6fe92872626123e6491642d8b7ac1352c183a4df95656.jpg",
+        "/lab/media/prompts/blobs/12408f5fb509549490c3f0a72dc8f93bd8bf7f7079de185397f37d2e74cb2416.jpg",
+        "/lab/media/prompts/blobs/abc9ebf341b7491d1e2cc6287a031e0cb69c2fad0b507385a02cbd3a227ea231.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2124264088356458941",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124264088356458941",
+        "published_at": "Sat Nov 21 22:10:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "c03133d884d571b8b21dfc8a29dfd794f8f09b49147da4053ca193b3a2786036",
+        "run_id": "1ba8eaf2-645f-4002-a09b-d94cc779673a",
+        "raw_sha256": "e1318bf01e34dc7a76ea4bdd728374ab0ec2e810a76dc6403153d2ae4fbb8217",
+        "result_media_ids": [
+          "2124188361615417344",
+          "2124188361518977024",
+          "2124188361523077120",
+          "2124188361510551552",
+          "2124188361502130176",
+          "2124188361531539456",
+          "2124188361514778624",
+          "2124188361514741760",
+          "2124188361514721280",
+          "2124188361518874624"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124373286272602432-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "other",
+      "prompt": "INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION\n\nCreate a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated in a distinctive hand-drawn architectural doodle style.\n\nShowcase the city's most iconic landmarks, buildings, monuments, towers, bridges, and recognizable architectural details, arranged together in a dense yet balanced artistic composition. Incorporate a recognizable local element, such as a vintage car, tram, taxi, bicycle, or public transport, in the foreground.\n\nUse bold black ink outlines, intricate hand-drawn details, playful geometric patterns, and slightly imperfect sketch-like textures. Add the city name prominently within the illustration using creative hand-lettered typography.\n\nPresent the artwork inside a clean white poster border, surrounded by a vibrant solid-color background that complements the city's identity. Use a limited palette of black, warm white, and one or two bold accent colors.\n\nOverall aesthetic: Minimalist European travel illustration, retro souvenir poster, whimsical architectural line art, screen-print texture, playful composition, and premium collectible wall-art design.\n\nKeep the artwork visually cohesive, highly detailed, charming, and instantly recognizable as a celebration of the destination. Avoid photorealism, 3D effects, gradients, and unnecessary decorative elements.",
+      "images": [
+        "/lab/media/prompts/blobs/6a25ecbb01efe60355ea996715ebbfacbff05b5c50e8f187df4b22a7ace16861.jpg",
+        "/lab/media/prompts/blobs/06746439c2d8749f69ad257affb2b9c9ad13f6d5a0e05a69e718de5a9acad945.jpg",
+        "/lab/media/prompts/blobs/2536718ebff022444e6fc02c893dd3df5278bcf218a4f6d73a05581923ad884f.jpg",
+        "/lab/media/prompts/blobs/bca907d6e28f95e3adfc6875c9b9f6c5621b521021e6d9f0187fb7d388ed0d5a.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2124373286272602432",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124373286272602432",
+        "published_at": "Sun Nov 22 05:23:55 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "096fad8f36d9a5f976e738b3ba83a306b45c31cc01c182869b1d8266dbb181c8",
+        "run_id": "b6298bce-a389-42c8-aa76-4bb77d365287",
+        "raw_sha256": "ab954e4fdedb4891f44965bf2f30e7c67a09f7e221b8c7bcff5af7bd886340be",
+        "result_media_ids": [
+          "2124373239887716352",
+          "2124373251099099137",
+          "2124373264055287808",
+          "2124373275522523137"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124546208442069073-body-prompt",
+      "title": "GPT Image 2.6 work by @Just_sharon7",
+      "title_zh": "@Just_sharon7 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/38a1cce08fab30dda5d56bbabd6d9804b2493f1be9c801c1b6eb05113fe65002.jpg",
+        "/lab/media/prompts/blobs/826bd2760673f9f3348523ef4689f34bda8ca26c6c29944c7baa3dd59cbb6805.jpg",
+        "/lab/media/prompts/blobs/3bd419ec5cbd7cb977eea67585fcfefc24e4f790863256395f1c06ccbe5133be.jpg",
+        "/lab/media/prompts/blobs/d3fa213edeb1ba0cf4dbbe0a9e52e5998bd02ce59e2b75cdc7eb2cef8034b540.jpg",
+        "/lab/media/prompts/blobs/5dc6f0eb518a80b4909fe4c8ca4b0773b688bc9cc4453a477065d97ae781f94a.jpg"
+      ],
+      "author": "Just_sharon7",
+      "source_url": "https://x.com/Just_sharon7/status/2124546208442069073",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124546208442069073",
+        "published_at": "Sun Nov 22 16:51:02 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "GPT Image 2.6 on @TapNow_AI",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "878361e607f11bf9319fc5f4a8ebc5c3099a9f7dac858ed1345c0d4bd5f61ad0",
+        "run_id": "ae87a033-8a2a-4fe9-9105-8493ac65c035",
+        "raw_sha256": "8f99123234c054c7d384cf450c4c0e9dbdad8b7807ed2795e5d24851ad8dac05",
+        "result_media_ids": [
+          "2124544663051014144",
+          "2124544765345878016",
+          "2124544833654247424",
+          "2124544870866194432",
+          "2124544870878711808"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2124723328414048351-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "other",
+      "prompt": "Create an exceptionally cute, charming and minimalist illustrated travel postcard featuring [CITY], [COUNTRY].\nART STYLE & COMPOSITION\nA clean, bright white postcard background with a delicate hand-drawn illustration of 4–6 iconic landmarks arranged side by side along a simple horizontal baseline.\nInclude the most recognisable architectural landmarks of the destination, illustrated in a playful, slightly imperfect sketch style with fine black outlines, soft pastel watercolour fills and charming architectural details.\nKeep the landmarks simple, recognisable, colourful and beautifully balanced, almost like a little illustrated travel diary.\nCOLOUR PALETTE\nUse gentle, cheerful pastel shades inspired by the destination. Soft lavender, peach, butter yellow, powder blue, blush pink and muted coral. Every city should have its own distinctive colour combination.\nTYPOGRAPHY\nAt the top, write:\nA LITTLE POSTCARD FROM\nAt the bottom, feature the city name in beautiful flowing handwritten script.\nTHE LITTLE THOUGHT — SIGNATURE DETAIL\nPlace one tiny handwritten sentence in a bottom corner, almost like a personal travel journal note.\n\nKeep this thought small, subtle and intimate.\nFINAL LOOK\nAiry composition, generous white negative space, delicate imperfect ink lines, soft pastel illustrations, whimsical charm and a lovely handmade postcard aesthetic.\nVertical 4:5 format. Elegant, cute, minimal, nostalgic and timeless.\nNo realistic photography, no heavy backgrounds, no excessive decorations, no unnecessary flowers, no clutter, no 3D effects.\nLittle thoughts for different destinations",
+      "images": [
+        "/lab/media/prompts/blobs/8a1ced6610f9f645e9462a9fe7d1560fcd8999183cc0d9407ad0b29e5bf698c8.jpg",
+        "/lab/media/prompts/blobs/b3b987f71f12447532a7539fde64f85492b226bf1c36d5126d7b1f0b495159fb.jpg",
+        "/lab/media/prompts/blobs/060e9952c9809fafe1bfa4394b9f05e70812a8f285cf20e751b913d024e201b6.jpg",
+        "/lab/media/prompts/blobs/b75d093383b918546d579052a61992691292f5c1077a3e6f6e2e2a793df5510a.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2124723328414048351",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124723328414048351",
+        "published_at": "Mon Nov 23 04:34:51 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "ccc49bc1b3ffb8979590a82371bcb13cb9a1fb09ac32f21dbb9f90fe941630a6",
+        "run_id": "fbac9208-8d1e-4fb9-b271-791f2568de66",
+        "raw_sha256": "785eec3bf048c4ae8a89b28c98d3029dd4e5b9c9910eed4675d10f6079803489",
+        "result_media_ids": [
+          "2124723311682994176",
+          "2124723311326482432",
+          "2124723311091597312",
+          "2124723311410290688"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124843499841548545-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "other",
+      "prompt": "Create an exquisite hand-illustrated architectural travel sketch collage featuring the most iconic landmarks of [CITY], [COUNTRY].\n\n1. COMPOSITION\n\nArrange 5–7 separate landmark illustrations across a spacious, pure white background. Each landmark should appear as an independent hand-drawn vignette, distributed organically like a beautiful page from an artist’s travel journal.\n\nVary the scale, angle and perspective of each illustration. Leave generous white space between the sketches.\n\n2. LANDMARKS WITH THEIR NAMES\n\nInclude these specific locations, accurately illustrated and individually labelled:\n\n[LANDMARK 1] — [NAME]\nWrite the correct landmark name directly beneath or beside each illustration in elegant, delicate handwritten lettering.\n\n3. ILLUSTRATION STYLE\n\nFine architectural pen sketches combined with loose watercolor washes.\n\nUse delicate black and grey outlines, subtle pencil strokes, soft imperfect ink details and gentle watercolor fills.\n\nCapture authentic architectural details, distinctive silhouettes, surrounding gardens, fountains, streets and geographical features.\n\n4. COLOUR PALETTE\n\nUse a sophisticated destination-inspired palette. Muted terracotta, warm beige, dusty sage green, faded blue, soft ochre and subtle rose.\n\nColours should look naturally brushed onto textured paper rather than digitally filled.\n\n5. SPECIAL DETAILS\n\nInclude one small cultural symbol or iconic emblem associated with the destination.\n\nAt the top, write the city name in elegant vintage calligraphy.\n\nAdd a tiny handwritten travel-inspired phrase near the bottom.\n\n6. FINAL PRESENTATION\n\nAn elegant illustrated travel atlas page, museum-quality architectural sketchbook, vintage European travel journal aesthetic, delicate watercolor and ink technique.\n\nLandscape 3:2 composition, clean white background, sophisticated artistic balance, beautiful negative space.\n\nNo photographs, no 3D rendering, no heavy borders, no clutter, no incorrect landmark architecture.\n\nEnsure every landmark label is correctly spelled and clearly readable.",
+      "images": [
+        "/lab/media/prompts/blobs/74d01152f9cdf80a546ce681bc064196f52eaa2df6a237a08772e9447b4e943a.jpg",
+        "/lab/media/prompts/blobs/3844a3ca5bdae3adc3946f20b52097cc346e0c1793c528d9fafcb59e9ae47c9c.jpg",
+        "/lab/media/prompts/blobs/3fdac3d29d8fb878c4c8e3844824c566b07972beb02444e961a22d0b9e6b1228.jpg",
+        "/lab/media/prompts/blobs/75ae2b6ccbbbbecbe602f59088e4402ea60f1e07f5d54078d673102efa4a902f.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2124843499841548545",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124843499841548545",
+        "published_at": "Mon Nov 23 12:32:22 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "df5f7a78670d5f4ed5d532437780751619899136674a179e0a05814a7b7a3079",
+        "run_id": "c0df7bec-d279-4c06-ad2e-6e008cd2fafd",
+        "raw_sha256": "7f5b0c64a1f5e0fccc5495a2e2456b5d5838c53194f46f57735cca38338d8f81",
+        "result_media_ids": [
+          "2124843489494257664",
+          "2124843489552986112",
+          "2124843489460731904",
+          "2124843489469124608"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124850324871758239-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "韓系甜美網球少女 × Tenniscore Fashion × iPhone 自然抓拍\n\n每張隨機塑造一位二十多歲的成年東亞美女，五官清秀甜美，肌膚白皙，身材高挑，曲線明顯，腰腹平坦，雙腿修長，氣質清新俏皮。\n\n韓系甜美網球穿搭，自由組合修身運動上衣、百褶或荷葉邊短裙、長筒襪、運動鞋與精緻配件，款式與配色隨機變化。\n\n隨機選擇網球場景、人物動作、情緒與互動瞬間，呈現自然運動姿態、真實身體慣性，以及飄動的髮絲與裙擺。\n\niPhone 原生相機抓拍，拍攝距離、角度、機位、景別與構圖完全隨機，呈現朋友隨手拍攝的自然臨場感。\n\n自然環境光，清透低飽和色彩，低 HDR，真實肌膚與衣物質感，輕微動態模糊。\n\n每張獨立抽卡，避免重複構圖與動作。\n\n9:16 直式獨立單圖，不拼圖，不裁切。\n\n左下深藍色實心圓點，後接白色自然手寫極細字體「DeepBlue」。\n\nn=6",
+      "images": [
+        "/lab/media/prompts/blobs/b7e7e1cd1377dd45859871433c6581a425fff9fa23dcc07012bb39333934e40c.jpg",
+        "/lab/media/prompts/blobs/f8ec2fd6fcb6b541fb649a2ed531cca7c6023d98d562ff69d0c51b44080f5d8e.jpg",
+        "/lab/media/prompts/blobs/ee9ab0b04f0a3b49ec5f256099dcb487ff7e902641dfe0a75327f050afb6efb5.jpg",
+        "/lab/media/prompts/blobs/a2f9c8ce9b01b49c7eac1ca061bda0b124a9d665cb59a6d6d15252a0150b551a.jpg",
+        "/lab/media/prompts/blobs/fb3c36080594cc6f8bd00ba6d27ea3e5c425f95529db04a46d8ee903ae91ae9b.jpg",
+        "/lab/media/prompts/blobs/7bd1e248422fc9c8642c5c1e986fad788b5f65e9a89f276e5b50f0afb659e567.jpg",
+        "/lab/media/prompts/blobs/04cc8cbb772a55669e56446f47d32d18adfd0f79261fa4432fad0a334116fb39.jpg",
+        "/lab/media/prompts/blobs/e263bdbb6a81178939d7ea9d3d672d5ab3921f0d14fea3e3d6171d2425cede74.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2124850324871758239",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124850324871758239",
+        "published_at": "Mon Nov 23 12:59:29 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🎾 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "4465237a2e371bead0b0edc70c416e152afbc19b7a97131ecd69a651df190037",
+        "run_id": "00875e19-669d-4c33-9bd8-94dd30442bd5",
+        "raw_sha256": "7c2190e292c36cd0ad516c9e19c02fb1d3350281cbee23b40187fff42d184f18",
+        "result_media_ids": [
+          "2124850312850874368",
+          "2124850312838340608",
+          "2124850312834150400",
+          "2124850312859312128",
+          "2124850313484238848",
+          "2124850313370939392",
+          "2124850312834121729",
+          "2124850313484259328"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124889754697429237-body-prompt",
+      "title": "Image prompt by @ChanJunor23588",
+      "title_zh": "@ChanJunor23588 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Masterful cinematic photography, wide horizontal 16:9 frame. Three different adult East Asian women in the same pure-white art studio, huge lightweight white linen curtains, pale wooden floor, soft champagne, apricot and ivory sidelight like a large softbox. They are clearly three distinct people with different faces, body language, and wardrobe, arranged left to right with breathing room between them. Photorealistic fashion editorial, no text, no watermark, no logos, no extra people.  LEFT — glamorous, confident sexy type (mature \"onee\" beauty, about 27): slightly sharper features, smoky eyes, deep rose lips, long dark hair half-up. She wears a pale champagne-gold silk camisole with thin straps and floral lace, finely tailored and close-fitting on a curvy figure with a full ample bust. Pose: turned three-quarters away, looking back over her right shoulder at the camera with a slow, knowing gaze, weight on one hip. Cool, sensual, commanding.  CENTER — pure, fresh jade-like beauty (about 23): softer rounder face, large clear eyes, naturally pink lips, light makeup, long dark hair loosely down with a few strands at the cheeks. She wears a pale ivory silk camisole with thin straps and delicate lace, lighter and more modest than the others, still elegant. Pose: standing or lightly seated with knees together, hands gently clasped in front, gazing softly toward the window with a shy, luminous expression. Innocent, delicate, quietly pretty.  RIGHT — warm older-sister type (about 26): softer mature features, kind eyes, a gentle genuine smile looking directly at the camera as if speaking to you, hair in a loose elegant bun with a few relaxed strands. She wears a warm apricot-honey silk camisole with thin straps and floral lace. Pose: seated on the pale wooden floor, torso slightly leaning forward in a relaxed welcoming way, one hand resting naturally on the floor, open and calm. Caring, intimate, approachable.  Same studio and lighting quality, but each woman has her own mood in her pocket of light. Exceptionally sharp, lifelike skin texture, soft shadows along the collarbones, delicate lace detail. No malformed hands, no plastic skin, no identical faces.",
+      "images": [
+        "/lab/media/prompts/blobs/a5da0a61f41b5d278c7e27d3b0a1cd790211168a4d1367ee3bc6a1c08b71f278.jpg"
+      ],
+      "author": "ChanJunor23588",
+      "source_url": "https://x.com/ChanJunor23588/status/2124889754697429237",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124889754697429237",
+        "published_at": "Mon Nov 23 15:36:10 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6 Try creating your own 👇  https://t.co/7TvOTkmIsk",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "8e59285eabff82685b7d4902b89ab6a324e42e3913d68ed58395c0cdc5037fb3",
+        "run_id": "ebacedfa-2c4e-45ee-9c35-9c68a3a64cc7",
+        "raw_sha256": "d4aa9301de60d41bbc1c7622cf003179dc0707c405f03955a2d02d1c4577e7fc",
+        "result_media_ids": [
+          "2124889740940107776"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125072697982091620-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "other",
+      "prompt": "Create an exceptionally charming, whimsical, hand-illustrated tourist map of [CITY], [COUNTRY], featuring its most famous landmarks, historic attractions, neighbourhoods and cultural treasures.\n\n1. OVERALL MAP DESIGN\n\nCreate a beautifully illustrated bird’s-eye-view city map on a soft, pale pastel background.\n\nThe composition should resemble a hand-painted travel guide or an illustrated page from a vintage children’s atlas.\n\nInclude winding white streets, curved roads, a flowing river where geographically appropriate, little bridges, parks, gardens, trees and charming urban details.\n\nThe map should feel organic, playful and full of discoveries.\n\n2. ICONIC LANDMARKS — MOST IMPORTANT\n\nFeature 12–16 recognisable attractions distributed throughout the map.\n\nInclude a carefully selected combination of:\n\nFamous historical monuments.\nIconic architectural buildings.\nMuseums and cultural attractions.\nHistoric squares and streets.\nReligious and heritage sites.\nBeautiful gardens and parks.\nFamous bridges and towers.\nDistinctive neighbourhoods.\n\nIllustrate every attraction as a small, individually detailed architectural vignette, viewed from an attractive elevated perspective.\n\nPreserve the recognisable architectural identity of each landmark.\n\n3. LABEL EVERY PLACE\n\nThis is an essential feature.\n\nWrite the actual, correct name of every illustrated landmark directly beside or underneath its illustration.\n\nUse neat, small, hand-lettered typography in dark charcoal or black.\n\nMake every label readable, correctly spelled and associated with the correct attraction.\n\nDo not use generic labels or invent landmark names.\n\n4. LITTLE CITY DETAILS\n\nAdd charming miniature details throughout the map:\n\nTiny cars, bicycles and buses.\nWalking people.\nStreet trees and benches.\nLocal food and cafés.\nSmall boats where appropriate.\nLocal cultural symbols.\nTraditional architecture.\nLittle market scenes.\n\nInclude details that make the destination feel alive and authentic.\n\n5. DESTINATION-INSPIRED COLOURS\n\nUse a beautiful muted colour palette inspired by the city’s character.\n\nSoft sage green, dusty blue, warm beige, pale terracotta, muted mustard and gentle pastel shades.\n\nAdapt the colours to each destination rather than repeating exactly the same palette.\n\n6. CITY TITLE\n\nAt the bottom centre, display the destination name in beautiful, elegant lettering:\n\n[ CITY NAME ]\n\nBelow it, in smaller lettering:\n\n[ COUNTRY NAME ]\n\n7. ARTISTIC FINISH\n\nDelicate hand-drawn outlines, soft watercolor washes, subtle paper texture, charming imperfect illustration, simplified architectural details and beautiful visual storytelling.\n\nThe overall result should feel like a collectible illustrated tourist map created by a talented travel illustrator.\n\nLandscape 4:3 composition, clean artistic layout, sophisticated yet playful, plenty of breathing space.\n\nAvoid photorealism, 3D effects, excessive decoration, crowded labels and inaccurate architecture.",
+      "images": [
+        "/lab/media/prompts/blobs/d0c0c9dd5642fb9f43d27b026a72827392597688352a1c787c4da7bae7ac1aa8.jpg",
+        "/lab/media/prompts/blobs/e5084ba793f6c920a9e18df8d6b98bab7be95d02c721f2b3c0a49fb06d4d53a2.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2125072697982091620",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125072697982091620",
+        "published_at": "Tue Nov 24 03:43:07 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "7d833932ba2e6d3c7803df571b0f81981e5e87b6f9eef9bf8494b1834bea6d11",
+        "run_id": "4aacb4d0-cb7e-4b1d-8fc1-3dbc438789d0",
+        "raw_sha256": "cb14e852937c63ef990f7d66d71ea6d74b367b665feeb81be8a43dcacf8cfb21",
+        "result_media_ids": [
+          "2125072684090544128",
+          "2125072684082253824"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125107348020826583-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "other",
+      "prompt": "GTA VI STYLE | REAL-WORLD LOCATION TO CINEMATIC VIDEO GAME ART\n\nTransform the uploaded real-world photographs into stunning, hyper-realistic GTA VI-inspired environmental artwork while preserving the original location, architecture, buildings, streets, landmarks, vehicles, palm trees, people, and overall composition.\n\n1. SCENE & COMPOSITION\n\nRecreate the exact location from the reference photograph. Maintain the original camera angle, perspective, framing, street layout, and recognizable architectural details. Do not add or remove major elements.\n\n2. GTA VI VISUAL STYLE\n\nTransform the realistic photograph into a premium open-world video game environment inspired by GTA VI. Introduce rich cinematic colors, highly detailed textures, realistic reflections, enhanced lighting, vibrant tropical atmosphere, and sophisticated environmental rendering.\n\n3. LIGHTING & COLOR GRADING\n\nApply a beautiful Miami-inspired sunset aesthetic with vivid pink, orange, purple, and golden tones. Create dramatic skies, warm sunlight, glowing streetlights, subtle atmospheric haze, and realistic wet-surface reflections where appropriate.\n\n4. REALISM & DETAIL\n\nMaintain photorealistic proportions, lifelike vegetation, detailed road textures, realistic vehicles, natural shadows, and sophisticated game-engine rendering. The result should resemble an actual screenshot captured from a next-generation open-world video game, not an illustration or cartoon.\n\n5. FINAL OUTPUT\n\nCreate a visually striking before-and-after transformation, with the original photograph above and its GTA VI-inspired recreation below. Preserve the original composition and location identity while delivering an immersive, cinematic Vice City atmosphere.\n\nAspect Ratio: Match the original reference image.",
+      "images": [
+        "/lab/media/prompts/blobs/7969f0ec5ad6853eeec08eaeeeee83b395647b2be5eff3e138950dc7ef32ce35.jpg",
+        "/lab/media/prompts/blobs/26ff7f417c2ba572f0eb71409528ac7916589dbfd96be62c8c66d4a07a3f048d.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2125107348020826583",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125107348020826583",
+        "published_at": "Tue Nov 24 06:00:49 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a3441dd17e301c1a06303f8df13b8846df632729b7891a5101190ce32dde3ef2",
+        "run_id": "354cd268-1bb3-4dcd-b823-069410daa391",
+        "raw_sha256": "38828e8e9b877f5119b68e1a8d55af20d8bfd24be5d20cd2485f7cd688cb6e0a",
+        "result_media_ids": [
+          "2125107315955359744",
+          "2125107335337304064"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2125139350984036387-body-prompt",
+      "title": "Image prompt by @WanderingC76",
+      "title_zh": "@WanderingC76 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A serene, ethereal portrait of a young woman standing in a misty forest at dusk or dawn, captured in profile with her head tilted slightly back and eyes closed in peaceful bliss. She has long, dark, wavy hair catching the soft backlight as it flows gently in the breeze, and one graceful hand raised near her chest and chin. She wears a flowing, draped off-white silk or satin gown that catches the warm golden sunlight filtering through the dense, shadowy trees behind her. The atmosphere is moody, dreamlike, and cinematic, with soft mist, subtle rim lighting on her hair, shoulders, and fabric, deep forest shadows, and a glowing warm sunflare in the background. --ar 4:5",
+      "images": [
+        "/lab/media/prompts/blobs/c5ad3925a000cdd2ae62d63a63a1be7ffd25fd57f418af653c2227a7c8e72c5c.jpg",
+        "/lab/media/prompts/blobs/c606c4ec7055d1f9e11cf2fe2cfebb22cd6a8606597a362b39f5ef6406f7b74d.jpg"
+      ],
+      "author": "WanderingC76",
+      "source_url": "https://x.com/WanderingC76/status/2125139350984036387",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125139350984036387",
+        "published_at": "Tue Nov 24 08:07:59 +0000 2026",
+        "prompt_source": "self-thread",
+        "model_claim": "Created with GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "self-thread-single-v3",
+        "source_text_sha256": "2465d139529c444fea74de1b5f3d26275fa3a428c9a62c397c8f6e97b782f6a3",
+        "run_id": "3aab3fa7-9a3d-46e1-811b-71bb77521572",
+        "raw_sha256": "0c3c7f4d9ebebba900e2823228ebf5377171420ee5a4521b833ff128ddfeda89",
+        "result_media_ids": [
+          "2125139121991745537",
+          "2125139121920520192"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125177829440852181-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "熱門二次元女性角色 × 東方竹編雕塑 × 角色空間輪廓 × Kumi 平行構築。\n\n每張獨立隨機抽取一位熱門二次元成年女性角色，保留抽中角色的經典髮型、五官輪廓、服裝剪影、代表色與標誌性配件。\n\n將角色轉化成一件具有東方工藝美感的當代竹編雕塑。\n\n使用真實竹條、藤條與精密的 Kumi 平行構築技法，讓方形、三角形、圓弧與連續曲線交錯形成具有實際深度的立體人物。\n\n角色的髮型、服裝、肢體與標誌性配件由竹條的彎曲方向、排列密度及空間交叉形成。臉部以局部更精密的竹材組織保留辨識度。\n\n竹條具有真實纖維、自然色差、彎曲張力與合理的固定結構。人物內部保留大量通透空間，可以看見前後交錯的竹材。\n\n雕塑從主要觀看角度呈現完整角色輪廓，從局部細節可以觀察竹條如何連接、轉折與支撐。\n\n自由探索竹材的粗細、曲率、密度與排列節奏，讓人物的姿態與竹編結構共同決定作品形態。\n\n極簡美術館雕塑攝影，柔和自然側光，真實材質與接觸陰影，大面積留白，安靜而具有力量的東方當代藝術氣質。\n\n每張獨立抽取不同角色，重新設計竹編結構、人物姿態、空間輪廓與觀看角度。\n\n9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/a4c0d9e7e9c722c009fbf511f64f10aebd869ffacd70a4bdaa922cb96ec094b9.jpg",
+        "/lab/media/prompts/blobs/0516f001a898fbaa2aa90be41a0f232f3850ac94288fae4e2ab8ace903f3c2db.jpg",
+        "/lab/media/prompts/blobs/9e7a6245b5a442807bec343e6cec184476f542397424703a1f25881232ca19f5.jpg",
+        "/lab/media/prompts/blobs/fc31bb21b01ede8d1e9ff1ada50a85db477d0fdd026022d690f02df17824a642.jpg",
+        "/lab/media/prompts/blobs/ea64e5deff3fd251dadb792a025fc8cf3ab5ae5352f89a7c5138009c6b994a24.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2125177829440852181",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125177829440852181",
+        "published_at": "Tue Nov 24 10:40:53 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🎋 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "1f1bdc2f92dedd332b21321802a14afdc83287f1a173dfb422c423f35aa30753",
+        "run_id": "675fdbe1-d0e9-4246-81d6-39e94b928727",
+        "raw_sha256": "bee48a4de8b2aceade9911fdbf7e5db0b4603f81a2c914007aae0eb473833e25",
+        "result_media_ids": [
+          "2125177802517524481",
+          "2125177803440291840",
+          "2125177802551078912",
+          "2125177802551185408",
+          "2125177803356397568"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125198496110432657-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "熱門二次元女性角色 × 東方螺鈿漆藝 × 裝飾主義肖像 × 虹彩鑲嵌。\n\n每張獨立隨機抽取一位熱門二次元成年女性角色，保留抽中角色的標誌性髮型、五官、服裝輪廓、代表色與經典配件。\n\n將角色轉化為一幅具有東方工藝美感的高級螺鈿漆藝肖像。\n\n以深邃黑漆為底，使用真實天然貝母切割、拼接與鑲嵌構成人物。依照角色形態自由改變貝片大小、曲率、排列方向與疏密關係。\n\n面部以細小貝片形成精緻五官與柔和曲面，髮束與服裝以流動的貝片排列塑造輪廓和裝飾節奏。\n\n天然貝母呈現細膩的珍珠光澤、虹彩反射、自然色差與清晰鑲嵌接縫。少量金漆沿重要輪廓與配件形成精緻細節。\n\n融合裝飾主義的優美曲線、簡潔形體與圖案秩序，使人物造型與螺鈿工藝自然統一。\n\n自由設計人物姿態、貝片構成、漆面留白與光線方向。以高級工藝品微距攝影呈現真實材料質感。\n\n每張抽取不同角色，獨立構思整件作品。\n\n9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/72b915752a4b15ea9616f3c78c090fcd51fa36b118faf31868266c989e70b4c8.jpg",
+        "/lab/media/prompts/blobs/18d0dbf2497e9fa65076c6e29f47d753290b68bb4149856a3088f0fbe13dce21.jpg",
+        "/lab/media/prompts/blobs/6f540dc02d0bf10fe1276a5fa51dc9c9026ae76d32af2fcffe6dabd6c6ffedf0.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2125198496110432657",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125198496110432657",
+        "published_at": "Tue Nov 24 12:03:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🐚 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "81c4003b4d7f4717c08ab0c2835251bcdd6f16bf856fba54cf1869eb7079dd51",
+        "run_id": "bb1d24bd-2ede-47be-b904-c7e4b6988c9a",
+        "raw_sha256": "e94fd28516816247f878fa085b0051b6908643a24cf6f56625cd66730b8c29fd",
+        "result_media_ids": [
+          "2125183644985917440",
+          "2125183644956585984",
+          "2125183644977582080"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125200470910402892-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "PERSONALIZED GINGERBREAD COOKIE | 3D ROYAL ICING ART\n\nTransform the person in the uploaded reference photograph into an exquisitely detailed, handcrafted gingerbread cookie sculpture, preserving their recognizable facial features, hairstyle, and overall appearance.\n\n1. COOKIE DESIGN & SILHOUETTE\n\nCreate a large, full-body gingerbread cookie shaped precisely like the person, with a beautifully cut silhouette and slightly golden-brown baked edges. The entire figure must be decorated using intricate, professionally piped royal icing, giving it the appearance of an edible miniature sculpture.\n\n2. OUTFIT & DETAILS\n\nDress the character in a cozy winter outfit:\n\n- A vibrant red knitted beanie with a pom-pom.\n- A cream-colored cable-knit sweater recreated with detailed ivory royal icing.\n- A long red, green, cream, and black tartan scarf with realistic plaid patterns and piped fringes.\n- Black fitted trousers.\n- Black winter boots decorated with white snow-like icing details.\n\n3. FACE & HAIR\n\nRecreate the person's face using smooth, carefully blended icing, maintaining recognizable facial characteristics. Add expressive eyes, delicate eyebrows, a natural smile, and dimensional facial details. Create long, flowing wavy brown hair using individually piped chocolate-colored icing strands.\n\n4. ARTISTIC EXECUTION\n\nMake every clothing texture, hair strand, accessory, and facial feature look like meticulously handcrafted royal icing. Use raised piping, dimensional frosting, subtle shadows, and realistic cookie textures. The result should look like an actual edible artisan gingerbread creation rather than a digital illustration.\n\n5. PHOTOGRAPHY & COMPOSITION\n\nPlace the finished cookie flat on a light beige parchment surface, photographed from a slightly elevated overhead angle. Include a small rectangular inset of the original reference photograph in the upper-left corner to demonstrate the transformation.\n\nWarm natural lighting, soft shadows, professional food photography, intricate details, sharp focus, realistic baked texture, elegant winter aesthetic.\n\nFinal result: A stunning, photorealistic, personalized gingerbread cookie portrait that looks genuinely handmade by a professional royal icing artist. No text, no watermark.",
+      "images": [
+        "/lab/media/prompts/blobs/bce6472a27ec519f8323efb66617df2d3aae669d52fe9185ff619d0e88dc4a69.jpg",
+        "/lab/media/prompts/blobs/85556b3cf13c628bc1499a9157d606acd5f7b0d0526160e60e9cc405e79922e5.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2125200470910402892",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125200470910402892",
+        "published_at": "Tue Nov 24 12:10:51 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "073d742a024e86c260eb3f353a5c5b7a55ca8ce0f7e8120d228d6c51db1b2f91",
+        "run_id": "6cf4cb3d-c014-4716-8505-86cb49105c26",
+        "raw_sha256": "87836869702a29834af1ece2ac7256d2c238d27c69b9fc2862db311ba92947ae",
+        "result_media_ids": [
+          "2125200443194454017",
+          "2125200457840926720"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2125228695396766184-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "other",
+      "prompt": "東方傳統器物 × Generative Form Design × 東方極簡。\n\n每張獨立隨機選擇一件東方傳統器物，器物種類、材質、年代、用途與文化來源自由變化。可從陶瓷、青銅、漆器、玉器、竹木器、金銀器、文房器、祭器、日用器、樂器或佩飾中自由抽取，避免集中在同一類器物。\n\n保留抽中器物的核心辨識特徵，從其輪廓、結構、紋樣或使用方式中提取獨特的形態生成規律，發展出具有內在秩序的全新視覺形態。\n\n每張獨立探索不同的生成方式，可表現為分裂、生長、堆疊、旋轉、展開、穿透、折疊、鏤空、流動、重組或拓撲式轉換，不要重複相同的變形機制。\n\n自由選擇色彩、材質、構圖、視角與藝術表現媒介，通過尺度反差、疏密節奏、虛實對比與結構張力，呈現強烈的視覺衝擊力、精密技術美感與東方極簡意境。\n\n三張作品在器物類型、生成機制、畫面構成與整體氣質上都應明顯不同。\n\n9:16直式獨立單圖，每張分別生成，不自動裁切。\n\n左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。\n\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/646d06951baf24be74e7c003a1139ca22943d39845ef829251db0860541b3147.jpg",
+        "/lab/media/prompts/blobs/7f5fe36874c4723b1d33d117ac3d694aaa0b245e5d994e47664c504b356c3af5.jpg",
+        "/lab/media/prompts/blobs/f96115699bf211b6e15af97c426427601417ca88c3dde41488712f3bb8d5ac2e.jpg",
+        "/lab/media/prompts/blobs/e16295b4afb8c933456ebb4f95ec7244a02095a33f9205381107d8f7d40144d7.jpg",
+        "/lab/media/prompts/blobs/ccf7e3f66560a6be0c603defd0dc748e508e64c741524bf0a870f33879f2a67e.jpg",
+        "/lab/media/prompts/blobs/ccfd475215e45a0d61e4f1e213213ce342796285b42ed609ebe030146eebbb11.jpg",
+        "/lab/media/prompts/blobs/03c6f3376c0739194c4397354ede3a7b2a41091a1c18da382c9ab7b36cd37d63.jpg",
+        "/lab/media/prompts/blobs/13d7178e0be237651b44fcba29d058a2f8199e0cb30e1ee8645fca920589048d.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2125228695396766184",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125228695396766184",
+        "published_at": "Tue Nov 24 14:03:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🪕 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "7a6309e7879dc0bf27a13add774e7f8c7df5edc58606c62cadd5a963f560352b",
+        "run_id": "6feb193a-1b28-4720-bb7e-1e8dccad421d",
+        "raw_sha256": "5a21e1a7e691c1e0399d3492d6d71b32cbf5127703a522d9d35c446559c4ccc2",
+        "result_media_ids": [
+          "2125213460481155072",
+          "2125213462255325184",
+          "2125213462280421376",
+          "2125213462339170304",
+          "2125213462251048960",
+          "2125213462272020482",
+          "2125213462238531585",
+          "2125213462326640640"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125261158563147959-body-prompt",
+      "title": "GPT Image 2.6 work by @lbang_2580",
+      "title_zh": "@lbang_2580 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/1f86ab35e748a31ca744b908c9df886e00be13588600494d9f7bd780cdfc7e57.png",
+        "/lab/media/prompts/blobs/169c0cf275d2eac45624b35d1e1aec24a9577d34a3fabe43d4240496943a2103.jpg",
+        "/lab/media/prompts/blobs/7be5ca78f5f4807cf4704a416f774bbd5399221951b6ab3f1512f4e60b2736f1.jpg"
+      ],
+      "author": "lbang_2580",
+      "source_url": "https://x.com/lbang_2580/status/2125261158563147959",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125261158563147959",
+        "published_at": "Tue Nov 24 16:12:00 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "同一段提示词，从左到右：商汤 SenseNova U1.6 / Gemini Nano Banana 2.1 / GPT Image 2.6。",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "e8b74f6f9e5b3ef88e9996d44d0c9f44ccff12a21df36ed7682acd9319e7caf5",
+        "run_id": "27f11fdd-066f-4fe4-8482-a055eb9a3f26",
+        "raw_sha256": "76317a9929d58ae393a0d6d59c0f0f051b81aeb1fd82cab20ff4ddf8e2dbd4f3",
+        "result_media_ids": [
+          "2125245058152550400",
+          "2125245087336566784",
+          "2125245159033929728"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2125383268895752541-body-prompt",
+      "title": "Image prompt by @Andy4aicreate",
+      "title_zh": "@Andy4aicreate 分享的图片提示词",
+      "category": "other",
+      "prompt": "一张严格九比十六竖版的超现实生物雕塑摄影。画面唯一主体是一件虚构的生命形态雕塑：外形如一只透明钵水母，伞状顶部却是一面微缩黄铜座钟表盘，表盘上没有数字刻度，只有两根纤细的黑色指针。水母的触手垂落向下，末端自然收束成一串黄铜钟摆链，链珠随悬垂角度自然下坠，不悬浮、不违反重力。\n\n雕塑整体以吹制玻璃为主体材质，玻璃通透带着淡淡的深海绿，内部隐约可见极细的气泡纹。钟面与钟摆链部分为抛光黄铜镶嵌，边缘有细腻的做旧痕迹，玻璃与黄铜的接缝处理得自然可信，没有生硬的拼接感。\n\n雕塑安放在一张深色丝绒展台上，展台边缘有细微压痕，背景是纯净的暗灰影棚色，没有任何道具或文字。主光源从左上方四十五度打来，在玻璃表面形成清晰的高光与内部折射光斑，黄铜部分吸收暖光，呈现温润的金色反射；展台表面留下柔和的接触阴影。\n\n整体配色以黄铜金与深海绿为主，辅以暗灰背景与极少量冷白高光，色彩干净、层次分明。雕塑表面材质真实可信，呈现摄影棚产品摄影般的精密质感，不做卡通化处理，不添加多余装饰。\n\n严格九比十六竖版单图。画面中不加任何文字、签名、水印或品牌标志。\n\n—\n\nDeepBlue",
+      "images": [
+        "/lab/media/prompts/blobs/d029619b228cb1fb4b21ed020cb6b51c6a1cae221a95589dcc2767701db215e9.jpg"
+      ],
+      "author": "Andy4aicreate",
+      "source_url": "https://x.com/Andy4aicreate/status/2125383268895752541",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125383268895752541",
+        "published_at": "Wed Nov 25 00:17:13 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "用 Token360 · GPT Image 2.6 Flare",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "55d813c633faec561e62dd556145a0da1f8b98b6e7e8e9902690f212625229c4",
+        "run_id": "775a4dd3-7ca8-41cc-a737-d5f20ca6bcbd",
+        "raw_sha256": "cffc68ef150f305d0c69be8de0518679348278eff5fc5be557a304de54c08e59",
+        "result_media_ids": [
+          "2125383234875764737"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125437183528202247-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "other",
+      "prompt": "Create an exceptionally beautiful vintage-inspired illustrated travel postcard collage titled “THE WORLD IN POSTAGE STAMPS” featuring iconic landmarks from different countries.\n\n1. OVERALL COMPOSITION\n\nCreate a charming collection of nine beautifully illustrated vintage postage stamps arranged in a sophisticated 3 × 3 scrapbook-style grid.\n\nPlace the stamps on a pale mint-green vintage stationery background featuring delicate horizontal notebook lines.\n\nEach stamp should have:\n\nAuthentic perforated postage-stamp edges.\nIndividual rectangular or square proportions.\nDelicate vintage postal borders.\nBeautifully illustrated architectural subjects.\nSubtle paper texture and nostalgic printed details.\n\n2. LANDMARK COLLECTION\n\nFeature nine different iconic destinations, each represented by its most recognisable landmark.\n\nAutomatically select a beautiful international combination or use these destinations:\n\n3. ILLUSTRATION STYLE\n\nIllustrate every landmark in a beautiful vintage travel-stamp aesthetic.\n\nUse:\n\nDelicate hand-painted watercolour illustrations.\nRetro vintage travel-poster artwork.\nFine architectural detailing.\nSoft pastel colour washes.\nElegant engraved-style borders.\nSubtle aged-paper printing textures.\nCharming miniature landscape details.\n\nEach stamp should have its own unique artistic colour palette inspired by its destination.\n\n4. COLOUR PALETTE\n\nUse a harmonious combination of:\n\nPastel mint green.\nDusty rose pink.\nWarm ivory.\nPowder blue.\nSoft lavender.\nVintage coral.\nMuted golden yellow.\nPale turquoise.\n\nKeep the background consistent while allowing each stamp to have its own individual personality.\n\n5. VINTAGE POSTAL DETAILS\n\nInclude subtle authentic-looking postal elements such as:\n\nFaded cancellation marks.\nTiny decorative postal numbers.\nDelicate ornamental borders.\nSmall country identifiers.\nVintage engraved patterns.\n\nKeep the artwork uncluttered and elegant.\n\n6. FINAL PRESENTATION\n\nThe final result should resemble a beautifully curated vintage travel stamp collection from an old international travel journal.\n\nNostalgic, artistic, charming, colourful, sophisticated and collectible.\n\nSquare 1:1 composition, perfectly balanced 3 × 3 layout, high-resolution illustration.\n\nIMPORTANT: Every stamp must feature a different destination and its correctly recognisable landmark. Avoid repeating architecture. Keep the perforated edges visible and make the stamps look like individually printed collectible postage stamps.",
+      "images": [
+        "/lab/media/prompts/blobs/9fae36986636b7fad62a2b4f4c0521ece7db375aa7cead49fa1a7314bfe88a76.jpg",
+        "/lab/media/prompts/blobs/5c855fb1762ad18fc9222e91e1a5fc43dec61cc598f4b89098c4acbdc91c6ceb.jpg",
+        "/lab/media/prompts/blobs/dc353063f0706aa40c3cd695994b3f805d506fa04cc66b1aced2d395de727811.jpg",
+        "/lab/media/prompts/blobs/74b710547315b52bda596685d031cf96b86854474dace74d06d3181af9ac5a30.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2125437183528202247",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125437183528202247",
+        "published_at": "Wed Nov 25 03:51:27 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "66415002e9f7175665fee9a3d4ebdc82f983bb68a5285c00343e3e8b6d245c6c",
+        "run_id": "8f695060-7007-41b4-994c-b0830caa0e94",
+        "raw_sha256": "228accaca3ffad1fc218c493054804f3c326164c3d0ae17fbed5b17f2b49eb36",
+        "result_media_ids": [
+          "2125437170576236546",
+          "2125437170567819264",
+          "2125437170555219968",
+          "2125437170597109760"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125441849452040314-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "other",
+      "prompt": "2x2 grid, 16:9, do this for 4 hard decades: \n# CONSTRAINT SATISFACTION\nVARIABLES = { background, typography, interior_fill, texture }\nCONSTRAINTS:\n  C1: background == \"subject relevant doodles\"\n  C2: typography == \"Massive, heavy, solid white letters spelling '$SUBJECT'.\"\n  C3: interior_fill == \"The white letters act as windows. Inside the letters, there is a dense, repeating pattern of loose, wobbly black ink doodles (Style D).\"\n  C4: texture == \"Slightly imperfect, hand-drawn lines.\"\n\nINSTRUCTION:\nRender a high-contrast typographic poster.\nThe background is a massive, swirling doodle art inspired by to the topic\nIn the center, the word \"$SUBJECT\" is written in huge, chunky, solid white block letters. \nInside the negative space of the white letters, fill it with a dense wallpaper pattern of wobbly, hand-drawn black ink doodles. The doodles should be dozens of tiny, cute, imperfect iterations of objects or creatures related to $ SUBJECT.\nThe contrast between the rigid, hypnotic background and the playful, sketchy interior is the core of the design.\n\nOUTPUT: 8K, pure black and white, maximum graphic impact.",
+      "images": [
+        "/lab/media/prompts/blobs/b9d550955dfd1507e0b0446ad4ae37fb50e8aa49f25916e89ced8d11667fe8a5.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2125441849452040314",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125441849452040314",
+        "published_at": "Wed Nov 25 04:10:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "4 different decades visualized with GPT Image 2.6 Sunburst High",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "75964d9a8300d7a4ba2a9f84538423aabc31ba6ac60ad86d355aeca4b578c68f",
+        "run_id": "35400ae7-eaf6-4337-bacc-59230feabd0f",
+        "raw_sha256": "deb557b0b7b46f931c74852b05137aeff94260e575a20b338efd964b9a485cc3",
+        "result_media_ids": [
+          "2125063965688422400"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125452125094527287-body-prompt",
+      "title": "GPT Image 2.6 work by @octopusaia",
+      "title_zh": "@octopusaia 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/1f86ab35e748a31ca744b908c9df886e00be13588600494d9f7bd780cdfc7e57.png",
+        "/lab/media/prompts/blobs/169c0cf275d2eac45624b35d1e1aec24a9577d34a3fabe43d4240496943a2103.jpg",
+        "/lab/media/prompts/blobs/7be5ca78f5f4807cf4704a416f774bbd5399221951b6ab3f1512f4e60b2736f1.jpg"
+      ],
+      "author": "octopusaia",
+      "source_url": "https://x.com/octopusaia/status/2125452125094527287",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125452125094527287",
+        "published_at": "Wed Nov 25 04:50:50 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "从左到右：商汤 SenseNova U1.6、Gemini Nano Banana 2.1、GPT Image 2.6。",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "dc30d0a4c6e5cbccdd77a88771b37b427f3e02f0ea085b5c6e3ad2feb3aeedc9",
+        "run_id": "5a77d0d0-7556-4be6-897e-01dfebb57d79",
+        "raw_sha256": "bc83c2c510172ccfe1a06b6a4f7761ab48cb61f39ff25e05a4e8f7bcdbd4981b",
+        "result_media_ids": [
+          "2125451841144250368",
+          "2125451913466621952",
+          "2125451984811798528"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
         }
       }
     }

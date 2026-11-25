@@ -2658,3 +2658,896 @@ Important: Strictly preserve the woman's identity from the uploaded reference. A
 ```
 
 This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2122910229214167504-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2122910229214167504)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally beautiful fine-art architectural photograph featuring LANDMARK / BUILDING / CITY, COUNTRY.
+
+1. Architectural composition
+
+Feature striking white geometric architecture with clean cubic forms, sharp edges and sculptural volumes.
+Incorporate asymmetrical walls, recessed windows, rectangular openings and minimal architectural details.
+Use overlapping structures to create interesting depth and perspective.
+Highlight the contrast between solid architectural forms and open sky.
+Preserve the distinctive identity of the chosen landmark.
+
+2. Colour and atmosphere
+
+Brilliant Mediterranean cobalt-blue sky.
+Pure white and soft ivory architectural surfaces.
+Subtle cool grey shadows.
+Natural sunlight creating beautiful tonal transitions.
+A restrained palette with no unnecessary colours.
+
+3. Photography style
+
+High-end architectural fine-art photography.
+Minimalist editorial composition.
+Strong geometric lines and negative space.
+Crisp details and realistic plaster textures.
+Beautiful natural daylight.
+Slightly dreamy yet photorealistic atmosphere.
+Sophisticated contemporary art-gallery aesthetic.
+
+4. Composition
+
+Portrait 4:5 format.
+Architectural structure occupying the right and lower portions.
+Large uninterrupted blue sky providing negative space.
+Interesting close-up perspective, slightly looking upwards.
+No people, cars, flowers or unnecessary decorations.
+
+Overall aesthetic: Mediterranean modernism meets contemporary fine-art photography. Timeless, serene, elegant, minimal and visually captivating.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123104862523306337-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2123104862523306337)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+GRAND THEFT AUTO VI CHARACTER TRANSFORMATION | CINEMATIC GAME LOADING SCREEN
+
+Transform the person in the uploaded photograph into a highly detailed, visually striking character illustration inspired by the official Grand Theft Auto VI promotional artwork and its distinctive visual aesthetic. Reimagine the person as if they were an actual character living inside the GTA VI universe, with authentic illustrated textures, bold outlines, expressive details, vibrant colors, and polished video-game promotional artwork.
+
+CHARACTER TRANSFORMATION & IDENTITY
+
+Preserve the person's recognizable identity, facial structure, hairstyle, skin tone, expression, and defining physical features while naturally adapting their appearance into the GTA-inspired illustrated art style. Maintain the original person's overall appearance, but allow creative freedom in styling, clothing details, accessories, and character presentation where appropriate. The character should feel like an authentic protagonist from an open-world crime-action game rather than a generic cartoon illustration.
+
+ENVIRONMENT & BACKGROUND
+
+Create an immersive Vice City-inspired environment that complements the character. Use atmospheric sunset skies, tropical palm trees, stylish architecture, urban landscapes, coastal scenery, neon accents, or other cinematic surroundings that suit the subject. Introduce dramatic lighting, rich pink, purple, orange, and warm golden tones, detailed environmental elements, and the unmistakable atmosphere of a modern open-world game.
+
+GTA VI GRAPHIC ELEMENTS
+
+Integrate a prominent Grand Theft Auto VI logo near the upper-right corner, styled like official game promotional artwork. Include authentic-looking graphic elements and a cinematic loading-screen aesthetic. Near the bottom of the composition, incorporate a subtle loading indicator with the text "LOADING..." and a sleek horizontal progress bar with a vibrant pink or purple gradient.
+
+ORIGINAL PHOTO — PICTURE-IN-PICTURE INSET
+
+Place the untouched original uploaded photograph inside a small rectangular picture-in-picture frame positioned in the bottom-right area of the main artwork. Give the inset a clean, slightly thick white border, softly rounded corners, and a subtle shadow for a raised photographic appearance. The original image must remain completely photographic and unedited, preserving its actual colors, appearance, and composition. Keep the inset clearly visible without obstructing the main character.
+
+FINAL COMPOSITION & QUALITY
+
+The transformed character and cinematic environment should occupy the entire canvas, with the original photograph appearing as a smaller reference window integrated naturally into the artwork. Maintain professional composition, accurate proportions, crisp illustration details, rich color grading, and a cohesive visual identity. The result should resemble a premium GTA VI character reveal or official game loading-screen poster.
+
+Vertical 4:5 composition, high resolution, sharp details, polished cinematic game artwork.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @WanderingC76](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123237348729397709-body-prompt)
+
+[@WanderingC76](https://x.com/WanderingC76/status/2123237348729397709)
+
+Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Prompt
+Create a single vertical 4:5 fashion editorial photograph for the print edition of an arts and culture magazine. A fictional 28-year-old woman is seated sideways on a broad windowsill in a fully opaque, elegant charcoal satin midi dress, with a high neckline and sleeveless cut. One knee is bent on the sill beneath the skirt, and her left hand rests on the sill behind her. In rear three-quarter view, she turns to meet the lens over her shoulder with the hint of a smile. Position the figure in the lower right two-thirds of the frame and reserve a quiet patch of softly lit plaster wall at upper left for a headline to be placed in layout. Narrow bands of warm evening sunlight from half-open blinds fall across the plaster, the shoulder of the dress and the sill. Photorealistic 35 mm portrait, natural skin texture, subtle grain, warm midtones, rich detailed shadows. Graceful full seated pose, magazine-quality composition. No lettering, logos, or watermark.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123483824868954239-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2123483824868954239)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+GTA VI | PERSONALIZED PLAYABLE CHARACTER POSTER
+
+Transform the person in the uploaded reference photo into a stunning, ultra-detailed Grand Theft Auto VI-inspired character poster, designed like an official Vice City character introduction screen.
+
+Preserve the person's recognizable facial identity, hairstyle, skin tone and natural features while adapting their appearance into GTA VI's signature illustrated, semi-realistic promotional artwork style.
+
+SCENE & BACKGROUND: Place the character in a vibrant Vice City-inspired tropical environment featuring a beautiful sunset, palm trees, luxury cars, waterfront views, modern skyscrapers and subtle cinematic details.
+
+CHARACTER DESIGN: Give the person a stylish outfit that suits their personality, with a confident natural pose and expressive attitude. Use rich colors, dramatic lighting, detailed textures and polished Rockstar-inspired artwork aesthetics.
+
+POSTER LAYOUT:
+
+- Top corner: Bold Grand Theft Auto VI-inspired logo.
+- Opposite corner: Character's name in elegant neon-pink typography.
+- Side panel: PLAYABLE CHARACTER with customizable details:
+  - Age
+  - From
+  - Role
+  - Skills with visual progress bars (Driving, Shooting, Stealth, Charisma and other suitable abilities).
+- Bottom corner: A short, stylish character quote in neon handwritten typography.
+- Include a small gaming-inspired emblem near the bottom.
+
+IMPORTANT: Automatically personalize the character name, profile, role, outfit and quote based on the uploaded person wherever appropriate. Keep all text clean, correctly spelled and readable.
+
+FINAL STYLE: Premium GTA VI promotional poster, cinematic Vice City atmosphere, vibrant pink and purple sunset palette, sophisticated character illustration, crisp details, balanced composition and professional graphic design.
+
+FORMAT: 4:5 vertical poster, high resolution, no watermark.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @johnAGI168](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123635139473199611-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2123635139473199611)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A cinematic fashion still photograph captured on a 35mm motion picture camera — an intimate medium portrait of an extraordinarily stunning, movie-star-caliber young woman in a deep crimson bustier dress, standing against a cool slate-gray staircase at night, framed vertically from the waist up in a sultry, breathtaking, and emotionally intense mood.
+
+She possesses top-tier aristocratic bone structure with a razor-sharp V-line jaw, slender swan neck, deeply sculpted collarbones, and fair porcelain skin flushed with a vivid, feverish pink blush across her cheeks and the bridge of her nose. Her elongated, seductive cat-like almond eyes feature ruby-amber irises and heavy, drowsy eyelids looking forward in a breathless half-lidded gaze, paired with plump, glossy cherry-red lips parted slightly to reveal a glimpse of white upper teeth. Her voluminous strawberry-blonde hair flows in soft messy waves, with a single delicate curtain strand draping down between her eyes to the bridge of her nose.
+
+She wears a tailored deep crimson wine-red sweetheart bustier slip dress crafted from rich matte stretch silk, supported by gossamer-thin spaghetti straps, featuring structured boning lines and delicate micro-ruching that accentuate her curvaceous, sculpted silhouette.
+
+The setting is a minimalist, dimly lit architectural hallway in cool slate-blue tones, creating a stark, dramatic color contrast with her warm golden hair and crimson dress. Soft cinematic top-lighting sculpts her facial planes and shoulders, while floating golden dust particles catch the light like shimmering bokeh in the air.
+
+Captured on an 85mm prime lens at f/1.6 for intense subject separation. Real human skin with fine visible pores, soft peach fuzz along the jawline, realistic biological subsurface scattering, detailed flying hair strands, and fine 35mm film grain. Balanced highlight roll-off and velvety shadow tones — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+## [Image prompt by @johnAGI168](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123816138735804606-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2123816138735804606)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.
+
+Framed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.
+
+His textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.
+
+He wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.
+
+The setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.
+
+Captured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+## [Image prompt by @churvikv](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123819465796206817-body-prompt)
+
+[@churvikv](https://x.com/churvikv/status/2123819465796206817)
+
+[Play animation 1](https://www.sandbase.ai/lab/media/prompts/blobs/6d8df70ba2d5789332e8576b08c0e0d6cf8929df3a4fb261049aae32af6e09ca.mp4)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+High-contrast black-and-white conceptual artwork, tall 9:16 vertical composition, mixed-media graphic style. Full bleed edge to edge, no frame, no border, no lettering.
+BACKGROUND: a rich matte black surface with a fine pebbled leather grain and subtle diagonal texture, deepening to pure black at the corners and edges.
+FINGERPRINT: one enormous white fingerprint fills the frame as the dominant graphic element, its outline a wide oval, slightly tapering toward the top. It is drawn not as solid lines but as hundreds of broken dashed strokes and short parallel bars with softly rounded ends, hand-painted with slight thickness variation, some strokes irregular and chipped. The ridges sweep in long concentric arches and whorls, curving up over the crown and down both sides, with a dense tight cluster of concentric rings in the centre.
+TUNNEL: dead centre, the fingerprint ridges part to form a glowing opening — a soft luminous white corridor receding into the distance, its walls a smooth radiant gradient of blurred white and pale grey, brightest at the far end, dissolving into a bright misty haze that halos the centre of the print.
+ZEBRA: inside that opening walks a single zebra, seen from directly behind, moving away from the viewer toward the light. Its body is compact and symmetrical, coat a crisp pattern of black and white vertical stripes, a dark mane standing up in a short brush between two rounded ears, a long thin tail hanging straight down the middle of its back, hindquarters rounded and hind hooves faintly visible in the haze. Its silhouette is sharp and dark against the glowing tunnel, its stripes echoing the ridges of the fingerprint around it.
+LIGHT: soft white backlight pouring out from the tunnel mouth onto the zebra, rim-lighting its ears and flanks, a gentle glow bleeding into the surrounding ridges.
+PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, minimalist, surreal.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123829307579785405-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2123829307579785405)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+GTA VI | BOLD VICE CITY CHARACTER POSTER
+
+Transform the person in the uploaded reference photograph into a stunning Grand Theft Auto VI-inspired character poster, capturing the bold, glamorous, rebellious atmosphere of Vice City and the iconic Rockstar promotional artwork aesthetic.
+
+1. SUBJECT & IDENTITY
+
+Preserve the person's exact facial identity, facial structure, eyes, nose, lips, hairstyle, skin tone, and recognizable features. Maintain natural proportions and realistic anatomy. The person must remain immediately recognizable.
+
+2. EXPRESSION & ATTITUDE
+
+Give the subject a bold, fearless, confident personality.
+
+- Intense, captivating eye contact with the camera.
+- Slightly raised chin and a powerful expression.
+- Effortless charisma with a hint of rebellious attitude.
+- No innocent smiles, shy expressions, or overly cute poses.
+
+3. FASHION & POSE
+
+Choose stylish, luxury Miami-inspired clothing such as a premium open-collar shirt, elegant summer outfit, or fashionable streetwear. Add subtle statement accessories where appropriate. Use a confident, natural pose with slightly angled shoulders, expressive body language, and naturally flowing hair.
+
+4. VICE CITY ENVIRONMENT
+
+Create a vibrant Miami-inspired nighttime or sunset background featuring:
+
+- Tropical palm trees and illuminated skyscrapers.
+- A spectacular pink, purple, and orange sunset.
+- Neon-lit streets and glowing Vice City signs.
+- Luxury sports cars with glossy reflections.
+- A helicopter flying across the skyline.
+- A glamorous tropical nightlife atmosphere.
+
+5. ART STYLE & LIGHTING
+
+Use a premium GTA VI-inspired digital illustration style, combining stylized realism with highly detailed painterly rendering. Add dramatic magenta and purple lighting, warm sunset highlights, deep cinematic shadows, realistic skin textures, and beautiful reflections.
+
+The artwork should resemble high-end video-game promotional art, not generic anime or an ordinary photograph with a filter.
+
+6. GTA VI POSTER DESIGN
+
+Integrate prominent GRAND THEFT AUTO VI typography:
+
+- Recognizable stacked GTA-style lettering.
+- Large VI with a vibrant pink-purple gradient.
+- Bold white lettering with dark outlines.
+- Small Rockstar-inspired yellow star emblem.
+- Keep typography sharp, balanced, and away from the subject's face.
+
+7. FINAL OUTPUT
+
+- Portrait 4:5 aspect ratio.
+- Ultra-detailed, high-resolution artwork.
+- Bold cinematic composition.
+- Vibrant Vice City color palette.
+- Realistic facial identity and anatomy.
+- No watermarks, random text, distorted hands, or unwanted artifacts.
+
+FINAL CREATIVE DIRECTION: The subject should look like the main protagonist of GTA VI — powerful, mysterious, glamorous, fearless, and effortlessly stylish. Combine Rockstar-inspired promotional artwork, luxury Miami fashion, and the rebellious attitude of Vice City into one unforgettable character poster.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @chandrapie](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123836134866444794-body-prompt)
+
+[@chandrapie](https://x.com/chandrapie/status/2123836134866444794)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+ChatGPT Images 2.6  prompt 👇
+
+A cinematic fashion editorial portrait captured on a 35mm motion picture camera — an intimate square-format medium three-quarter profile shot of an exceptionally handsome, cool young East Asian man in his mid-20s, standing against a clean off-white studio wall, showing his complete upper-body silhouette and posture.
+
+Framed from the waist up at a natural 70-degree three-quarter angle: his body and broad shoulders are angled toward the side, with his left arm folded across his waist and his right forearm raised to hold a thin white cigarette casually between his long, elegant fingers. His head is turned in three-quarter profile gazing coolly into the distance, showcasing his sculpted facial contours, sharp jawline, high nose bridge, and a subtle beauty mark beneath his eye.
+
+His textured, messy jet-black hair falls in loose layers across his forehead. He wears vintage round thin-wire glasses with both lenses visible in perspective, accented by a delicate silver chain dangling along his neck, carrying an effortless, aloof, bad-boy expression with a faint half-smirk.
+
+He wears a sleek, fitted dark charcoal-black luxury half-zip knit sweater with the zipper partially open, cleanly outlining his athletic broad shoulders, chest, and arms without any bulky outer coat.
+
+The setting is a minimalist studio with an even light background. Balanced directional key lighting sculpts his entire upper-body silhouette, jawline, and hands with crisp, flattering depth.
+
+Captured on an 85mm prime lens at f/2.0. Natural human skin with fine pores, biological subsurface scattering, tactile knit texture, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+## [GPT Image 2.6 work by @cheoneusin](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2123982388397261268-body-prompt)
+
+[@cheoneusin](https://x.com/cheoneusin/status/2123982388397261268)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124000845410730443-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2124000845410730443)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Preserve the subject’s likeness and surroundings from the reference image, restyled as a candid 1970-1975 slide portrait: era-appropriate sunglasses and accessories, dated fashion, early-70s hair, and environmental details updated to match. Add warm faded reds, slightly crushed blacks, fine analog film grain and a soft vignette. Give it the slightly yellowed, sun-bleached tone of an old family slide, with gentle color shifts in the shadows.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124264088356458941-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2124264088356458941)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+动漫或游戏女性角色 × Q版水彩绘本 × 治愈互动
+
+每张选择两位或多位成年动漫或游戏女性角色，可以来自同一作品，也可以跨作品同框。
+
+保留每位角色标志性的发型、服饰轮廓、配饰与代表色，将其转译为圆润简洁的Q版形象，使角色清晰可辨。人物造型、服饰细节与整体画风统一。
+
+结合角色的性格、能力或经历，设计一个温柔、有趣的共同事件。每位角色以符合自身特点的方式参与，通过动作、视线与彼此的回应，让互动自然可见。
+
+以手绘水彩绘本的方式描绘人物与环境。用轻盈线条、透明叠色和柔和色彩表现形体，保留自然的纸张与水彩质感。
+
+根据事件安排人物数量、距离和位置，可以亲密同框，也可以分布在画面的不同空间。自由变化景别、视角与画面结构，让环境参与叙事，突出人物互动并保留自然的呼吸空间。
+
+每张变化角色组合、互动事件、场景与画面结构。
+
+竖版 9:16，n=10。每次生成一张独立单图，不拼图。
+
+左下签名：深蓝色实心圆点在前，白色手写体 DeepBlue 在后
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124373286272602432-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2124373286272602432)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+INTERNATIONAL CITY TRAVEL ART PRINT COLLECTION
+
+Create a charming, vintage-inspired travel poster featuring [CITY / COUNTRY], illustrated in a distinctive hand-drawn architectural doodle style.
+
+Showcase the city's most iconic landmarks, buildings, monuments, towers, bridges, and recognizable architectural details, arranged together in a dense yet balanced artistic composition. Incorporate a recognizable local element, such as a vintage car, tram, taxi, bicycle, or public transport, in the foreground.
+
+Use bold black ink outlines, intricate hand-drawn details, playful geometric patterns, and slightly imperfect sketch-like textures. Add the city name prominently within the illustration using creative hand-lettered typography.
+
+Present the artwork inside a clean white poster border, surrounded by a vibrant solid-color background that complements the city's identity. Use a limited palette of black, warm white, and one or two bold accent colors.
+
+Overall aesthetic: Minimalist European travel illustration, retro souvenir poster, whimsical architectural line art, screen-print texture, playful composition, and premium collectible wall-art design.
+
+Keep the artwork visually cohesive, highly detailed, charming, and instantly recognizable as a celebration of the destination. Avoid photorealism, 3D effects, gradients, and unnecessary decorative elements.
+```
+
+## [GPT Image 2.6 work by @Just\_sharon7](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124546208442069073-body-prompt)
+
+[@Just_sharon7](https://x.com/Just_sharon7/status/2124546208442069073)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124723328414048351-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2124723328414048351)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally cute, charming and minimalist illustrated travel postcard featuring [CITY], [COUNTRY].
+ART STYLE & COMPOSITION
+A clean, bright white postcard background with a delicate hand-drawn illustration of 4–6 iconic landmarks arranged side by side along a simple horizontal baseline.
+Include the most recognisable architectural landmarks of the destination, illustrated in a playful, slightly imperfect sketch style with fine black outlines, soft pastel watercolour fills and charming architectural details.
+Keep the landmarks simple, recognisable, colourful and beautifully balanced, almost like a little illustrated travel diary.
+COLOUR PALETTE
+Use gentle, cheerful pastel shades inspired by the destination. Soft lavender, peach, butter yellow, powder blue, blush pink and muted coral. Every city should have its own distinctive colour combination.
+TYPOGRAPHY
+At the top, write:
+A LITTLE POSTCARD FROM
+At the bottom, feature the city name in beautiful flowing handwritten script.
+THE LITTLE THOUGHT — SIGNATURE DETAIL
+Place one tiny handwritten sentence in a bottom corner, almost like a personal travel journal note.
+
+Keep this thought small, subtle and intimate.
+FINAL LOOK
+Airy composition, generous white negative space, delicate imperfect ink lines, soft pastel illustrations, whimsical charm and a lovely handmade postcard aesthetic.
+Vertical 4:5 format. Elegant, cute, minimal, nostalgic and timeless.
+No realistic photography, no heavy backgrounds, no excessive decorations, no unnecessary flowers, no clutter, no 3D effects.
+Little thoughts for different destinations
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124843499841548545-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2124843499841548545)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exquisite hand-illustrated architectural travel sketch collage featuring the most iconic landmarks of [CITY], [COUNTRY].
+
+1. COMPOSITION
+
+Arrange 5–7 separate landmark illustrations across a spacious, pure white background. Each landmark should appear as an independent hand-drawn vignette, distributed organically like a beautiful page from an artist’s travel journal.
+
+Vary the scale, angle and perspective of each illustration. Leave generous white space between the sketches.
+
+2. LANDMARKS WITH THEIR NAMES
+
+Include these specific locations, accurately illustrated and individually labelled:
+
+[LANDMARK 1] — [NAME]
+Write the correct landmark name directly beneath or beside each illustration in elegant, delicate handwritten lettering.
+
+3. ILLUSTRATION STYLE
+
+Fine architectural pen sketches combined with loose watercolor washes.
+
+Use delicate black and grey outlines, subtle pencil strokes, soft imperfect ink details and gentle watercolor fills.
+
+Capture authentic architectural details, distinctive silhouettes, surrounding gardens, fountains, streets and geographical features.
+
+4. COLOUR PALETTE
+
+Use a sophisticated destination-inspired palette. Muted terracotta, warm beige, dusty sage green, faded blue, soft ochre and subtle rose.
+
+Colours should look naturally brushed onto textured paper rather than digitally filled.
+
+5. SPECIAL DETAILS
+
+Include one small cultural symbol or iconic emblem associated with the destination.
+
+At the top, write the city name in elegant vintage calligraphy.
+
+Add a tiny handwritten travel-inspired phrase near the bottom.
+
+6. FINAL PRESENTATION
+
+An elegant illustrated travel atlas page, museum-quality architectural sketchbook, vintage European travel journal aesthetic, delicate watercolor and ink technique.
+
+Landscape 3:2 composition, clean white background, sophisticated artistic balance, beautiful negative space.
+
+No photographs, no 3D rendering, no heavy borders, no clutter, no incorrect landmark architecture.
+
+Ensure every landmark label is correctly spelled and clearly readable.
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124850324871758239-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2124850324871758239)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+韓系甜美網球少女 × Tenniscore Fashion × iPhone 自然抓拍
+
+每張隨機塑造一位二十多歲的成年東亞美女，五官清秀甜美，肌膚白皙，身材高挑，曲線明顯，腰腹平坦，雙腿修長，氣質清新俏皮。
+
+韓系甜美網球穿搭，自由組合修身運動上衣、百褶或荷葉邊短裙、長筒襪、運動鞋與精緻配件，款式與配色隨機變化。
+
+隨機選擇網球場景、人物動作、情緒與互動瞬間，呈現自然運動姿態、真實身體慣性，以及飄動的髮絲與裙擺。
+
+iPhone 原生相機抓拍，拍攝距離、角度、機位、景別與構圖完全隨機，呈現朋友隨手拍攝的自然臨場感。
+
+自然環境光，清透低飽和色彩，低 HDR，真實肌膚與衣物質感，輕微動態模糊。
+
+每張獨立抽卡，避免重複構圖與動作。
+
+9:16 直式獨立單圖，不拼圖，不裁切。
+
+左下深藍色實心圓點，後接白色自然手寫極細字體「DeepBlue」。
+
+n=6
+```
+
+## [Image prompt by @ChanJunor23588](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2124889754697429237-body-prompt)
+
+[@ChanJunor23588](https://x.com/ChanJunor23588/status/2124889754697429237)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Masterful cinematic photography, wide horizontal 16:9 frame. Three different adult East Asian women in the same pure-white art studio, huge lightweight white linen curtains, pale wooden floor, soft champagne, apricot and ivory sidelight like a large softbox. They are clearly three distinct people with different faces, body language, and wardrobe, arranged left to right with breathing room between them. Photorealistic fashion editorial, no text, no watermark, no logos, no extra people.  LEFT — glamorous, confident sexy type (mature "onee" beauty, about 27): slightly sharper features, smoky eyes, deep rose lips, long dark hair half-up. She wears a pale champagne-gold silk camisole with thin straps and floral lace, finely tailored and close-fitting on a curvy figure with a full ample bust. Pose: turned three-quarters away, looking back over her right shoulder at the camera with a slow, knowing gaze, weight on one hip. Cool, sensual, commanding.  CENTER — pure, fresh jade-like beauty (about 23): softer rounder face, large clear eyes, naturally pink lips, light makeup, long dark hair loosely down with a few strands at the cheeks. She wears a pale ivory silk camisole with thin straps and delicate lace, lighter and more modest than the others, still elegant. Pose: standing or lightly seated with knees together, hands gently clasped in front, gazing softly toward the window with a shy, luminous expression. Innocent, delicate, quietly pretty.  RIGHT — warm older-sister type (about 26): softer mature features, kind eyes, a gentle genuine smile looking directly at the camera as if speaking to you, hair in a loose elegant bun with a few relaxed strands. She wears a warm apricot-honey silk camisole with thin straps and floral lace. Pose: seated on the pale wooden floor, torso slightly leaning forward in a relaxed welcoming way, one hand resting naturally on the floor, open and calm. Caring, intimate, approachable.  Same studio and lighting quality, but each woman has her own mood in her pocket of light. Exceptionally sharp, lifelike skin texture, soft shadows along the collarbones, delicate lace detail. No malformed hands, no plastic skin, no identical faces.
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125072697982091620-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2125072697982091620)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally charming, whimsical, hand-illustrated tourist map of [CITY], [COUNTRY], featuring its most famous landmarks, historic attractions, neighbourhoods and cultural treasures.
+
+1. OVERALL MAP DESIGN
+
+Create a beautifully illustrated bird’s-eye-view city map on a soft, pale pastel background.
+
+The composition should resemble a hand-painted travel guide or an illustrated page from a vintage children’s atlas.
+
+Include winding white streets, curved roads, a flowing river where geographically appropriate, little bridges, parks, gardens, trees and charming urban details.
+
+The map should feel organic, playful and full of discoveries.
+
+2. ICONIC LANDMARKS — MOST IMPORTANT
+
+Feature 12–16 recognisable attractions distributed throughout the map.
+
+Include a carefully selected combination of:
+
+Famous historical monuments.
+Iconic architectural buildings.
+Museums and cultural attractions.
+Historic squares and streets.
+Religious and heritage sites.
+Beautiful gardens and parks.
+Famous bridges and towers.
+Distinctive neighbourhoods.
+
+Illustrate every attraction as a small, individually detailed architectural vignette, viewed from an attractive elevated perspective.
+
+Preserve the recognisable architectural identity of each landmark.
+
+3. LABEL EVERY PLACE
+
+This is an essential feature.
+
+Write the actual, correct name of every illustrated landmark directly beside or underneath its illustration.
+
+Use neat, small, hand-lettered typography in dark charcoal or black.
+
+Make every label readable, correctly spelled and associated with the correct attraction.
+
+Do not use generic labels or invent landmark names.
+
+4. LITTLE CITY DETAILS
+
+Add charming miniature details throughout the map:
+
+Tiny cars, bicycles and buses.
+Walking people.
+Street trees and benches.
+Local food and cafés.
+Small boats where appropriate.
+Local cultural symbols.
+Traditional architecture.
+Little market scenes.
+
+Include details that make the destination feel alive and authentic.
+
+5. DESTINATION-INSPIRED COLOURS
+
+Use a beautiful muted colour palette inspired by the city’s character.
+
+Soft sage green, dusty blue, warm beige, pale terracotta, muted mustard and gentle pastel shades.
+
+Adapt the colours to each destination rather than repeating exactly the same palette.
+
+6. CITY TITLE
+
+At the bottom centre, display the destination name in beautiful, elegant lettering:
+
+[ CITY NAME ]
+
+Below it, in smaller lettering:
+
+[ COUNTRY NAME ]
+
+7. ARTISTIC FINISH
+
+Delicate hand-drawn outlines, soft watercolor washes, subtle paper texture, charming imperfect illustration, simplified architectural details and beautiful visual storytelling.
+
+The overall result should feel like a collectible illustrated tourist map created by a talented travel illustrator.
+
+Landscape 4:3 composition, clean artistic layout, sophisticated yet playful, plenty of breathing space.
+
+Avoid photorealism, 3D effects, excessive decoration, crowded labels and inaccurate architecture.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125107348020826583-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125107348020826583)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+GTA VI STYLE | REAL-WORLD LOCATION TO CINEMATIC VIDEO GAME ART
+
+Transform the uploaded real-world photographs into stunning, hyper-realistic GTA VI-inspired environmental artwork while preserving the original location, architecture, buildings, streets, landmarks, vehicles, palm trees, people, and overall composition.
+
+1. SCENE & COMPOSITION
+
+Recreate the exact location from the reference photograph. Maintain the original camera angle, perspective, framing, street layout, and recognizable architectural details. Do not add or remove major elements.
+
+2. GTA VI VISUAL STYLE
+
+Transform the realistic photograph into a premium open-world video game environment inspired by GTA VI. Introduce rich cinematic colors, highly detailed textures, realistic reflections, enhanced lighting, vibrant tropical atmosphere, and sophisticated environmental rendering.
+
+3. LIGHTING & COLOR GRADING
+
+Apply a beautiful Miami-inspired sunset aesthetic with vivid pink, orange, purple, and golden tones. Create dramatic skies, warm sunlight, glowing streetlights, subtle atmospheric haze, and realistic wet-surface reflections where appropriate.
+
+4. REALISM & DETAIL
+
+Maintain photorealistic proportions, lifelike vegetation, detailed road textures, realistic vehicles, natural shadows, and sophisticated game-engine rendering. The result should resemble an actual screenshot captured from a next-generation open-world video game, not an illustration or cartoon.
+
+5. FINAL OUTPUT
+
+Create a visually striking before-and-after transformation, with the original photograph above and its GTA VI-inspired recreation below. Preserve the original composition and location identity while delivering an immersive, cinematic Vice City atmosphere.
+
+Aspect Ratio: Match the original reference image.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @WanderingC76](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125139350984036387-body-prompt)
+
+[@WanderingC76](https://x.com/WanderingC76/status/2125139350984036387)
+
+Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A serene, ethereal portrait of a young woman standing in a misty forest at dusk or dawn, captured in profile with her head tilted slightly back and eyes closed in peaceful bliss. She has long, dark, wavy hair catching the soft backlight as it flows gently in the breeze, and one graceful hand raised near her chest and chin. She wears a flowing, draped off-white silk or satin gown that catches the warm golden sunlight filtering through the dense, shadowy trees behind her. The atmosphere is moody, dreamlike, and cinematic, with soft mist, subtle rim lighting on her hair, shoulders, and fabric, deep forest shadows, and a glowing warm sunflare in the background. --ar 4:5
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125177829440852181-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125177829440852181)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門二次元女性角色 × 東方竹編雕塑 × 角色空間輪廓 × Kumi 平行構築。
+
+每張獨立隨機抽取一位熱門二次元成年女性角色，保留抽中角色的經典髮型、五官輪廓、服裝剪影、代表色與標誌性配件。
+
+將角色轉化成一件具有東方工藝美感的當代竹編雕塑。
+
+使用真實竹條、藤條與精密的 Kumi 平行構築技法，讓方形、三角形、圓弧與連續曲線交錯形成具有實際深度的立體人物。
+
+角色的髮型、服裝、肢體與標誌性配件由竹條的彎曲方向、排列密度及空間交叉形成。臉部以局部更精密的竹材組織保留辨識度。
+
+竹條具有真實纖維、自然色差、彎曲張力與合理的固定結構。人物內部保留大量通透空間，可以看見前後交錯的竹材。
+
+雕塑從主要觀看角度呈現完整角色輪廓，從局部細節可以觀察竹條如何連接、轉折與支撐。
+
+自由探索竹材的粗細、曲率、密度與排列節奏，讓人物的姿態與竹編結構共同決定作品形態。
+
+極簡美術館雕塑攝影，柔和自然側光，真實材質與接觸陰影，大面積留白，安靜而具有力量的東方當代藝術氣質。
+
+每張獨立抽取不同角色，重新設計竹編結構、人物姿態、空間輪廓與觀看角度。
+
+9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+n=9
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125198496110432657-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125198496110432657)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門二次元女性角色 × 東方螺鈿漆藝 × 裝飾主義肖像 × 虹彩鑲嵌。
+
+每張獨立隨機抽取一位熱門二次元成年女性角色，保留抽中角色的標誌性髮型、五官、服裝輪廓、代表色與經典配件。
+
+將角色轉化為一幅具有東方工藝美感的高級螺鈿漆藝肖像。
+
+以深邃黑漆為底，使用真實天然貝母切割、拼接與鑲嵌構成人物。依照角色形態自由改變貝片大小、曲率、排列方向與疏密關係。
+
+面部以細小貝片形成精緻五官與柔和曲面，髮束與服裝以流動的貝片排列塑造輪廓和裝飾節奏。
+
+天然貝母呈現細膩的珍珠光澤、虹彩反射、自然色差與清晰鑲嵌接縫。少量金漆沿重要輪廓與配件形成精緻細節。
+
+融合裝飾主義的優美曲線、簡潔形體與圖案秩序，使人物造型與螺鈿工藝自然統一。
+
+自由設計人物姿態、貝片構成、漆面留白與光線方向。以高級工藝品微距攝影呈現真實材料質感。
+
+每張抽取不同角色，獨立構思整件作品。
+
+9:16 直式獨立單圖，每張分別生成，禁止宮格、拼圖或分屏。左下深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+n=9
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125200470910402892-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125200470910402892)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+PERSONALIZED GINGERBREAD COOKIE | 3D ROYAL ICING ART
+
+Transform the person in the uploaded reference photograph into an exquisitely detailed, handcrafted gingerbread cookie sculpture, preserving their recognizable facial features, hairstyle, and overall appearance.
+
+1. COOKIE DESIGN & SILHOUETTE
+
+Create a large, full-body gingerbread cookie shaped precisely like the person, with a beautifully cut silhouette and slightly golden-brown baked edges. The entire figure must be decorated using intricate, professionally piped royal icing, giving it the appearance of an edible miniature sculpture.
+
+2. OUTFIT & DETAILS
+
+Dress the character in a cozy winter outfit:
+
+- A vibrant red knitted beanie with a pom-pom.
+- A cream-colored cable-knit sweater recreated with detailed ivory royal icing.
+- A long red, green, cream, and black tartan scarf with realistic plaid patterns and piped fringes.
+- Black fitted trousers.
+- Black winter boots decorated with white snow-like icing details.
+
+3. FACE & HAIR
+
+Recreate the person's face using smooth, carefully blended icing, maintaining recognizable facial characteristics. Add expressive eyes, delicate eyebrows, a natural smile, and dimensional facial details. Create long, flowing wavy brown hair using individually piped chocolate-colored icing strands.
+
+4. ARTISTIC EXECUTION
+
+Make every clothing texture, hair strand, accessory, and facial feature look like meticulously handcrafted royal icing. Use raised piping, dimensional frosting, subtle shadows, and realistic cookie textures. The result should look like an actual edible artisan gingerbread creation rather than a digital illustration.
+
+5. PHOTOGRAPHY & COMPOSITION
+
+Place the finished cookie flat on a light beige parchment surface, photographed from a slightly elevated overhead angle. Include a small rectangular inset of the original reference photograph in the upper-left corner to demonstrate the transformation.
+
+Warm natural lighting, soft shadows, professional food photography, intricate details, sharp focus, realistic baked texture, elegant winter aesthetic.
+
+Final result: A stunning, photorealistic, personalized gingerbread cookie portrait that looks genuinely handmade by a professional royal icing artist. No text, no watermark.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125228695396766184-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125228695396766184)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+東方傳統器物 × Generative Form Design × 東方極簡。
+
+每張獨立隨機選擇一件東方傳統器物，器物種類、材質、年代、用途與文化來源自由變化。可從陶瓷、青銅、漆器、玉器、竹木器、金銀器、文房器、祭器、日用器、樂器或佩飾中自由抽取，避免集中在同一類器物。
+
+保留抽中器物的核心辨識特徵，從其輪廓、結構、紋樣或使用方式中提取獨特的形態生成規律，發展出具有內在秩序的全新視覺形態。
+
+每張獨立探索不同的生成方式，可表現為分裂、生長、堆疊、旋轉、展開、穿透、折疊、鏤空、流動、重組或拓撲式轉換，不要重複相同的變形機制。
+
+自由選擇色彩、材質、構圖、視角與藝術表現媒介，通過尺度反差、疏密節奏、虛實對比與結構張力，呈現強烈的視覺衝擊力、精密技術美感與東方極簡意境。
+
+三張作品在器物類型、生成機制、畫面構成與整體氣質上都應明顯不同。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+
+左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
+```
+
+## [GPT Image 2.6 work by @lbang\_2580](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125261158563147959-body-prompt)
+
+[@lbang_2580](https://x.com/lbang_2580/status/2125261158563147959)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @Andy4aicreate](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125383268895752541-body-prompt)
+
+[@Andy4aicreate](https://x.com/Andy4aicreate/status/2125383268895752541)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+一张严格九比十六竖版的超现实生物雕塑摄影。画面唯一主体是一件虚构的生命形态雕塑：外形如一只透明钵水母，伞状顶部却是一面微缩黄铜座钟表盘，表盘上没有数字刻度，只有两根纤细的黑色指针。水母的触手垂落向下，末端自然收束成一串黄铜钟摆链，链珠随悬垂角度自然下坠，不悬浮、不违反重力。
+
+雕塑整体以吹制玻璃为主体材质，玻璃通透带着淡淡的深海绿，内部隐约可见极细的气泡纹。钟面与钟摆链部分为抛光黄铜镶嵌，边缘有细腻的做旧痕迹，玻璃与黄铜的接缝处理得自然可信，没有生硬的拼接感。
+
+雕塑安放在一张深色丝绒展台上，展台边缘有细微压痕，背景是纯净的暗灰影棚色，没有任何道具或文字。主光源从左上方四十五度打来，在玻璃表面形成清晰的高光与内部折射光斑，黄铜部分吸收暖光，呈现温润的金色反射；展台表面留下柔和的接触阴影。
+
+整体配色以黄铜金与深海绿为主，辅以暗灰背景与极少量冷白高光，色彩干净、层次分明。雕塑表面材质真实可信，呈现摄影棚产品摄影般的精密质感，不做卡通化处理，不添加多余装饰。
+
+严格九比十六竖版单图。画面中不加任何文字、签名、水印或品牌标志。
+
+—
+
+DeepBlue
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125437183528202247-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2125437183528202247)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally beautiful vintage-inspired illustrated travel postcard collage titled “THE WORLD IN POSTAGE STAMPS” featuring iconic landmarks from different countries.
+
+1. OVERALL COMPOSITION
+
+Create a charming collection of nine beautifully illustrated vintage postage stamps arranged in a sophisticated 3 × 3 scrapbook-style grid.
+
+Place the stamps on a pale mint-green vintage stationery background featuring delicate horizontal notebook lines.
+
+Each stamp should have:
+
+Authentic perforated postage-stamp edges.
+Individual rectangular or square proportions.
+Delicate vintage postal borders.
+Beautifully illustrated architectural subjects.
+Subtle paper texture and nostalgic printed details.
+
+2. LANDMARK COLLECTION
+
+Feature nine different iconic destinations, each represented by its most recognisable landmark.
+
+Automatically select a beautiful international combination or use these destinations:
+
+3. ILLUSTRATION STYLE
+
+Illustrate every landmark in a beautiful vintage travel-stamp aesthetic.
+
+Use:
+
+Delicate hand-painted watercolour illustrations.
+Retro vintage travel-poster artwork.
+Fine architectural detailing.
+Soft pastel colour washes.
+Elegant engraved-style borders.
+Subtle aged-paper printing textures.
+Charming miniature landscape details.
+
+Each stamp should have its own unique artistic colour palette inspired by its destination.
+
+4. COLOUR PALETTE
+
+Use a harmonious combination of:
+
+Pastel mint green.
+Dusty rose pink.
+Warm ivory.
+Powder blue.
+Soft lavender.
+Vintage coral.
+Muted golden yellow.
+Pale turquoise.
+
+Keep the background consistent while allowing each stamp to have its own individual personality.
+
+5. VINTAGE POSTAL DETAILS
+
+Include subtle authentic-looking postal elements such as:
+
+Faded cancellation marks.
+Tiny decorative postal numbers.
+Delicate ornamental borders.
+Small country identifiers.
+Vintage engraved patterns.
+
+Keep the artwork uncluttered and elegant.
+
+6. FINAL PRESENTATION
+
+The final result should resemble a beautifully curated vintage travel stamp collection from an old international travel journal.
+
+Nostalgic, artistic, charming, colourful, sophisticated and collectible.
+
+Square 1:1 composition, perfectly balanced 3 × 3 layout, high-resolution illustration.
+
+IMPORTANT: Every stamp must feature a different destination and its correctly recognisable landmark. Avoid repeating architecture. Keep the perforated edges visible and make the stamps look like individually printed collectible postage stamps.
+```
+
+## [Image prompt by @Gdgtify](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125441849452040314-body-prompt)
+
+[@Gdgtify](https://x.com/Gdgtify/status/2125441849452040314)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+2x2 grid, 16:9, do this for 4 hard decades: 
+# CONSTRAINT SATISFACTION
+VARIABLES = { background, typography, interior_fill, texture }
+CONSTRAINTS:
+  C1: background == "subject relevant doodles"
+  C2: typography == "Massive, heavy, solid white letters spelling '$SUBJECT'."
+  C3: interior_fill == "The white letters act as windows. Inside the letters, there is a dense, repeating pattern of loose, wobbly black ink doodles (Style D)."
+  C4: texture == "Slightly imperfect, hand-drawn lines."
+
+INSTRUCTION:
+Render a high-contrast typographic poster.
+The background is a massive, swirling doodle art inspired by to the topic
+In the center, the word "$SUBJECT" is written in huge, chunky, solid white block letters. 
+Inside the negative space of the white letters, fill it with a dense wallpaper pattern of wobbly, hand-drawn black ink doodles. The doodles should be dozens of tiny, cute, imperfect iterations of objects or creatures related to $ SUBJECT.
+The contrast between the rigid, hypnotic background and the playful, sketchy interior is the core of the design.
+
+OUTPUT: 8K, pure black and white, maximum graphic impact.
+```
+
+## [GPT Image 2.6 work by @octopusaia](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125452125094527287-body-prompt)
+
+[@octopusaia](https://x.com/octopusaia/status/2125452125094527287)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
