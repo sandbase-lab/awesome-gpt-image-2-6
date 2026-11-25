@@ -3551,3 +3551,283 @@ OUTPUT: 8K, pure black and white, maximum graphic impact.
 Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
 
 **Work example: no prompt shared by the author.**
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125456478219968580-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125456478219968580)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門二次元女性角色 × 真人化 × 高度機械化 × iPhone生活抓拍。
+
+每張獨立隨機抽取一位不同作品中的熱門成年二次元女性角色，保留原作五官、髮型、身材比例、服裝輪廓、代表色、標誌性配件與人物氣質。
+
+根據角色的經典造型與能力，將服裝和身體大幅機械化，保留原有人形、真人面容與自然表情。以完整機械形體構成主體，精密結構集中於活動部位，材質與機械設計自由變化。
+
+讓角色自然融入現實生活場景，捕捉具有趣味、反差或情緒的日常瞬間。
+
+iPhone原生相機，朋友視角隨手抓拍，人物自然沉浸於當下。場景、事件、動作、拍攝距離、機位與構圖隨機變化。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
+```
+
+## [Image prompt by @Aiwithkami](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125476933056217417-body-prompt)
+
+[@Aiwithkami](https://x.com/Aiwithkami/status/2125476933056217417)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally sophisticated, contemporary architectural art poster featuring [LANDMARK NAME], [CITY], [COUNTRY].
+
+1. GIANT TYPOGRAPHIC COMPOSITION
+
+Feature one enormous, oversized uppercase letter associated with the destination name as the central graphic element.
+
+The letter should dominate the composition, extending almost across the entire poster.
+
+Use bold, elegant, geometric typography with distinctive curves and negative spaces.
+
+2. LANDMARK INTEGRATION
+
+Seamlessly integrate a highly detailed architectural photograph or realistic architectural illustration of [LANDMARK NAME] into and across the oversized letter.
+
+The landmark should appear to emerge from the typography, partially overlap its boundaries and interact naturally with its shape.
+
+Preserve the landmark’s authentic architectural details, proportions and recognisable silhouette.
+
+Create an artistic double-exposure effect where the architecture and typography become one unified visual composition.
+
+3. DISTINCTIVE COLOUR TREATMENT
+
+Choose a unique colour palette inspired by the destination’s cultural identity, national colours and architectural character.
+
+Use two or three contrasting colours within the oversized typography.
+
+Apply translucent colour overlays across selected sections of the landmark, creating a beautiful combination of architectural photography, coloured light and graphic shapes.
+
+Every new destination must receive a different colour combination. Never repeat palettes.
+
+4. TEXTURE & BACKGROUND
+
+Use a warm ivory, soft white or subtle textured paper background.
+
+Introduce delicate architectural sketch marks, distressed ink textures, faded photographic grain and subtle print imperfections around the central composition.
+
+Keep the surrounding space clean and uncluttered.
+
+5. EDITORIAL TYPOGRAPHY
+
+Include the following information:
+
+[LANDMARK NAME]
+
+[CITY NAME]
+
+[COUNTRY NAME]
+
+Add small vertical typography along one side, geographical coordinates and a subtle destination-inspired tagline.
+
+Use sophisticated editorial typography with carefully balanced spacing.
+
+6. ART DIRECTION
+
+Luxury architectural editorial design, experimental typography, architectural double exposure, contemporary Swiss graphic design, oversized letterforms, cinematic monochromatic photography, translucent colour blocking and minimalist gallery poster aesthetics.
+
+7. FINAL PRESENTATION
+
+Create a visually striking, intellectual and artistic collectible landmark poster.
+
+The architecture must remain recognisable while becoming an integral part of the oversized letter.
+
+Vertical 4:5 composition, premium art-print quality, exceptional visual balance and sophisticated negative space.
+
+Avoid ordinary travel-poster layouts, decorative clutter, excessive colours and generic typography.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125477759329943922-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125477759329943922)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Transform the uploaded reference photograph into an ultra-realistic, breathtaking winter portrait titled “Frost Kissed.” Preserve the woman's exact facial features, identity, skin tone, hairstyle, and natural appearance, as well as the dog's original breed, facial features, and appearance.
+
+1. SUBJECT & COMPOSITION
+
+Create an intimate close-up winter photograph of the woman wearing a chunky dusty-rose knitted beanie and a cozy cream-colored winter sweater. She is gently holding her fluffy dog close to her chest, with her face leaning affectionately toward the dog. The dog is wrapped comfortably in the embrace, looking slightly toward the camera.
+
+2. FROST EFFECT
+
+Cover the woman's beanie, eyebrows, eyelashes, loose strands of hair, sweater, and the dog's fur with delicate, intricate frost crystals. Add naturally formed tiny ice particles and realistic snowflakes resting on their surfaces. The frost should look physically realistic, as if they have spent time together in freezing winter weather. Include beautifully detailed white crystalline eyelashes without distorting her eyes or facial features.
+
+3. ENVIRONMENT & LIGHTING
+
+Set the scene in a snowy winter forest with softly blurred evergreen trees in the background. Add gentle falling snow, a cold atmospheric haze, and subtle natural winter daylight. Use soft diffused lighting that highlights the frost crystals while maintaining realistic skin texture and natural facial tones.
+
+4. PHOTOGRAPHIC STYLE
+
+Ultra-photorealistic professional winter photography, cinematic close-up composition, shallow depth of field, beautiful natural bokeh, extremely detailed frost textures, realistic individual hair strands, sharp facial details, soft cool winter color grading, and professional DSLR photography.
+
+IMPORTANT: Maintain the original identity of both the woman and the dog. Do not change their facial structure, expressions, proportions, or recognizable characteristics. Avoid artificial-looking skin, excessive frost, cartoon effects, or exaggerated beauty filters.
+
+Final result: A magical yet believable, intimate winter photograph that looks like a real professional outdoor photoshoot captured during a beautiful frost-covered morning.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @ChanJunor23588](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125488804584886573-body-prompt)
+
+[@ChanJunor23588](https://x.com/ChanJunor23588/status/2125488804584886573)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Masterful cinematic photography, wide horizontal 16:9 frame. Three different adult East Asian women in the same pure-white art studio, huge lightweight white linen curtains, pale wooden floor, soft champagne, apricot and ivory sidelight like a large softbox. They are clearly three distinct people with different faces, body language, and wardrobe, arranged left to right with breathing room between them. Photorealistic fashion editorial, no text, no watermark, no logos, no extra people.  LEFT — glamorous, confident sexy type (mature "onee" beauty, about 27): slightly sharper features, smoky eyes, deep rose lips, long dark hair half-up. She wears a pale champagne-gold silk camisole with thin straps and floral lace, finely tailored and close-fitting on a curvy figure with a full ample bust. Pose: turned three-quarters away, looking back over her right shoulder at the camera with a slow, knowing gaze, weight on one hip. Cool, sensual, commanding.  CENTER — pure, fresh jade-like beauty (about 23): softer rounder face, large clear eyes, naturally pink lips, light makeup, long dark hair loosely down with a few strands at the cheeks. She wears a pale ivory silk camisole with thin straps and delicate lace, lighter and more modest than the others, still elegant. Pose: standing or lightly seated with knees together, hands gently clasped in front, gazing softly toward the window with a shy, luminous expression. Innocent, delicate, quietly pretty.  RIGHT — warm older-sister type (about 26): softer mature features, kind eyes, a gentle genuine smile looking directly at the camera as if speaking to you, hair in a loose elegant bun with a few relaxed strands. She wears a warm apricot-honey silk camisole with thin straps and floral lace. Pose: seated on the pale wooden floor, torso slightly leaning forward in a relaxed welcoming way, one hand resting naturally on the floor, open and calm. Caring, intimate, approachable.  Same studio and lighting quality, but each woman has her own mood in her pocket of light. Exceptionally sharp, lifelike skin texture, soft shadows along the collarbones, delicate lace detail. No malformed hands, no plastic skin, no identical faces.
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125493004811325810-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2125493004811325810)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create a spectacular surreal architectural environment featuring an enormous sculptural staircase constructed from oversized rectangular stone blocks.
+
+Use brutalist architectural elements, monumental walls, geometric platforms, layered structures and dramatic architectural depth.
+
+Incorporate architectural details inspired by the cultural identity of [CITY, COUNTRY].
+
+The environment should resemble an exclusive contemporary art museum or an extraordinary architectural installation.
+
+2. FASHION MODELS
+
+Feature two elegant female fashion models positioned at different heights on the monumental staircase.
+
+* One model gracefully ascending the lower staircase.
+* Another model standing confidently on an elevated architectural platform.
+* Elegant poses, sophisticated expressions and natural body proportions.
+* High-fashion runway attitude and editorial presence.
+
+Dress them in avant-garde couture outfits inspired by the destination’s cultural heritage, modern fashion and contemporary luxury design.
+
+Use beautiful silhouettes, dramatic fabrics, sculptural dresses and distinctive accessories.
+
+3. SCULPTURAL ART ELEMENTS
+
+Introduce oversized contemporary art installations integrated into the architecture.
+
+Include one or two striking sculptural objects inspired by the destination’s artistic traditions.
+
+The sculptures should appear monumental, mysterious and visually captivating.
+
+4. MAGAZINE ART DIRECTION
+
+At the very top, feature enormous elegant serif typography:
+
+VOGUE
+
+Use refined editorial lettering in a sophisticated champagne-gold or warm ivory tone.
+
+Place the country name in small, delicate uppercase lettering beneath or within the masthead.
+
+Add minimal editorial cover lines around the composition without obstructing the models or architecture.
+
+5. PHOTOGRAPHY AND LIGHTING
+
+Luxury international fashion magazine photography.
+
+* Cinematic architectural composition.
+* Soft diffused natural lighting.
+* Subtle shadows and muted earthy tones.
+* Sophisticated grey, stone, charcoal and warm beige palette.
+* Exceptional architectural textures.
+* Editorial depth and realistic human anatomy.
+* Medium-format fashion photography aesthetic.
+
+6. FINAL PRESENTATION
+
+The final image should look like an exclusive international Vogue fashion editorial photographed inside an extraordinary architectural installation.
+
+Surreal, sophisticated, artistic, monumental, contemporary and visually unforgettable.
+
+Vertical 4:5 magazine-cover composition, photorealistic, exceptionally detailed, premium editorial quality.
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125511278970257598-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125511278970257598)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+《圓的無限可能》× 康定斯基幾何抽象 × 萬物形態轉譯 × 實驗藝術。
+
+每張獨立隨機抽取一個具有創作價值的主題，將其核心特徵、內在結構或情感關係轉譯為圓形藝術。
+
+以大小不一的圓形作為基本視覺單元，透過尺度、疏密、排列、嵌套、透明疊色與空間關係，建立具有主題意義的視覺秩序。
+
+根據抽中的主題，自由選擇最適合的藝術媒介、材質、色彩、構圖與呈現方式，探索平面與立體、具象與抽象之間的無限可能。
+
+每張具有不同的創意機制與視覺表現，形成具有獨立藝術價值的原創作品。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
+```
+
+## [Image prompt by @ChanJunor23588](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125584838791184880-body-prompt)
+
+[@ChanJunor23588](https://x.com/ChanJunor23588/status/2125584838791184880)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Masterful cinematic photography, wide horizontal 16:9 frame. Three different adult East Asian women in the same pure-white art studio, huge lightweight white linen curtains, pale wooden floor, soft champagne, apricot and ivory sidelight like a large softbox. They are clearly three distinct people with different faces, body language, and wardrobe, arranged left to right with breathing room between them. Photorealistic fashion editorial, no text, no watermark, no logos, no extra people.  LEFT — glamorous, confident sexy type (mature "onee" beauty, about 27): slightly sharper features, smoky eyes, deep rose lips, long dark hair half-up. She wears a pale champagne-gold silk camisole with thin straps and floral lace, finely tailored and close-fitting on a curvy figure with a full ample bust. Pose: turned three-quarters away, looking back over her right shoulder at the camera with a slow, knowing gaze, weight on one hip. Cool, sensual, commanding.  CENTER — pure, fresh jade-like beauty (about 23): softer rounder face, large clear eyes, naturally pink lips, light makeup, long dark hair loosely down with a few strands at the cheeks. She wears a pale ivory silk camisole with thin straps and delicate lace, lighter and more modest than the others, still elegant. Pose: standing or lightly seated with knees together, hands gently clasped in front, gazing softly toward the window with a shy, luminous expression. Innocent, delicate, quietly pretty.  RIGHT — warm older-sister type (about 26): softer mature features, kind eyes, a gentle genuine smile looking directly at the camera as if speaking to you, hair in a loose elegant bun with a few relaxed strands. She wears a warm apricot-honey silk camisole with thin straps and floral lace. Pose: seated on the pale wooden floor, torso slightly leaning forward in a relaxed welcoming way, one hand resting naturally on the floor, open and calm. Caring, intimate, approachable.  Same studio and lighting quality, but each woman has her own mood in her pocket of light. Exceptionally sharp, lifelike skin texture, soft shadows along the collarbones, delicate lace detail. No malformed hands, no plastic skin, no identical faces.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125586366348345532-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125586366348345532)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create a beautiful, hand-painted Japanese watercolor illustration capturing a poetic, candid moment from everyday life. The artwork should have the delicate charm of traditional Japanese illustration, combined with contemporary fashion sketching and expressive watercolor techniques.
+
+1. ART STYLE & TECHNIQUE
+
+Use soft, translucent watercolor washes, delicate pencil outlines, loose ink detailing, and subtle hand-drawn imperfections. Incorporate visible watercolor pigment variations, gentle color bleeding, layered brushstrokes, and beautifully textured handmade ivory paper. The illustration should feel genuinely painted by a skilled traditional artist, not digitally rendered.
+
+2. SUBJECT & STORYTELLING
+
+Depict a young woman in an elegant yet natural everyday moment. She could be walking beneath a windblown umbrella, enjoying autumn leaves, standing by the seaside, catching falling petals, or playfully holding her hat against a gentle breeze.
+
+Capture spontaneous movement, graceful body language, flowing clothing, and subtle facial expressions. Her outfit should feature beautiful contemporary Japanese-inspired street fashion, including oversized shirts, flowing skirts, knitted sweaters, scarves, and understated accessories.
+
+3. COLOR PALETTE & ATMOSPHERE
+
+Use a sophisticated palette of muted pastel shades, dusty rose, warm beige, soft sage green, powder blue, faded mustard, and earthy browns. Keep the background predominantly warm ivory with subtle paper grain, generous negative space, and minimal environmental details.
+
+4. COMPOSITION & DETAILS
+
+Create a full-body or three-quarter composition with an organic, editorial illustration layout. Add delicate environmental elements such as drifting autumn leaves, flower petals, gentle rain, birds, grass, or flowing fabric to create movement and atmosphere.
+
+Include subtle ground shadows and loose watercolor washes beneath the subject. Avoid overly detailed backgrounds or heavy outlines.
+
+5. FINAL AESTHETIC
+
+The finished artwork should feel whimsical, nostalgic, peaceful, uplifting, and effortlessly elegant — like a page from a beautifully illustrated Japanese art journal.
+
+Authentic traditional watercolor appearance, delicate artistic craftsmanship, natural proportions, expressive movement, exquisite paper texture, understated beauty, and timeless editorial illustration.
+
+Aspect ratio: 3:4 or 4:5.
+Quality: High-detail traditional watercolor artwork, no photorealism, no 3D rendering, no digital gloss, no watermark.
+```
