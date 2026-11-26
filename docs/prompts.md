@@ -3946,3 +3946,235 @@ Create a premium glossy 3D "designer toy" render of the subject(s) using the upl
 ```
 
 This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125874450914795819-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125874450914795819)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+ETHEREAL BLUE BUTTERFLY PORTRAIT | CINEMATIC JAPANESE NIGHT GARDEN PHOTOGRAPHY
+
+Create an ultra-realistic, dreamy cinematic portrait of a beautiful young adult woman sitting gracefully on weathered stone steps in a traditional Japanese garden at night. The atmosphere should feel magical, romantic, and atmospheric, combining authentic low-light portrait photography with subtle fantasy elements.
+
+1. SUBJECT & APPEARANCE
+
+A beautiful young woman with delicate natural facial features, luminous realistic skin, soft red lips, and dark brown hair styled in a loose, slightly messy low bun with wispy face-framing bangs. Her expression is gentle, serene, and slightly mysterious. She looks directly toward the camera with a relaxed, captivating gaze.
+
+2. OUTFIT & STYLING
+
+She wears an elegant traditional Japanese yukata with a distinctive two-tone design:
+
+- One half features an ivory-white fabric with large black butterfly patterns.
+- The other half is deep charcoal black with delicate white botanical line patterns.
+- Traditional overlapping neckline, wide kimono sleeves, and a neatly tied waist sash.
+
+The fabric should have realistic folds, soft textures, and natural draping.
+
+3. POSE & COMPOSITION
+
+The woman sits naturally on wide, aged stone garden steps, with one knee slightly raised and one hand resting gently on her knee while the other supports her body against the stone surface. Her upper body is slightly angled toward the camera, with her head subtly tilted.
+
+Capture a medium-to-full-body portrait from a slightly low camera angle, creating an intimate editorial composition. Her posture should feel elegant, relaxed, and candid rather than artificially posed.
+
+4. MAGICAL BUTTERFLY EFFECT
+
+Surround her with numerous glowing electric-blue and cyan butterflies of different sizes. Some butterflies gently hover near her face and shoulders, while others rest on her clothing and float through the foreground and background.
+
+Include several large, softly out-of-focus butterflies close to the camera lens to create beautiful depth and dimensionality. Their translucent wings emit a delicate blue bioluminescent glow, illuminating nearby surfaces with subtle cyan reflections.
+
+The butterflies should look detailed, delicate, and naturally integrated into the photograph rather than like artificial graphics.
+
+5. ENVIRONMENT & LIGHTING
+
+Set the scene in a lush Japanese garden at night, featuring:
+
+- Traditional Japanese stone lanterns emitting warm amber light.
+- Moss-covered stone steps and natural rocks.
+- Dark trees, dense foliage, and subtle garden greenery.
+- A softly illuminated background with atmospheric depth.
+
+Create a beautiful contrast between warm golden lantern illumination and cool electric-blue butterfly lighting. Add subtle blue rim lighting around her hair and shoulders, with gentle warm light illuminating her face.
+
+6. CAMERA & PHOTOGRAPHIC STYLE
+
+Professional cinematic portrait photography, shot on an 85mm portrait lens, shallow depth of field, realistic optical bokeh, natural skin texture, detailed fabric rendering, soft highlight roll-off, subtle film grain, and beautifully balanced exposure.
+
+The final image should resemble a high-end Japanese fantasy fashion editorial captured with a professional full-frame camera. Photorealistic, atmospheric, visually rich, and emotionally captivating.
+
+Aspect Ratio: 9:16 vertical portrait.
+
+Quality: Ultra-detailed, photorealistic, cinematic low-light photography, natural anatomy, realistic hands, authentic fabric textures, no artificial CGI appearance, no text, no watermark.
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125909313579548702-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125909313579548702)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門虛構女性角色 × Blind Embossing × 無墨浮雕印刷 × 極簡紙藝。
+
+每張獨立隨機抽取一位不同的熱門成年虛構女性角色，保留其標誌性造型與人物氣質。
+
+將角色轉化為一幅精緻的無墨壓凸或壓凹藝術作品，利用紙張表面的細微高低起伏構成人物五官、髮束、服裝輪廓與標誌性配件。
+
+人物形態透過真實紙張纖維、浮雕邊緣及柔和側光自然顯現，在光影變化中呈現細膩的立體層次。
+
+角色名稱及其對應的作品、企劃或品牌名稱，同樣以無墨壓印工藝呈現，與人物形成統一的版面設計。
+
+自由選擇紙張材質、色彩、浮雕深度、人物姿態與構圖。真實高級藝術印刷品攝影，細膩觸感，大面積留白，具有收藏級藝術出版物的氣質。
+
+嚴格9:16直式獨立單圖，每張分別生成，不自動裁切。
+
+左下角以無墨壓凸工藝呈現品牌署名：實心圓點，後接 Helvetica Neue Medium 無襯線字體「DeepBlue」，圓點與文字均與紙張同色，具有清晰的浮雕邊緣與細膩光影。
+
+n=6
+```
+
+## [Image prompt by @AaqibVx](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125935803608260651-body-prompt)
+
+[@AaqibVx](https://x.com/AaqibVx/status/2125935803608260651)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+-
+Create an extraordinary, ultra-photorealistic 8K cinematic fashion editorial photograph titled **“BEYOND ORDINARY — THE ART OF BEING DIFFERENT.”**
+
+**IDENTITY PRESERVATION:**
+Use my uploaded photograph as the exact identity reference. Preserve my face 100% — identical facial structure, eyes, nose, lips, jawline, hairstyle and natural skin tone. Absolutely no face replacement, beautification, artificial whitening or facial modifications.
+
+**THE CONCEPT:**
+Place me inside a breathtaking contemporary architectural art installation featuring enormous sculptural geometric structures, curved architectural walls, unusual suspended elements and beautiful contrasting colours. The environment should look like a real, exclusive architectural exhibition, not a fantasy or digitally generated world.
+
+**OUTFIT:**
+A beautifully tailored premium deep burgundy oversized blazer, elegant ivory inner shirt, perfectly fitted charcoal trousers and sophisticated minimal leather shoes. No wristwatch. No unnecessary jewellery.
+
+**ICONIC POSE:**
+Capture me sitting naturally on an unconventional sculptural architectural bench, one arm resting casually, the other hand relaxed near my knee. Body slightly turned away from the camera, face looking directly into the lens with a calm, confident expression. Effortless personality, absolutely no exaggerated model pose.
+
+**CINEMATOGRAPHY:**
+Shot on a professional full-frame cinema camera with an 85mm portrait lens. Natural directional afternoon sunlight, realistic shadows, beautiful depth of field, subtle atmospheric contrast, authentic skin texture, individually detailed hair and physically accurate fabric textures.
+
+**COLOUR GRADING:**
+Sophisticated burgundy, warm ivory, muted terracotta and subtle architectural neutrals. Rich yet natural colours, premium editorial film grading.
+
+**FINAL QUALITY:**
+Exceptional photorealism, professional international fashion magazine photography, cinematic composition, realistic anatomy, lifelike details, 8K clarity, refined luxury art direction.
+
+**STRICT NEGATIVE INSTRUCTIONS:**
+No AI-looking face, no plastic skin, no artificial whitening, no extra fingers, no distorted hands, no unrealistic body proportions, no cartoon effects, no excessive HDR, no fake bokeh, no text, no logos, no watermark.
+
+Aspect ratio: 4:5 vertical portrait.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @Ziha\_ai](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125972504040943855-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2125972504040943855)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Transform the uploaded photograph into a 3:4 vertical diptych poster, divided horizontally into two equal-height sections.
+
+Upper Half — Original Photography
+
+Preserve the original photograph faithfully, maintaining its authentic photographic quality, composition, colors, lighting, and subject details. Do not add any text.
+
+Lower Half — Japanese Retro Flat Illustration
+
+Reinterpret the same scene in a Japanese retro flat illustration style, featuring thick, rounded black outlines, a limited color palette, and solid, flat color fills.
+
+Behind the main subject, incorporate dense, sharply defined black-and-white screen-printed polka dots, with uniform size and consistent spacing.
+
+Independently generate a meaningful 2–4-word English headline and complementary supporting text inspired by the visual content and atmosphere of the photograph. Use ultra-thin typography and an asymmetrical editorial layout. Avoid repetitive or predefined design templates.
+
+The illustration, typography, and graphic symbols should collectively occupy approximately 70% of the lower section, leaving the remaining space as generous, intentional negative space.
+
+Incorporate a moderate number of thematic graphic elements that complement the subject and strengthen the visual narrative.
+
+Visual Aesthetic: Japanese vintage graphic design, retro editorial illustration, bold rounded contours, screen-printing aesthetics, minimalist composition, playful visual storytelling, and sophisticated typography.
+
+Avoid: Award logos, gradients, 3D effects, excessive decoration, and generic template-based layouts.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @johnAGI168](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125994239326830643-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125994239326830643)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A cinematic romantic portrait captured on a 35mm motion picture camera — an intimate vertical medium shot of an exceptionally gorgeous and handsome young East Asian couple sharing a joyful moment indoors, with the woman happily sitting atop the man's broad shoulders against a terracotta damask wallpaper background.
+
+Both individuals are pure East Asian with top-tier movie-star facial features. The woman features breathtaking idol beauty: large sparkling dark eyes with subtle aegyo-sal crinkling in pure delight, fair luminous porcelain skin, and a radiant open smile. Her long, voluminous dark-brown wavy hair is held by a thin black headband; her left hand rests gently in his hair while her right arm stretches upward, pointing excitedly toward the upper left. She wears an oversized relaxed burgundy-red cotton t-shirt dress.
+
+The man is a strikingly handsome young East Asian man with a chiseled jawline, straight high nose bridge, and bleached sandy-blonde textured spiky hair. Wearing small silver hoop earrings and a black crewneck cotton t-shirt, he looks forward with a fond, affectionate half-smile, his strong hands holding her legs securely over his shoulders.
+
+The setting is an elegant room with dark terracotta damask floral patterned wallpaper. Soft, flattering portrait lighting accentuates their East Asian facial planes with subtle, luminous skin highlights.
+
+Captured on an 85mm prime lens at f/2.2. Real human skin with fine visible pores, biological subsurface scattering, textured cotton weave, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126005633980014821-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126005633980014821)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+JAPANESE ANIME TRAVEL ILLUSTRATION | DESTINATION [DESTINATION]
+
+Create a beautifully detailed Japanese anime-style travel illustration of [Destination], in a vertical 2:3 aspect ratio, full bleed.
+
+Capture a quiet, candid moment during a real journey, featuring an original adult woman in her mid-twenties in the foreground. Make the destination's authentic architecture, streets, or iconic scenery clearly recognizable and equally important to the composition.
+
+Adapt her appearance, hairstyle, natural hair color, clothing, and accessories to the destination, climate, and season. Give her natural facial features, proportionate eyes with restrained highlights, subtle shading, minimal blush, and a relaxed, expressive appearance. Her emotion should feel genuine and understated rather than posed.
+
+Create a natural interaction with the surroundings. She might watch a passing train, admire distant mountains, notice falling snow, explore a local street, or observe a shop window. Use relaxed shoulders, believable body language, natural hand placement, and casual interactions with travel belongings such as a bag, camera, or scarf. Avoid direct eye contact unless it makes sense within the scene.
+
+Use a waist-up or three-quarter composition from eye level or a slightly low viewpoint. Let the woman occupy approximately 35–45% of the frame, preserving generous space for the surrounding scenery. Include a gentle breeze moving a few loose strands of hair.
+
+Preserve the destination's recognizable architectural silhouettes, authentic materials, realistic street proportions, and geographically accurate scenery. Use one believable viewpoint rather than combining unrelated landmarks.
+
+Render everything with refined hand-drawn Japanese anime linework, delicate dark navy contours, elegant layered hair details, and precise, restrained cel shading. Use clean, softly angular shadow shapes and natural skin tones.
+
+Develop a sophisticated color palette inspired by the destination and season, with atmospheric lighting, muted midtones, controlled luminous highlights, and beautiful warm–cool contrasts. Balance intricate environmental details with enough visual breathing room.
+
+Overall mood: Warm, peaceful, observant, and quietly cinematic, like a beautifully illustrated memory from a meaningful journey. Preserve youthful charm through natural expressions, thoughtful composition, and delicate artistic details.
+
+Avoid: Exaggerated sparkling eyes, star-shaped pupils, heavy blush, doll-like proportions, forced smiles, coy poses, idol styling, fantasy clothing, excessive hair accessories, glossy plastic skin, and light-novel cover aesthetics.
+
+Technical restrictions: No photorealism, 3D rendering, airbrushed shading, excessive bloom, glitter effects, text, logos, borders, or watermarks. Generate for new york
+```
+
+## [Image prompt by @Andy4aicreate](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126019163009286328-body-prompt)
+
+[@Andy4aicreate](https://x.com/Andy4aicreate/status/2126019163009286328)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+一张魅力十足的复古旅行海报，表现智利的瓦尔帕莱索，采用手绘建筑涂鸦风格。
+
+画面把城市最可辨认的景象组织成密集而平衡的构图：颜色斑驳的山坡房屋沿陡街层层叠起，开敞的缆车车厢沿坡上行，灯柱之间缠绕着纵横的架空缆线。前景加入一件本地标志物：一辆饱经风雨的货运缆车厢，正沿山坡向上攀行。
+
+使用粗黑墨线、细密手绘细节、呼应满墙壁画的俏皮几何纹样，以及略带不完美的素描质感。在画面上沿用富有创意的手写字体醒目写出「VALPARAÍSO」。
+
+作品置于干净的白色海报边框内，外边是鲜明的钴蓝底色。配色限定为黑、暖白、钴蓝，并以晒褪的珊瑚红作为唯一强调色。
+
+整体气质：拉丁美洲极简旅行插画、复古纪念品海报、俏皮建筑线描、丝网印刷质感、轻松构图与可收藏的墙饰设计。
+
+画面需完整、细致、迷人，一眼就能认出瓦尔帕莱索。避免写实摄影、三维效果、渐变和不必要的装饰。不出现真实品牌名、标志或水印。
+
+—
+
+Goodman
+```
