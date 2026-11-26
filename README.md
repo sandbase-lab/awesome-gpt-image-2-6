@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**134 examples: 110 prompts · 24 work examples** · Lab snapshot: 2026-11-25T21:07:40.317Z.
+**138 examples: 114 prompts · 24 work examples** · Lab snapshot: 2026-11-26T07:30:05.772Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -4305,6 +4305,135 @@ Authentic traditional watercolor appearance, delicate artistic craftsmanship, na
 Aspect ratio: 3:4 or 4:5.
 Quality: High-detail traditional watercolor artwork, no photorealism, no 3D rendering, no digital gloss, no watermark.
 ```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2125720938847322209)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/039ecf81a14747896cd26ca953e6293438cc87d2fd150272c8ba941b8f88a719.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9f1a892a7a463f0d5841058d1f8a340913e08d823d1c85909ca0efca3461ee97.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/12332f8c67327381637b2f4561eb1c86eb6c095af1198d51af5b5baf4d4b0edc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3d3513283e70bf26a7eb6f2fce4f7a07fe8b0048315a70becb7b7755a8462771.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/00cb4a9fa35256c2906114d23a67ebc62e1c1b5c818f6413e643187fa11f1cc8.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1fe0e206be2ad000187a0c2763123e02fe20f276f99bccfc7126336708f0cd13.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/2bc00ffe440ed222ccb875276d6d3b4ea00b044228c63d7bce52ddd975c795cf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125720938847322209-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Extreme Macro Photography × 沉浸式微型視點 × 尺度錯覺 × 視覺雙關。
+
+不同生活領域具有高度辨識度、趣味性、話題性或文化共鳴的物品，分別構思其最令人意外的微觀視覺意象。同組物品、視覺聯想與構圖各不相同，一件物品只生成一張。
+
+將觀察視點縮小至物品的微觀尺度，自由探索其內部、表面與局部結構，利用真實形態、材質、色彩、空間關係及光學現象，發掘具有強烈視覺反差的雙重意象。
+
+讓觀眾第一眼被奇異景象吸引，仔細觀察後發現熟悉物品的標誌性細節，產生意想不到的認知反轉。所有視覺錯覺源於物品自身的真實結構。
+
+根據每件物品的獨特特徵，自由設計拍攝視點、構圖、色彩、光線與攝影技法，兼具視覺衝擊力、探索趣味與真實微觀攝影質感。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
+```
+
+## [Image prompt by @johnAGI168](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125792403743297654-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2125792403743297654)
+
+[![Image prompt by @johnAGI168](https://www.sandbase.ai/lab/media/prompts/blobs/280f273c8448be97177f1d8d6d805a44a31f539e7ec64e89bbd24a666ddcbe41.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125792403743297654-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A cinematic night still photograph captured on a 35mm motion picture camera — an intimate 3:4 vertical side-profile chest-up portrait of a cool, strikingly beautiful young East Asian woman standing on a high-rise balcony at night, gazing pensively into the dark cityscape.
+
+She features refined, melancholic East Asian facial features: fair pale porcelain skin, a delicate straight nose, sharp jawline, and long-lashed, drowsy dark eyes looking sideways away from the camera. Her jet-black straight hair is styled in a distinctive hime-cut wolf bob — thick blunt bangs grazing her eyes, sharp jaw-length blunt side locks framing her cheek, and shaggy layered strands at the nape. Her visible left ear is adorned with multiple edgy silver and black ear cuffs and small hoop piercings. A thin lit cigarette rests casually between her lips, with a delicate wisp of translucent gray smoke curling upward into the cool night air.
+
+She wears an oversized matte black leather utility jacket with a high popped collar and snap-button detail, layered over a crisp off-white collared shirt peeking at the throat.
+
+The setting is an urban rooftop terrace with dark metal railings overlooking a sprawling metropolitan night skyline. Out-of-focus skyscrapers dotted with cool glowing windows sit beneath brooding charcoal clouds. The color palette is a moody, desaturated monochromatic slate-gray cinema grade, with cool ambient city skylight softly catching her hair, profile, and leather collar.
+
+Captured on an 85mm cinema prime lens at f/1.8 for rich night bokeh. Real human skin with fine pores, subtle biological subsurface scattering, tactile matte leather grain, wispy smoke physics, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125825694693564441-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2125825694693564441)
+
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/0e643763a7f1361c4b9175671a4962c11fcb04c58c2b84ad007e81a2792c6961.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125825694693564441-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+PREMIUM KOREAN FASHION MAGAZINE COVER | CINEMATIC EDITORIAL PHOTOGRAPHY
+
+Create a stunning, ultra-realistic luxury fashion magazine cover inspired by contemporary Korean fashion editorials. The design should combine professional fashion photography, elegant magazine typography, beautiful seasonal environments, and sophisticated editorial art direction.
+
+1. HERO MODEL & FASHION STYLING
+
+Feature a beautiful, photogenic young adult female model as the main subject. Give her a naturally confident pose, an expressive yet effortless facial expression, realistic skin texture, and professionally styled hair.
+
+Dress her in a carefully coordinated, fashionable outfit that reflects the selected season and editorial concept. Pay close attention to fabric textures, garment structure, accessories, colors, and styling details.
+
+The model should command attention while maintaining a natural, relaxed editorial presence.
+
+2. ENVIRONMENT & SEASONAL CONCEPT
+
+Place the model in a visually captivating real-world environment that complements the fashion story.
+
+Choose an appropriate setting such as a romantic winter garden filled with deep red roses, a charming summer fruit market with colorful produce, or a bright school rooftop beneath a beautiful blue sky.
+
+Build the environment with realistic architectural details, natural vegetation, atmospheric depth, and carefully controlled background elements. The setting should feel like a professionally photographed fashion campaign rather than a digitally constructed backdrop.
+
+3. MAGAZINE MASTHEAD & TYPOGRAPHY
+
+Place a large, oversized luxury magazine title across the upper section of the cover. Use elegant high-contrast serif typography with refined proportions, sophisticated spacing, and a premium editorial appearance.
+
+Allow the model to naturally overlap portions of the magazine title, creating depth and the authentic appearance of a professionally designed fashion publication.
+
+Use complementary typography colors such as crimson red, ivory white, burgundy, or elegant neutral tones.
+
+4. EDITORIAL HEADLINES & COVER DETAILS
+
+Add a selection of beautifully arranged magazine headlines around the model.
+
+Include a prominent seasonal headline, smaller supporting editorial descriptions, and a subtle issue label such as SUMMER ISSUE, WINTER ISSUE, or SCHOOL ISSUE.
+
+Use a combination of sophisticated serif headlines and clean uppercase sans-serif typography. Keep the text balanced and readable without distracting from the main subject.
+
+All text should be correctly spelled, professionally aligned, and integrated naturally into the composition.
+
+5. LIGHTING & PHOTOGRAPHIC QUALITY
+
+Use professional fashion-editorial photography with natural cinematic lighting, realistic shadows, beautifully controlled highlights, and subtle film-inspired color grading.
+
+Capture fine details in the model's hair, skin, clothing, accessories, and surrounding environment. Maintain realistic proportions, natural facial features, and authentic photographic depth.
+
+The final image should have the visual quality of a high-end international fashion magazine photographed by a professional editorial photographer.
+
+6. FINAL ART DIRECTION
+
+Create a visually striking yet sophisticated magazine cover with a strong editorial hierarchy. Balance the oversized masthead, model, seasonal environment, and supporting headlines to achieve a polished, collectible magazine aesthetic.
+
+Visual style: Contemporary Korean fashion editorials, luxury magazine covers, cinematic seasonal photography, sophisticated typography, photorealistic fashion campaigns.
+
+Output: Vertical 9:16 composition, full-bleed photography, premium editorial finish, ultra-realistic details, no watermark, no borders, no social media interface elements.
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125826260169642035-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2125826260169642035)
+
+[![Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/media/prompts/blobs/28e04dde207e6c0ebb1e872effa2b4dd5cf844189a35f2c665e6a40319baf8ae.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2125826260169642035-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Create a premium glossy 3D "designer toy" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
 
 ## Contributing and rights
 

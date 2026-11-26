@@ -1,6 +1,6 @@
 {
   "slug": "gpt-image-2-6",
-  "synced_at": "2026-11-25T21:07:40.317Z",
+  "synced_at": "2026-11-26T07:30:05.772Z",
   "sources": [
     {
       "key": "x-direct",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": {
-    "portrait": 60,
-    "other": 57,
+    "portrait": 62,
+    "other": 59,
     "ad-creative": 1,
     "character": 12,
     "ui": 1,
@@ -5239,6 +5239,159 @@
         "note": {
           "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
           "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125720938847322209-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "other",
+      "prompt": "Extreme Macro Photography × 沉浸式微型視點 × 尺度錯覺 × 視覺雙關。\n\n不同生活領域具有高度辨識度、趣味性、話題性或文化共鳴的物品，分別構思其最令人意外的微觀視覺意象。同組物品、視覺聯想與構圖各不相同，一件物品只生成一張。\n\n將觀察視點縮小至物品的微觀尺度，自由探索其內部、表面與局部結構，利用真實形態、材質、色彩、空間關係及光學現象，發掘具有強烈視覺反差的雙重意象。\n\n讓觀眾第一眼被奇異景象吸引，仔細觀察後發現熟悉物品的標誌性細節，產生意想不到的認知反轉。所有視覺錯覺源於物品自身的真實結構。\n\n根據每件物品的獨特特徵，自由設計拍攝視點、構圖、色彩、光線與攝影技法，兼具視覺衝擊力、探索趣味與真實微觀攝影質感。\n\n9:16直式獨立單圖，每張分別生成，不自動裁切。\n左下深藍色實心圓點，後接白色自然手寫體「DeepBlue」。\n\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/039ecf81a14747896cd26ca953e6293438cc87d2fd150272c8ba941b8f88a719.jpg",
+        "/lab/media/prompts/blobs/9f1a892a7a463f0d5841058d1f8a340913e08d823d1c85909ca0efca3461ee97.jpg",
+        "/lab/media/prompts/blobs/12332f8c67327381637b2f4561eb1c86eb6c095af1198d51af5b5baf4d4b0edc.jpg",
+        "/lab/media/prompts/blobs/3d3513283e70bf26a7eb6f2fce4f7a07fe8b0048315a70becb7b7755a8462771.jpg",
+        "/lab/media/prompts/blobs/00cb4a9fa35256c2906114d23a67ebc62e1c1b5c818f6413e643187fa11f1cc8.jpg",
+        "/lab/media/prompts/blobs/1fe0e206be2ad000187a0c2763123e02fe20f276f99bccfc7126336708f0cd13.jpg",
+        "/lab/media/prompts/blobs/2bc00ffe440ed222ccb875276d6d3b4ea00b044228c63d7bce52ddd975c795cf.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2125720938847322209",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125720938847322209",
+        "published_at": "Wed Nov 25 22:39:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "edc894eb216ffb2b3a83e36a1c2fd2b5c756932a8db0f281c4e21cd5301bd051",
+        "run_id": "4d67f12d-4c1a-4d46-8574-e2aef2f84212",
+        "raw_sha256": "eb31f944f89fd81d6eade308530cbe7a42ab3b252336669699ad29de3303f1f2",
+        "result_media_ids": [
+          "2125647141452570625",
+          "2125647140773056512",
+          "2125647141473484800",
+          "2125647141486174210",
+          "2125647141473587200",
+          "2125647141481893888",
+          "2125647141469335552"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125792403743297654-body-prompt",
+      "title": "Image prompt by @johnAGI168",
+      "title_zh": "@johnAGI168 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A cinematic night still photograph captured on a 35mm motion picture camera — an intimate 3:4 vertical side-profile chest-up portrait of a cool, strikingly beautiful young East Asian woman standing on a high-rise balcony at night, gazing pensively into the dark cityscape.\n\nShe features refined, melancholic East Asian facial features: fair pale porcelain skin, a delicate straight nose, sharp jawline, and long-lashed, drowsy dark eyes looking sideways away from the camera. Her jet-black straight hair is styled in a distinctive hime-cut wolf bob — thick blunt bangs grazing her eyes, sharp jaw-length blunt side locks framing her cheek, and shaggy layered strands at the nape. Her visible left ear is adorned with multiple edgy silver and black ear cuffs and small hoop piercings. A thin lit cigarette rests casually between her lips, with a delicate wisp of translucent gray smoke curling upward into the cool night air.\n\nShe wears an oversized matte black leather utility jacket with a high popped collar and snap-button detail, layered over a crisp off-white collared shirt peeking at the throat.\n\nThe setting is an urban rooftop terrace with dark metal railings overlooking a sprawling metropolitan night skyline. Out-of-focus skyscrapers dotted with cool glowing windows sit beneath brooding charcoal clouds. The color palette is a moody, desaturated monochromatic slate-gray cinema grade, with cool ambient city skylight softly catching her hair, profile, and leather collar.\n\nCaptured on an 85mm cinema prime lens at f/1.8 for rich night bokeh. Real human skin with fine pores, subtle biological subsurface scattering, tactile matte leather grain, wispy smoke physics, and fine 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.",
+      "images": [
+        "/lab/media/prompts/blobs/280f273c8448be97177f1d8d6d805a44a31f539e7ec64e89bbd24a666ddcbe41.jpg"
+      ],
+      "author": "johnAGI168",
+      "source_url": "https://x.com/johnAGI168/status/2125792403743297654",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125792403743297654",
+        "published_at": "Thu Nov 26 03:22:59 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "ChatGPT Images 2.6  📷 prompt 👇",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a1f2325ce6be2d48c611c31b8120082923c221ed8405fb42a26376e35743e166",
+        "run_id": "c24a5452-6a41-48ca-82b3-54e9b8b24527",
+        "raw_sha256": "a8071e6b1ad921916ad1d55ccb1bc5d85cdda6ae9599afb9b517c62f66883b68",
+        "result_media_ids": [
+          "2125792389679779840"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125825694693564441-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "other",
+      "prompt": "PREMIUM KOREAN FASHION MAGAZINE COVER | CINEMATIC EDITORIAL PHOTOGRAPHY\n\nCreate a stunning, ultra-realistic luxury fashion magazine cover inspired by contemporary Korean fashion editorials. The design should combine professional fashion photography, elegant magazine typography, beautiful seasonal environments, and sophisticated editorial art direction.\n\n1. HERO MODEL & FASHION STYLING\n\nFeature a beautiful, photogenic young adult female model as the main subject. Give her a naturally confident pose, an expressive yet effortless facial expression, realistic skin texture, and professionally styled hair.\n\nDress her in a carefully coordinated, fashionable outfit that reflects the selected season and editorial concept. Pay close attention to fabric textures, garment structure, accessories, colors, and styling details.\n\nThe model should command attention while maintaining a natural, relaxed editorial presence.\n\n2. ENVIRONMENT & SEASONAL CONCEPT\n\nPlace the model in a visually captivating real-world environment that complements the fashion story.\n\nChoose an appropriate setting such as a romantic winter garden filled with deep red roses, a charming summer fruit market with colorful produce, or a bright school rooftop beneath a beautiful blue sky.\n\nBuild the environment with realistic architectural details, natural vegetation, atmospheric depth, and carefully controlled background elements. The setting should feel like a professionally photographed fashion campaign rather than a digitally constructed backdrop.\n\n3. MAGAZINE MASTHEAD & TYPOGRAPHY\n\nPlace a large, oversized luxury magazine title across the upper section of the cover. Use elegant high-contrast serif typography with refined proportions, sophisticated spacing, and a premium editorial appearance.\n\nAllow the model to naturally overlap portions of the magazine title, creating depth and the authentic appearance of a professionally designed fashion publication.\n\nUse complementary typography colors such as crimson red, ivory white, burgundy, or elegant neutral tones.\n\n4. EDITORIAL HEADLINES & COVER DETAILS\n\nAdd a selection of beautifully arranged magazine headlines around the model.\n\nInclude a prominent seasonal headline, smaller supporting editorial descriptions, and a subtle issue label such as SUMMER ISSUE, WINTER ISSUE, or SCHOOL ISSUE.\n\nUse a combination of sophisticated serif headlines and clean uppercase sans-serif typography. Keep the text balanced and readable without distracting from the main subject.\n\nAll text should be correctly spelled, professionally aligned, and integrated naturally into the composition.\n\n5. LIGHTING & PHOTOGRAPHIC QUALITY\n\nUse professional fashion-editorial photography with natural cinematic lighting, realistic shadows, beautifully controlled highlights, and subtle film-inspired color grading.\n\nCapture fine details in the model's hair, skin, clothing, accessories, and surrounding environment. Maintain realistic proportions, natural facial features, and authentic photographic depth.\n\nThe final image should have the visual quality of a high-end international fashion magazine photographed by a professional editorial photographer.\n\n6. FINAL ART DIRECTION\n\nCreate a visually striking yet sophisticated magazine cover with a strong editorial hierarchy. Balance the oversized masthead, model, seasonal environment, and supporting headlines to achieve a polished, collectible magazine aesthetic.\n\nVisual style: Contemporary Korean fashion editorials, luxury magazine covers, cinematic seasonal photography, sophisticated typography, photorealistic fashion campaigns.\n\nOutput: Vertical 9:16 composition, full-bleed photography, premium editorial finish, ultra-realistic details, no watermark, no borders, no social media interface elements.",
+      "images": [
+        "/lab/media/prompts/blobs/0e643763a7f1361c4b9175671a4962c11fcb04c58c2b84ad007e81a2792c6961.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2125825694693564441",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125825694693564441",
+        "published_at": "Thu Nov 26 05:35:16 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "79bc917531a568e0d33f7c3d81848f4520d37d5cd0509ca2d9c4d1e7a22e1d11",
+        "run_id": "641bd1cd-d1bb-40d1-acfe-2b922b2ba9d6",
+        "raw_sha256": "3dab8eaae879833a1571a292b4bf22a61af89e66e1d7647347819e5bf4f8483f",
+        "result_media_ids": [
+          "2125825683419226112"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125826260169642035-body-prompt",
+      "title": "Image prompt by @Naiknelofar788",
+      "title_zh": "@Naiknelofar788 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create a premium glossy 3D \"designer toy\" render of the subject(s) using the uploaded image as the only reference. Render one floating head per person (no duplication), cropped cleanly below the jaw with a visible neck and full head comfortably framed. Style: high-quality vinyl figure with ultra-smooth, simplified forms, rounded volumes, and strong glossy reflections across key facial areas. Hair should be sculpted, glossy, and stylized, with embedded playful accessories. Include oversized retro wraparound sunglasses with vibrant, matching frame/lens colors. Use strong studio lighting with pronounced highlights. Background: blue sky with soft clouds.",
+      "images": [
+        "/lab/media/prompts/blobs/28e04dde207e6c0ebb1e872effa2b4dd5cf844189a35f2c665e6a40319baf8ae.jpg"
+      ],
+      "author": "Naiknelofar788",
+      "source_url": "https://x.com/Naiknelofar788/status/2125826260169642035",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125826260169642035",
+        "published_at": "Thu Nov 26 05:37:31 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "54202a9518ed50105405bf177385775cf144b5b23633ef1159b42034eebb2b55",
+        "run_id": "01fd0bdd-88d8-47eb-995e-8514de485c85",
+        "raw_sha256": "a52e257cb2e766de658b06e987743c6983eaa447d86061f08aadd57cb5e42959",
+        "result_media_ids": [
+          "2125826247888670720"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
         }
       }
     }
