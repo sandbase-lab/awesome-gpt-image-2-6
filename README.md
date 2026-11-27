@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**145 examples: 121 prompts · 24 work examples** · Lab snapshot: 2026-11-26T21:05:08.182Z.
+**154 examples: 130 prompts · 24 work examples** · Lab snapshot: 2026-11-27T21:05:11.805Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -4692,6 +4692,345 @@ Automatically indexed from a photo/GIF post with an explicit prompt. Model attri
 —
 
 Goodman
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126130876665012704)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/d9eccce902b84f6174a408dc17d116af56061605c95fe823bf84759be5e66af3.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/76880b37ff0f8289a8551d1f7fcfb9f1a8990899e01bfee1eb009cbb1d1a0540.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/8eda1b3188a1915727b1909ab8176bb6dc870f0d224f736e3e003e55ddf460e6.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f9b3a739bb8cad14642a3b0a6edfae53583675621dbc73fd51dde145de8a3f44.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6199c6df534ed10c68ea59056a035cb294776784ba568ba67085e6d94d0d92a0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126130876665012704-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門虛構女性角色 × Glyph-based Portrait × 字形構築 × 極簡文字藝術。
+
+每張獨立隨機抽取一位不同的熱門成年虛構女性角色，從角色代表色中選擇一色作為主墨色。
+
+提取角色最具辨識度的髮型、五官神態與標誌性造型，將其轉譯為高度概括的字形結構。
+
+以角色名稱中的文字及字母作為唯一的人物造型單元，利用字形自身的曲線、筆畫、轉折與內部留白構築人物。
+
+透過字形的尺度、旋轉、排列與方向變化，使每組文字直接承擔相應的人物造型功能。所有人物細節均源於可辨識的字形，字形之外保持純淨紙白。
+
+保留足以辨認角色的核心特徵，兼具文字可讀性、造型趣味與藝術抽象感。
+
+近白紙底，以纖細字體排出完整角色名及對應作品名稱。自由探索字體、字形組合、人物視角與構圖。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+## [Image prompt by @AaqibVx](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126194329379315944-body-prompt)
+
+[@AaqibVx](https://x.com/AaqibVx/status/2126194329379315944)
+
+[![Image prompt by @AaqibVx](https://www.sandbase.ai/lab/media/prompts/blobs/37ab6fc1cad2992df7b91d88eba50be97c961e883bd079a5ad105e7a067a630f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126194329379315944-body-prompt)
+[![Image prompt by @AaqibVx](https://www.sandbase.ai/lab/media/prompts/blobs/e141cf5cb059cea1c9f73ea8d86bd5a0602fb61093a6dcc2440aba9a900a5047.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126194329379315944-body-prompt)
+[![Image prompt by @AaqibVx](https://www.sandbase.ai/lab/media/prompts/blobs/9ce4a1935bd43e07ab5c2a53b5ff98cf97e7ce48bc1265868be089d88837a139.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126194329379315944-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+-
+Create an absolutely breathtaking, ultra-photorealistic luxury fashion editorial photograph inspired by the uploaded reference image. Transform the entire scene into an extraordinary, world-class cinematic fashion campaign that looks like it was photographed for an exclusive international luxury magazine.
+
+**1. SUBJECT & IDENTITY**
+
+Preserve the original woman's exact facial identity, facial structure, eyes, nose, lips, natural proportions and authentic skin texture. Maintain her natural beauty without artificial beautification or facial reconstruction.
+
+**2. ICONIC POSE & EXPRESSION**
+
+Keep the beautiful seated composition but make the pose more artistic and effortlessly elegant. Her head is gently tilted, eyes softly closed, with one oversized sweater sleeve resting delicately against her cheek. Her posture should look natural, graceful and emotionally expressive.
+
+**3. EXCLUSIVE DESIGNER WARDROBE**
+
+- An oversized, exceptionally luxurious deep burgundy cable-knit sweater with intricate realistic stitching and exquisite fabric texture.
+- Elegant black fitted inner top.
+- Premium flowing ivory-white tailored trousers.
+- A delicate diamond-inspired silver bow pendant necklace.
+- Beautiful long, naturally layered chocolate-brown hair with soft dimensional highlights.
+
+Every clothing detail should look genuinely expensive and professionally styled.
+
+**4. EXTRAORDINARY LUXURY BACKGROUND**
+
+Create an enchanting premium photography studio with a sophisticated dusty-rose and champagne-pink interior.
+
+Include:
+- Exquisite fresh pink roses arranged in a luxury crystal vase.
+- Beautiful warm golden fairy lights creating cinematic bokeh.
+- Elegant plush ivory furniture.
+- A premium soft teddy bear subtly placed in the background.
+- Delicate ambient lighting with beautiful depth and visual separation.
+
+The environment should feel like a luxurious private editorial photoshoot, not an ordinary bedroom.
+
+**5. CINEMATIC LIGHTING**
+
+Use sophisticated three-dimensional cinematic lighting:
+- Soft golden key light illuminating the face.
+- Delicate blush-pink ambient reflections.
+- Subtle cool highlights in the hair.
+- Deep, rich burgundy shadows.
+- Beautiful natural skin luminosity.
+
+Preserve realistic skin colour. Absolutely no artificial whitening, plastic skin or excessive retouching.
+
+**6. PROFESSIONAL CAMERA & PHOTOGRAPHY**
+
+Photographed using a Hasselblad medium-format camera with an 85mm portrait lens aesthetic. Professional studio photography, f/1.8 depth of field, razor-sharp facial details, creamy background bokeh, exquisite tonal range and premium editorial composition.
+
+**7. FINAL VISUAL SIGNATURE**
+
+The final result must look like a genuine luxury fashion magazine campaign: sophisticated, romantic, visually captivating, artistic, timeless and instantly eye-catching.
+
+Exceptional 8K detail, ultra-realistic photography, premium cinematic colour grading, realistic anatomy, intricate fabric details and professional retouching.
+
+**STRICT NEGATIVE INSTRUCTIONS:** No face changes, no identity replacement, no artificial skin whitening, no cartoon appearance, no excessive makeup, no distorted hands, no extra fingers, no unnatural anatomy, no cheap-looking clothing, no oversaturated colours, no text, no logos and no watermark.
+
+**OUTPUT:** Vertical 9:16 composition, premium luxury fashion editorial, iconic cinematic masterpiece.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126197239974592592)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/b890a5238bf7d29167dbd5036ca8179e7369e64fc9342ed49d77ede00a0b42b2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/cf4be299c0c5e55376f732aa797259b30ebf45d546c22dc92b2ba62d9a5c20ef.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/d405fe54366b959bcf54974cb50d7896eab16505e891026c310523ca6c8031a4.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3cfcaec0dcb7fdd8ad9fde8d5a164ba81beb01c1616b473adf2dedd31880b6b9.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/ce1dc34130464afc777bda09bae28e05bfa7916dd30d8b4848c26198c55c5e3a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/bca3a30c14cef6a60c356f30b2ca03395a56f95967b6921a55aa60876442619f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126197239974592592-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門虛構女性角色 × High-Key Luminous Dissolution × 1970年代日本極簡平面設計。
+
+每張獨立隨機抽取一位熱門成年虛構女性角色，保留其標誌性造型、代表色與人物氣質。
+
+將角色轉化為一幅極簡高調光藝術肖像。強烈而柔和的白色逆光使人物輪廓逐漸消融於明亮背景，局部保留精緻五官、髮絲、服裝輪廓及極淡的角色代表色。
+
+利用細微明暗差異、柔和光暈與若隱若現的輪廓，使角色彷彿正在光中消失，仍具有鮮明的身份辨識度。
+
+以纖細修長的字體、寬鬆字距及精緻留白，排版角色名稱及其對應的作品、企劃或品牌名稱。
+
+自由變化人物姿態、觀看角度、消融程度與版面構成。高級藝術海報質感，大面積留白，安靜、純粹而富有詩意。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=9
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126237467150028807-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126237467150028807)
+
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/30fb14ab8ea286eb39d2af68a2e8b00c6198f48a11fce6df44d8525fbfacbccf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126237467150028807-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an ultra-realistic winter portrait photograph of a beautiful young adult woman sitting in a snow-covered outdoor setting surrounded by dense evergreen pine trees heavily blanketed in fresh snow. She has natural, shoulder-length dark brown hair with snowflakes resting gently on it, delicate facial features, rosy cheeks, and a warm, genuine smile with slightly squinted eyes.
+
+She wears a soft, oversized light blue teddy-fleece winter coat, a thick fluffy pastel pink knitted scarf wrapped comfortably around her neck, and white fluffy gloves. She gently holds her hands close to her body, creating a cozy winter pose.
+
+Capture the scene as an intimate close-up portrait from a slightly elevated camera angle, with her face as the main focal point. Soft snowflakes fall naturally throughout the frame, with some appearing slightly blurred in the foreground for depth. The background features beautiful snow-covered pine branches.
+
+Use soft, diffused natural winter daylight, cool pastel tones, realistic skin texture, subtle pink undertones, delicate highlights, and a dreamy snowy atmosphere. Authentic candid photography, shallow depth of field, professional DSLR quality, beautifully balanced composition, photorealistic details, 4:5 portrait aspect ratio, no text, no watermark.
+```
+
+## [Image prompt by @glum\_ai](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126242376851300706-body-prompt)
+
+[@glum_ai](https://x.com/glum_ai/status/2126242376851300706)
+
+[![Image prompt by @glum\_ai](https://www.sandbase.ai/lab/media/prompts/blobs/e52050bd1a28baa37a94bd1c3729b63f53aaf6eec12530da272e5b00047c3b69.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126242376851300706-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+入力画像の人物・キャラクターをできるだけ維持し、背景を白い余白と大胆なペイントスプラッシュで構成した、躍動感のある現代アート風の抽象空間にしてください。大小の飛沫と伸びやかな色の流れを一つの動きにまとめ、密度の高い部分と広い余白でメリハリを作る。被写体に合う鮮やかな数色と暗い引き締め色を選び、顔と輪郭の周囲には白い余白を確保する。ペイントは人物から離れた背景面の模様として描き、被写体の領域へ飛沫や色を一切重ねない。元の大きさと位置をできるだけ保ち、元の影がある場合は生かして白い床面へ自然につなげる。
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126253744048554148)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/7aebce7aada96e478d42ac6f536ea8522b4c2729a043f6ff2f5e1b0773638457.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/5523714178d822ebea9e573d5a2f72e4503116de17a973343ed40a2a8083b7e9.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/7cc4975965bb6d9d35ea5b3305ebbf9ee37fe2a5b806b31fe23f398841a1b824.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/caeb46801d8bfb6fd85a713fad439bc037950a96e7e920fd97d2ea5eff409454.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/b633195acc500e26db35735f4a682577c006198ff528f9a3f8b894c6402c81a2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/2972a7c26eadd45911bebdc72cb9f1aef1f5831b2073a6319aa8a1a34d236d49.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126253744048554148-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門虛構女性角色 × Prismatic Dispersion × 光譜殘像 × 實驗性光學藝術。
+
+每張獨立隨機抽取一位熱門成年虛構女性角色，保留其標誌性造型、代表色與人物氣質。
+
+將角色轉化為一幅具有光學色散特徵的藝術肖像，使人物局部輪廓在光線折射、色彩分離與透明疊影中逐漸消融。
+
+從清晰的人物形態自然過渡至細膩的光譜色帶、半透明殘像與柔和光暈，使角色彷彿由光線重新構成。
+
+根據角色自身的色彩與造型特徵，自由設計光譜的方向、密度、透明度及空間關係。
+
+以精緻纖細的字體排版角色名稱及其對應的作品、企劃或品牌名稱，讓文字與光學構成自然融合。
+
+自由變化背景、人物姿態、光學機制與構圖。純淨通透，大面積留白，具有實驗攝影與當代光學藝術的美感。
+
+9:16直式獨立單圖，每張分別生成，不自動裁切。
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126290527549317468-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2126290527549317468)
+
+[![Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/media/prompts/blobs/a4b4d822ece4abc9e99de87d72459673aa1e98e208f16ab663ae2f5435d36b5c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126290527549317468-body-prompt)
+[![Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/media/prompts/blobs/deb1e0e8f36e3e76651675ca2d24b1419919c18cc05ab57935d894b9235e523c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126290527549317468-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an exceptionally charming, whimsical travel illustration featuring [CITY NAME], [COUNTRY], in a playful hand-drawn editorial illustration style.
+
+1. CENTRAL COMPOSITION
+
+Create a large, irregular circular or organic-shaped illustrated window in the centre of the canvas.
+
+Inside this window, bring together the destination’s most iconic landmarks, architecture, transportation and cultural identity in one beautiful miniature travel scene.
+
+The composition should feel like a little illustrated world full of stories and discoveries.
+
+2. ICONIC LANDMARKS
+
+Feature 1–3 recognisable landmarks of the destination.
+
+Preserve their authentic architectural silhouettes and distinctive details while simplifying them into charming hand-drawn illustrations.
+
+3. LOCAL CULTURAL ELEMENTS
+
+Include 2–4 colourful objects representing everyday life and local culture, such as:
+
+Traditional food and drinks.
+Local transportation, buses, trains, bicycles or boats.
+Traditional clothing or cultural objects.
+Famous local street-life elements.
+Small symbols associated with the destination.
+
+Arrange these objects naturally in the foreground and around the landmarks.
+
+4. ARTISTIC STYLE
+
+Whimsical hand-drawn digital illustration, soft cartoon-inspired architecture, delicate ink outlines, playful proportions, simplified shapes and subtle hand-painted details.
+
+Combine flat colours with gentle shading and light textured brushwork.
+
+5. BACKGROUND & DECORATION
+
+Use a warm cream or pale pastel background with a subtle speckled paper texture.
+
+Surround the central illustration with an imperfect, flowing brushstroke border in a destination-inspired accent colour.
+
+Add tiny decorative marks, soft clouds, little birds and organic shapes to create a playful atmosphere.
+
+6. COLOUR PALETTE
+
+Choose a unique harmonious palette inspired by the destination.
+
+Use cheerful yet sophisticated colours, with warm earthy shades, soft pastels and a few vibrant accents.
+
+Never repeat the same colour combination across different destinations.
+
+7. TYPOGRAPHY
+
+Add the city name elegantly, either above or below the illustration.
+
+Use charming handwritten or playful editorial typography.
+
+Include the country name in smaller lettering.
+
+8. FINAL ART DIRECTION
+
+A fusion of illustrated travel journal, whimsical children’s atlas, modern editorial artwork and vintage postcard aesthetics.
+
+Square 1:1 composition, beautifully balanced, charming, colourful, detailed but not overcrowded.
+
+Make every destination visually unique and instantly recognisable.
+
+No photorealism, no 3D effects, no generic landmarks, no watermarks.
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126303668983238817-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126303668983238817)
+
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/d98a5a2a7b94a151092dd35005f1841ea05b47eac1cf1a513fafe8f5e7289ba6.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126303668983238817-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW
+
+Create an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening.
+
+OUTFIT:
+She wears an oversized, luxurious brown fur coat with rich, realistic fur texture and a large black Russian ushanka fur hat featuring a small traditional red star emblem. Her hands are covered in oversized matching brown fur mittens, with one mitten gently raised near her lips, creating a cozy, sophisticated winter pose.
+
+APPEARANCE:
+Blonde hair falling naturally around her face, delicate facial features, subtle natural makeup, softly flushed cheeks, and a calm, thoughtful expression. She gazes slightly to the side, away from the camera.
+
+BACKGROUND:
+The iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind her, illuminated by warm golden architectural lighting. Deep lavender-blue winter twilight sky, subtle falling snowflakes, and a snow-covered Red Square.
+
+PHOTOGRAPHY STYLE:
+High-end editorial winter fashion photography, candid street-style aesthetic, realistic skin texture, intricate fur details, soft direct camera flash, balanced warm and cool lighting, shallow depth of field while keeping the Kremlin recognizable, cinematic color grading, authentic Russian winter atmosphere.
+
+COMPOSITION:
+Vertical 9:16 portrait, waist-up framing, subject positioned centrally in the foreground, natural pose, slightly off-camera gaze, professional DSLR photography, photorealistic, exceptional detail.
+
+No artificial appearance, no watermark, no text.
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126311879857549543)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/d3fad56999b6c60b0c37a89cadbe9854a45fa8b452f4c6a3cd3b5ac27f9c4377.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6edc33a48ea0254f364fef2bce3046ac490eb8eaa114dbb2a894a071c22e03df.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/38ba6a9e683cc2bca572e8931fa0b1076700f9cf72089f1715a9bf4d8d1e68b7.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9509ff6dab3e09dd915a41b8c0e7c55115cd591e2466a62c159b01a45e491b4d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6b3d656086e12ef16ee15910065e122896d2a5e76da383403c76db05a42d5ef4.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1989adc5e7877e609e33e05061f867a004c10d691eb2342be9ccd527d93e1e06.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126311879857549543-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門成年動漫遊戲女性角色 × 中國外銷紋章瓷 × 餐桌視覺喜劇。
+
+每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色。先選她最具辨識度的一個招牌動作、能力、道具或習慣，再從這個特徵出發，設計一樁出乎意料的餐桌小事。讓她的性格或能力決定事情怎麼發生，也可以讓食客無意中惹到她。
+
+把角色畫成瓷盤主紋章裡的手繪釉彩，保留標誌性造型、神情與姿態。用一個清楚的接點，讓她的手勢、道具或輪廓與立體的真食物或餐具接合。真物在接點附近留下看得見的結果，例如被扯緊的麵條、被拖歪的水果、被頂起的食物，或與動作方向吻合的痕跡。抓住事情正在發生的一瞬，讓表情補上最後一拍。
+
+讓角色、接點和結果落在同一條容易追蹤的視線上。縮成手機預覽，仍能看懂發生了什麼。認出角色後，能再讀出一層原作趣味。盤面以一個主紋章為焦點，邊飾疏朗。自由變化器形、釉彩、拍攝角度與構圖，同組的角色、食物和笑點各不相同。自然餐桌攝影，平面釉彩貼合瓷面，真食物保有立體質感與自然陰影。
+
+ 9:16 直式，按原生畫幅構圖。每張分別生成，逐張輸出獨立單圖。左下放純色深藍實心圓點，後接白色自然手寫體「DeepBlue」。
+
+n=9
 ```
 
 ## Contributing and rights
