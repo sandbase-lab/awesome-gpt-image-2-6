@@ -1,6 +1,6 @@
 {
   "slug": "gpt-image-2-6",
-  "synced_at": "2026-11-27T21:05:11.805Z",
+  "synced_at": "2026-11-28T21:05:29.477Z",
   "sources": [
     {
       "key": "x-direct",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": {
-    "portrait": 74,
-    "other": 63,
+    "portrait": 80,
+    "other": 67,
     "ad-creative": 1,
     "character": 12,
     "ui": 1,
@@ -6025,6 +6025,423 @@
         "note": {
           "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
           "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126508537883037710-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "《華夏七朝・貼身衣裳》× 歷史服飾圖鑑 × Editorial 人像 × 東方書法海報設計。\n\n本組共生成7張，從以下七種歷史女性內衣及對應下裝中不放回隨機抽取，七種各出現一次，每張只呈現一個朝代。\n\n漢代・抱腹：平面絲帛衣片圍裹腹部，以上下繫帶固定，自然形成布料褶皺。搭配漢代多片拼接的繫腰長裙，裙身自然垂墜。\n\n魏晉・兩當：前後兩片相對平直的衣身，肩部連接，兩側分片繫合。搭配魏晉多幅拼接長裙，裙身舒展，腰間繫束。\n\n唐代・訶子（推測復原）：略具挺度的絲織物圍裹胸部，形成無肩帶胸衣。搭配唐代高腰多幅長裙，裙腰提高至胸下或胸部。\n\n宋代・抹胸：柔軟絲羅胸腹衣片，頸後與腰後分別繫合，衣身向下包覆腹部。搭配宋代兩片式旋裙或細褶長裙，腰間繫帶，裙身修長輕盈。\n\n元代・合歡襟：無肩帶圍裹式衣身，前中襟縱向排列花扣，背部兩條緞帶斜向交叉固定。搭配元代繫腰長裙，採用符合時代特徵的織錦與紋樣。\n\n明代・主腰：有肩背心式衣身，前片完整，背部開合，肩部、腋下及腰部設置多組繫帶。搭配明代馬面裙，前後裙門平整，兩側褶襇清晰，腰部繫束。\n\n清代・肚兜：菱形或近菱形單片衣身，掛頸及腰後繫帶，覆蓋胸腹，傳統絲綢與吉祥刺繡。搭配清代漢族女性寬鬆繫腰長褲或清式裙裝。\n\n二十多歲的成年東亞女性，五官自然且具有個人特色，身形高挑纖長，胸部自然飽滿，腰腹平坦，細腰圓臀，肌膚白皙帶淡粉感。\n\n以相應朝代的出土服飾、歷史繪畫及服飾研究為造型依據，保留傳統平面裁剪、衣片結構、繫合方式及自然布料形態。內衣、下裝、腰線、髮式、妝容、配飾與外搭均符合對應朝代的穿著邏輯。\n\n自由探索符合時代特徵的面料、傳統色彩與織繡紋樣。每張獨立構思人物容貌、神態、姿態、場景、光影、拍攝角度及構圖，清晰展現內衣與下裝的完整制式。\n\n將對應朝代及內衣名稱設計為藝術標題。漢代參考漢隸，魏晉參考魏碑與行楷，唐代參考唐楷，宋代參考宋人書法，元代參考趙孟頫書風，明代參考明代版刻字體，清代參考清代館閣體。\n\n自由設計文字大小、疏密、排列方向、色彩與位置，使書法字形、服飾美學與攝影構圖自然融合，形成具有時代辨識度的藝術海報。\n\n真實肌膚紋理，細膩絲織物質感，人物與環境光影自然協調，兼具歷史文化氣息、女性美學與高級雜誌藝術指導質感。\n\n嚴格9:16直式獨立單圖，每張分別生成，不拼圖、不分屏、不自動裁切。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\nn=7",
+      "images": [
+        "/lab/media/prompts/blobs/52cad61876915400a7d2f2ff2348bd8c2aaf64935e22e6a9caa6f561ff0c49a1.jpg",
+        "/lab/media/prompts/blobs/6e8a710ac1113a662073004f56c9d8d2fbae96aaf00fddf44945d0d0a47aba72.jpg",
+        "/lab/media/prompts/blobs/9ae8623f59d623034b3beafeeb7633fe6eddd0cd4783e1d32a43d4df46123e09.jpg",
+        "/lab/media/prompts/blobs/bb602adc956c8378d5cb710578c31cac676fe1164fbdb1ea8a5a9ebf32f46b6f.jpg",
+        "/lab/media/prompts/blobs/273b1f75a853d634bc3dc2f6a5c1c076f22fca26b5b6b933fa8f0903cce19052.jpg",
+        "/lab/media/prompts/blobs/f9fbe5bd4281818acf9aa76cd4d888c0fdab27d6e410295e66a8299cd5aafcea.jpg",
+        "/lab/media/prompts/blobs/f354182150ef3d4bc0489f39a762a816175e4fca9c5b387bb2c3d09e56f02424.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2126508537883037710",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126508537883037710",
+        "published_at": "Sat Nov 28 02:48:38 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "👙 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "0c1d3bd8732a53b6333f0072d373ab02677f66fea78ddf1484b37449144aacb6",
+        "run_id": "50f77e81-78aa-40af-962a-aa3021ad6f88",
+        "raw_sha256": "c6f0fbe184c2a8313eb26aac9e07d06bd7096549088e72651ab790c56fed8e8a",
+        "result_media_ids": [
+          "2126508526227140608",
+          "2126508526239629312",
+          "2126508526252310528",
+          "2126508526239629313",
+          "2126508526885580800",
+          "2126508526231269376",
+          "2126508526243807232"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126526376518033542-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "other",
+      "prompt": "THREE-INK AUTUMN TRAVEL POSTER | DESTINATION-INSPIRED SILKSCREEN PRINT\n\nCreate an elegant, airy, three-ink silkscreen travel poster celebrating the autumn atmosphere of [Place], [City].\n\nFORMAT & COMPOSITION\n\n- Vertical 4:5 aspect ratio.\n- Pure-white, uncoated paper background.\n- Authentic vintage-inspired travel poster aesthetic with contemporary graphic design sensibility.\n- A carefully composed, elevated oblique viewpoint that reveals the character and spatial layout of the location.\n\nSCENE SELECTION & ENVIRONMENT\n\nAutomatically select the most visually distinctive and authentic location within the destination that best captures its autumn identity. This could be a tree-lined avenue, historic garden path, riverside promenade, temple approach, traditional street or quiet neighborhood corner.\n\nPrioritize genuine local character over generic seasonal scenery. Preserve recognizable architecture, indigenous vegetation, characteristic landscape details and authentic spatial relationships. The location should feel unmistakably connected to its actual destination.\n\nUse a pathway, riverside edge, steps or paving patterns to create a natural diagonal leading line through the composition. Keep the horizon understated and minimize the sky to maintain visual focus.\n\nVISUAL HIERARCHY & DETAILS\n\nMake one distinctive local landmark, architectural feature or environmental element the primary focal point.\n\nInclude a small number of contemporary people enjoying the autumn atmosphere, illustrated as understated, naturally proportioned figures in relaxed everyday poses. They should complement the scenery rather than dominate it.\n\nIntroduce a nearby autumn branch entering from one corner of the composition, creating a subtle foreground frame. Balance the bold foliage shapes with generous negative space and an airy, uncluttered layout.\n\nTHREE-INK SCREENPRINT TECHNIQUE\n\nUse exactly three opaque, destination-inspired ink colors, selected automatically to complement the location's authentic autumn vegetation and architectural palette.\n\nCreate strong tonal separation through:\n\n- Crisp, interlocking stencil-cut color masses.\n- Selective ink overprinting and controlled color overlaps.\n- Subtle silkscreen mesh texture and authentic print grain.\n- Sparse, rhythmic leaf marks and simplified organic shapes.\n- Clean graphic edges with occasional natural ink imperfections.\n\nReserve the original unprinted white paper for luminous highlights, architectural details, pathways and generous breathing space. Maintain a sophisticated balance between bold graphic shapes and delicate environmental details.\n\nTYPOGRAPHY\n\nPlace the exact text \"[City]\" in the upper-left corner.\n\nUse a clean, SUIT-style sans-serif typeface in uppercase, Regular or Medium weight, with restrained letter spacing. Keep the typography small, precisely aligned and surrounded by sufficient negative space. It should feel like understated editorial titling rather than a dominant headline.\n\nART DIRECTION\n\nRefined European travel-poster sensibility, Japanese-inspired graphic restraint, authentic three-color screenprinting, contemporary editorial composition, simplified architectural illustration, carefully balanced geometry and organic foliage.\n\nThe final artwork should feel like a collectible destination poster produced by an independent print studio: artistic, location-specific, tactile, sophisticated and visually timeless.\n\nSTRICT NEGATIVE CONSTRAINTS\n\nNo additional lettering, captions, slogans, logos, borders, signatures or watermarks. No photorealistic rendering, 3D models, miniature models, dioramas, artificial landscapes, excessive detail, generic autumn scenery, gradients, glossy digital effects or additional ink colors.\n\nFINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that captures the unmistakable atmosphere and visual identity of [Place], [City], while preserving the beauty of traditional silkscreen printing.",
+      "images": [
+        "/lab/media/prompts/blobs/872916a887cb17814b43e0221e21af8137c281adacf0d4d0298be883d148040a.jpg",
+        "/lab/media/prompts/blobs/5449280e81fdeba97c55f3d71e8ea39c4f59cf9e8919eace73c60702a6b159f6.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2126526376518033542",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126526376518033542",
+        "published_at": "Sat Nov 28 03:59:31 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "d68fc751a326f0482aae5dc6712f321a1d3133ba8ae601fbe8fece669929be8f",
+        "run_id": "f55766f8-b5d6-4ca9-bdca-17615140557e",
+        "raw_sha256": "3404d2f023fa1c75eae74fe3d92541c73379e548085c3d0b0358d10f2053b552",
+        "result_media_ids": [
+          "2126526352157450240",
+          "2126526364203536384"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126596132361089448-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "《江南春日・隔著春天看她》× Foreground Occlusion × 35mm Film Photography。\n\n整組照片保持同一位二十多歲成年東亞女性，五官、身材、髮型、服裝及配飾一致。肌膚白皙帶淡粉感，自然肌理，真實人體比例。\n\n簡約宋風髮髻，點綴精巧花簪與自然碎髮。身穿宋制褙子、宋抹與百褶長裙，自由設計富有春日氣息的多彩配色，清新明麗、雅致和諧。真實成衣結構、輕盈織物與自然穿著褶皺。\n\n江南水鄉春日美景，35mm膠片紀實抓拍，Fujifilm PRO 400H 色彩特徵，細微膠片顆粒，自然曝光，未經精修的掃描原片質感。\n\n借助自然前景遮擋、光學失焦與柔和自然光，使春景與人物相互交融，呈現若隱若現的朦朧美。\n\n每張自由隨機變化場景、行為、神態、姿態、景別、機位、遮擋方式與構圖，捕捉未經準備的自然瞬間。\n\n2:3直幅。左下角深藍色實心圓點，後接白色自然手寫體 DeepBlue。\n\n每張分別生成。\n\nn=6",
+      "images": [
+        "/lab/media/prompts/blobs/9fe9e04f42137fc2640daa69b1879e13cedacbd572a9703beac68cebe4f38543.jpg",
+        "/lab/media/prompts/blobs/57989a76ff5a652962c647185b64298856aaeea9ed8898d35ca8bc3c7a13f2ac.jpg",
+        "/lab/media/prompts/blobs/b41884348073e7c7030c3440087bdf9f9f966739472b49afdbfdbc5469927341.jpg",
+        "/lab/media/prompts/blobs/64f9d49132095041ebb5cf9e654fe05020c32fd91bc95bf2b3446f09eb437027.jpg",
+        "/lab/media/prompts/blobs/a4df3c42a4a515371551a3f1ac59329f2f098ecaf308be3f292af1cd927d3bdb.jpg",
+        "/lab/media/prompts/blobs/61bf9054f9dc1347f55bf9ba6a90d477b3818f92604d3e60b863205cecaf981e.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2126596132361089448",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126596132361089448",
+        "published_at": "Sat Nov 28 08:36:42 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🎞️ GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "88b9802b258880421b22dc11d2704355dd3aa4ee39aed0432cdc69b1f03d4e0f",
+        "run_id": "9efa1029-208e-4566-98d8-20757c5bc63f",
+        "raw_sha256": "03392b9672d07834ad8d43f140a95c2736b5fcda4b90017baa3524240eba3371",
+        "result_media_ids": [
+          "2126596116884213760",
+          "2126596116892581888",
+          "2126596116875739136",
+          "2126596116884197376",
+          "2126596116892565504",
+          "2126596116913537024"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126611993826353619-body-prompt",
+      "title": "Image prompt by @Goodmanprotocol",
+      "title_zh": "@Goodmanprotocol 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.\n\nCOMPOSITION & CAMERA:\nVertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.\n\nWARDROBE:\nOversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.\n\nSIGNATURE LIGHT EFFECT:\nBright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.\n\nThe glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.\n\nReplace any existing words with the exact customizable text: \"YOUR NAME\". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.\n\nLIGHTING & ATMOSPHERE:\nDramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.\n\nPHOTOGRAPHIC STYLE:\nLuxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.\n\nQUALITY:\nPhotorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.\n\nFORMAT:\nVertical 9:16, high-resolution editorial photography.\n\nAVOID:\nCartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.",
+      "images": [
+        "/lab/media/prompts/blobs/9e604122c8413e345e3049a6206a1b2ef916ed8a6b71506f364725397ea5cc38.jpg"
+      ],
+      "author": "Goodmanprotocol",
+      "source_url": "https://x.com/Goodmanprotocol/status/2126611993826353619",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126611993826353619",
+        "published_at": "Sat Nov 28 09:39:44 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "dc8d8c997239f241a1bdd043f9345b32c8f573db5978f4353e54125ad1045f65",
+        "run_id": "1a539128-2be7-47c3-a919-088c27fdb80d",
+        "raw_sha256": "5c1504b06951914e7c46eddebae17765a2e4415c6387161ff09412724a6e5dcf",
+        "result_media_ids": [
+          "2126611982837293056"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126621875061031055-body-prompt",
+      "title": "GPT Image 2.6 work by @ZDuo_MoreAi",
+      "title_zh": "@ZDuo_MoreAi 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/ebdbf4908d65766d3557559cd5aefd629cb8daec2c52c6de67adbf8c41cf1f35.jpg"
+      ],
+      "author": "ZDuo_MoreAi",
+      "source_url": "https://x.com/ZDuo_MoreAi/status/2126621875061031055",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126621875061031055",
+        "published_at": "Sat Nov 28 10:19:00 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Made with [GPT-Image-2.6] — on RunningHub : https://t.co/YtrSpawkOP",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "09b9692b0a066e96667943a319d539eed776f2fced27da6d09623b2de6ebdb80",
+        "run_id": "fcfd6233-9056-4714-a2c4-c0c0f851382f",
+        "raw_sha256": "ce0bc545fd7e4de03ff6b9b6461325a9f28a64f7c6ecf210b22f2e83822d1629",
+        "result_media_ids": [
+          "2126125362820345856"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2126659047206322406-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "《江南春日・女友私人相冊》× Boyfriend POV × iPhone Snapshot。\n\n整組保持同一位二十多歲成年東亞女性，五官、髮型、身材、服裝及配飾一致。如有參考圖，僅參考面部特徵與個人氣質。\n\n自然淡妝，白皙粉嫩的真實肌膚，身形修長，肩頸舒展。唐風高髻，點綴白色毛絨球、蝴蝶髮飾、黃白小花與綠色長飄帶。\n\n身穿真實可穿著的藍粉色唐風齊胸襦裙，內搭米白短衫，裙頭繫帶固定，繡有粉白荷花與綠色荷葉，外罩米白真絲紗羅大袖衫。衣物結構合理，保留真實織物質感與自然褶皺。\n\n以男友第一人稱視角，隨手記錄她在春日江南水鄉遊玩的生活片段。\n\n每張獨立抽取不同的生活事件，由事件自然決定人物動作、表情、視線、環境、道具及拍攝角度。捕捉未經準備的真實瞬間與自然親密的互動。\n\niPhone 原片直出，真實環境光與自然膚質，普通手機景深，隨手抓拍的構圖與生活氣息，如同私人手機相冊中的旅行回憶。\n\n2:3 直幅。左下角深藍色實心圓點與白色自然手寫體 DeepBlue 署名。\n\n每張分別生成，每張為獨立完整照片。\n\nn=6",
+      "images": [
+        "/lab/media/prompts/blobs/9b92e735bfe50e10988231401fb31ec6457b7f347d984040d3c9dfa323cb4088.jpg",
+        "/lab/media/prompts/blobs/bbee19c205786e4c62866afb8fabe2f6842364f0820353cc5d5a77e26d804847.jpg",
+        "/lab/media/prompts/blobs/c82d94fa1721a37e3c74712e017c1b611c741ebf32ae204d0dbdff64daa5c859.jpg",
+        "/lab/media/prompts/blobs/8ff52961527b61b138d7399c240571c60a5cd598365a6e5b16b13f42784df94f.jpg",
+        "/lab/media/prompts/blobs/2e6f6f01e4e14027d2be60746b9f5c225c90ac08466d15e5a1c477b7c764bf0f.jpg",
+        "/lab/media/prompts/blobs/ffe20274f24d635e887e2a9553092eeda93b3046da45ce6539a14179d85f7606.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2126659047206322406",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126659047206322406",
+        "published_at": "Sat Nov 28 12:46:42 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "🪭 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "d3475db9a6246c0bf45f76a9abe96908ad3312bf3ea159ff7e080ca6e61d4708",
+        "run_id": "adb10a8a-35c3-4a1f-8d33-bd1500fa7efb",
+        "raw_sha256": "940c8eebdecb443351ef37592b805acafa850447efccb229c2123d5b3afb2f7f",
+        "result_media_ids": [
+          "2126658872060547072",
+          "2126658767773384704",
+          "2126658767769231361",
+          "2126658803479527424",
+          "2126658804347809792",
+          "2126658804511371264"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126681907278889013-body-prompt",
+      "title": "GPT Image 2.6 work by @keizo_creator",
+      "title_zh": "@keizo_creator 的 GPT Image 2.6 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/137c2181e6391aeab865a168b557f8febf2dcd8a1cc4786bf7fdcf0e29afc6ca.jpg"
+      ],
+      "author": "keizo_creator",
+      "source_url": "https://x.com/keizo_creator/status/2126681907278889013",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126681907278889013",
+        "published_at": "Sat Nov 28 14:17:33 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "① GPT Image 2.6で、まず画像を作る",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "bea485b477bf86b669d8e38db1a8286e9f0118007d5ea531a0aade223cc93a4c",
+        "run_id": "d006bc08-db8a-419d-bc50-1dcd6ee1f622",
+        "raw_sha256": "2bca6adb272c239fc9ee7339684439e3f128f0b36ea6ada62bb99bb258c98c82",
+        "result_media_ids": [
+          "2126681363206270976"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2126689067295473930-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間\n\n每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。\n\n深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。\n\n角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。\n\n以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整，與光線、人物輪廓及負空間形成精緻的視覺平衡。\n\n保持統一的藝術語言，自由變化人物姿態、觀看角度、門縫形態、光束方向、粉彩殘屑分布及整體構圖。細膩粉彩質感，大面積留白，安靜、克制，具有神秘感與收藏級藝術海報的美感。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\n9:16 直式畫幅，每張分別生成。\n\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/e00357de785e8bc83b198df750e88e77f9b9ed0d0a6199da32eb55130f95d5c1.jpg",
+        "/lab/media/prompts/blobs/205110df09450278f10d4faafa29583c73b6e8e6bce877de99ee905650b59d58.jpg",
+        "/lab/media/prompts/blobs/697d448afbd4e751c26fd04c6234807709b3cda993c37e025831ee18ee6fd620.jpg",
+        "/lab/media/prompts/blobs/f11c579858c3ff02d2f60b73aa7053fb348ef3aa6100f928bdf06933713fe137.jpg",
+        "/lab/media/prompts/blobs/e2f3be5f21f2240033af399198bcd734a462d584396a3165382d0a2d5b08e981.jpg",
+        "/lab/media/prompts/blobs/a5d1a4da647c70ef9fc709cf97de5ac10693f155c75847d6a6aec90b12c05e9d.jpg",
+        "/lab/media/prompts/blobs/2e55158273006306c6aefcecf38b7f9ec3e56eb1c008f75bb44cee78c58362b8.jpg",
+        "/lab/media/prompts/blobs/a3da79cfdac6c833f73676ca7a42f6fb43fb6acd5daedae669ddcb1cc66dd460.jpg",
+        "/lab/media/prompts/blobs/e38ab330c43e72bfd451a680f375472e9d209f5524f153710749f798783755ec.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2126689067295473930",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126689067295473930",
+        "published_at": "Sat Nov 28 14:46:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "📱 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "c1ca35c3a569cdbaf118a56346e5954585844a5087a0d9194a90669975471a93",
+        "run_id": "d7a4fd6c-61ec-49c7-b1a8-fb50de6639e7",
+        "raw_sha256": "a92fffef3789496294b98472cce93ee4c5f589f3688c341f6cf16e4d043f3a63",
+        "result_media_ids": [
+          "2126674074562969600",
+          "2126674181949673472",
+          "2126674182943727616",
+          "2126674183006683136",
+          "2126674182956298240",
+          "2126674182985629696",
+          "2126674183132524544",
+          "2126674182989885441",
+          "2126674182968918016"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126718065014608158-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "熱門動漫遊戲女性角色真人化 × MiniDV Handheld Camcorder × 私人影像日記 × 錄像截幀。\n\n每張獨立隨機抽取一位不同的熱門成年遊戲動漫女性角色，將她自然真人化。保留最具辨識度的髮型、神態、代表色與服裝特徵，呈現真實的人體比例、肌膚紋理、髮絲與衣料質感。\n\n根據她的性格、身份與原作世界觀，構思一段只有她會以這種方式度過的生活片段。場景、穿搭、動作、情緒及她與拍攝者的關係隨角色自由變化。每張從零構圖，拍攝者的位置和鏡頭朝向由當下正在發生的事決定。\n\n想像拍攝者已經錄了一會兒，在一個變化剛發生、畫面仍留著上一刻痕跡的瞬間截下一格。每張只抓住一個值得記住的細節，讓觀眾從光影、視線、動作或人物與環境的關係，讀出剛才發生了什麼。\n\n以 2000 年代消費級 MiniDV 手持攝影機呈現。保留早期 CCD 的電子成像色彩、標清畫面質感、有限的動態範圍與相對較深的景深。依當張的光線與動作，自然呈現自動曝光或白平衡的短暫變化、暗部細微電子噪點，或手持移動留下的輕微拖影。人物自然入鏡，像一段私人錄像裡恰好被留下的畫格。\n\n嚴格使用原生 9:16 豎版構圖，直接按此畫幅生成，不自動裁切。每張分別生成、逐張輸出，每張只有一個完整畫面。左下角加深藍實心圓點與極細字體「DeepBlue」。\n\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/5c4afd13f70718438e60a62db6d4e99f79b68384085bfb816d2dd8ce84f9ec15.jpg",
+        "/lab/media/prompts/blobs/84917e619172dbfefc6ceaf566feaf4f3a2750bc842d74366779c4d486d05e1d.jpg",
+        "/lab/media/prompts/blobs/cd7e720406b1ec93ff85fb1f2876a8b284ed7e59efb8e2efa1b61db59040271c.jpg",
+        "/lab/media/prompts/blobs/60fe1f6afeb2087c9d83ed122674d7f79db26e61a36c052e8e4119063ecf1254.jpg",
+        "/lab/media/prompts/blobs/c38f44774ecadd4fc9a793e6bdaeef095713421dd2aa138a6104cbc1cb3714b3.jpg",
+        "/lab/media/prompts/blobs/a51b7fd5f4077c6bcc569c2fa6302515646e409a0fdc7d84dd1ec0b0dce59ad2.jpg",
+        "/lab/media/prompts/blobs/dac45f0b00770afef7b707ac6383ea511c7c283987294d9e9446bec2a2f9bf20.jpg",
+        "/lab/media/prompts/blobs/e0e66582732082f18e24fbe0f7ea309165e32b540fd627156033302a71ca879c.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2126718065014608158",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126718065014608158",
+        "published_at": "Sat Nov 28 16:41:13 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "📷 GPT image 2.6 Prompt:",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "83c3eed68976c2004ecfe5645d12fd8c49b090a0f1bfe02691c3e51e6226b436",
+        "run_id": "bcbb1c6e-1ac9-4eb8-8860-f775a5c5eda2",
+        "raw_sha256": "be63b598c806ed1e1e185611aa2a23e3a1ecb8617f9cffe13b0a667354fc7baa",
+        "result_media_ids": [
+          "2126717830750179328",
+          "2126717697446793216",
+          "2126717698432516096",
+          "2126717698411577344",
+          "2126717698445123584",
+          "2126717729726197760",
+          "2126717730602799104",
+          "2126717730690830336"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126754544050634785-body-prompt",
+      "title": "Image prompt by @aziz4ai",
+      "title_zh": "@aziz4ai 分享的图片提示词",
+      "category": "other",
+      "prompt": "Brand Magic\n\nTurn any product into a stunning, premium advertising campaign inspired by the brand’s unique identity\n\nJust upload the product, enter the brand name, and let AI do the magic\n\nPrompt in the next comment ⬇️",
+      "images": [
+        "/lab/media/prompts/blobs/cec274082ae17517e1aa9a24f67f812337bf66e17b4bffda8297b31182583046.jpg"
+      ],
+      "author": "aziz4ai",
+      "source_url": "https://x.com/aziz4ai/status/2126754544050634785",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126754544050634785",
+        "published_at": "Sat Nov 28 19:06:11 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "GPT Image 2.6 Prompt: Brand Magic",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "2e5e51c869ea46ae595472710485ae62b96767a24971cfa3da861492d787a630",
+        "run_id": "182aa1a0-e822-4d12-a5d1-540de0084e57",
+        "raw_sha256": "42511bb4c2b3618a22f297c1ff4d3cc9a2cac972c4aa5b92df30d1f4b66d9780",
+        "result_media_ids": [
+          "2126754536412811266"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
         }
       }
     }

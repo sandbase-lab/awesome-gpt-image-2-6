@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**154 examples: 130 prompts · 24 work examples** · Lab snapshot: 2026-11-27T21:05:11.805Z.
+**164 examples: 138 prompts · 26 work examples** · Lab snapshot: 2026-11-28T21:05:29.477Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -5032,6 +5032,343 @@ Automatically indexed from a photo/GIF post with an explicit prompt. Model attri
 
 n=9
 ```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126508537883037710)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/52cad61876915400a7d2f2ff2348bd8c2aaf64935e22e6a9caa6f561ff0c49a1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6e8a710ac1113a662073004f56c9d8d2fbae96aaf00fddf44945d0d0a47aba72.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9ae8623f59d623034b3beafeeb7633fe6eddd0cd4783e1d32a43d4df46123e09.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/bb602adc956c8378d5cb710578c31cac676fe1164fbdb1ea8a5a9ebf32f46b6f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/273b1f75a853d634bc3dc2f6a5c1c076f22fca26b5b6b933fa8f0903cce19052.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f9fbe5bd4281818acf9aa76cd4d888c0fdab27d6e410295e66a8299cd5aafcea.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f354182150ef3d4bc0489f39a762a816175e4fca9c5b387bb2c3d09e56f02424.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+《華夏七朝・貼身衣裳》× 歷史服飾圖鑑 × Editorial 人像 × 東方書法海報設計。
+
+本組共生成7張，從以下七種歷史女性內衣及對應下裝中不放回隨機抽取，七種各出現一次，每張只呈現一個朝代。
+
+漢代・抱腹：平面絲帛衣片圍裹腹部，以上下繫帶固定，自然形成布料褶皺。搭配漢代多片拼接的繫腰長裙，裙身自然垂墜。
+
+魏晉・兩當：前後兩片相對平直的衣身，肩部連接，兩側分片繫合。搭配魏晉多幅拼接長裙，裙身舒展，腰間繫束。
+
+唐代・訶子（推測復原）：略具挺度的絲織物圍裹胸部，形成無肩帶胸衣。搭配唐代高腰多幅長裙，裙腰提高至胸下或胸部。
+
+宋代・抹胸：柔軟絲羅胸腹衣片，頸後與腰後分別繫合，衣身向下包覆腹部。搭配宋代兩片式旋裙或細褶長裙，腰間繫帶，裙身修長輕盈。
+
+元代・合歡襟：無肩帶圍裹式衣身，前中襟縱向排列花扣，背部兩條緞帶斜向交叉固定。搭配元代繫腰長裙，採用符合時代特徵的織錦與紋樣。
+
+明代・主腰：有肩背心式衣身，前片完整，背部開合，肩部、腋下及腰部設置多組繫帶。搭配明代馬面裙，前後裙門平整，兩側褶襇清晰，腰部繫束。
+
+清代・肚兜：菱形或近菱形單片衣身，掛頸及腰後繫帶，覆蓋胸腹，傳統絲綢與吉祥刺繡。搭配清代漢族女性寬鬆繫腰長褲或清式裙裝。
+
+二十多歲的成年東亞女性，五官自然且具有個人特色，身形高挑纖長，胸部自然飽滿，腰腹平坦，細腰圓臀，肌膚白皙帶淡粉感。
+
+以相應朝代的出土服飾、歷史繪畫及服飾研究為造型依據，保留傳統平面裁剪、衣片結構、繫合方式及自然布料形態。內衣、下裝、腰線、髮式、妝容、配飾與外搭均符合對應朝代的穿著邏輯。
+
+自由探索符合時代特徵的面料、傳統色彩與織繡紋樣。每張獨立構思人物容貌、神態、姿態、場景、光影、拍攝角度及構圖，清晰展現內衣與下裝的完整制式。
+
+將對應朝代及內衣名稱設計為藝術標題。漢代參考漢隸，魏晉參考魏碑與行楷，唐代參考唐楷，宋代參考宋人書法，元代參考趙孟頫書風，明代參考明代版刻字體，清代參考清代館閣體。
+
+自由設計文字大小、疏密、排列方向、色彩與位置，使書法字形、服飾美學與攝影構圖自然融合，形成具有時代辨識度的藝術海報。
+
+真實肌膚紋理，細膩絲織物質感，人物與環境光影自然協調，兼具歷史文化氣息、女性美學與高級雜誌藝術指導質感。
+
+嚴格9:16直式獨立單圖，每張分別生成，不拼圖、不分屏、不自動裁切。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=7
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126526376518033542-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126526376518033542)
+
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/872916a887cb17814b43e0221e21af8137c281adacf0d4d0298be883d148040a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126526376518033542-body-prompt)
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/5449280e81fdeba97c55f3d71e8ea39c4f59cf9e8919eace73c60702a6b159f6.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126526376518033542-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+THREE-INK AUTUMN TRAVEL POSTER | DESTINATION-INSPIRED SILKSCREEN PRINT
+
+Create an elegant, airy, three-ink silkscreen travel poster celebrating the autumn atmosphere of [Place], [City].
+
+FORMAT & COMPOSITION
+
+- Vertical 4:5 aspect ratio.
+- Pure-white, uncoated paper background.
+- Authentic vintage-inspired travel poster aesthetic with contemporary graphic design sensibility.
+- A carefully composed, elevated oblique viewpoint that reveals the character and spatial layout of the location.
+
+SCENE SELECTION & ENVIRONMENT
+
+Automatically select the most visually distinctive and authentic location within the destination that best captures its autumn identity. This could be a tree-lined avenue, historic garden path, riverside promenade, temple approach, traditional street or quiet neighborhood corner.
+
+Prioritize genuine local character over generic seasonal scenery. Preserve recognizable architecture, indigenous vegetation, characteristic landscape details and authentic spatial relationships. The location should feel unmistakably connected to its actual destination.
+
+Use a pathway, riverside edge, steps or paving patterns to create a natural diagonal leading line through the composition. Keep the horizon understated and minimize the sky to maintain visual focus.
+
+VISUAL HIERARCHY & DETAILS
+
+Make one distinctive local landmark, architectural feature or environmental element the primary focal point.
+
+Include a small number of contemporary people enjoying the autumn atmosphere, illustrated as understated, naturally proportioned figures in relaxed everyday poses. They should complement the scenery rather than dominate it.
+
+Introduce a nearby autumn branch entering from one corner of the composition, creating a subtle foreground frame. Balance the bold foliage shapes with generous negative space and an airy, uncluttered layout.
+
+THREE-INK SCREENPRINT TECHNIQUE
+
+Use exactly three opaque, destination-inspired ink colors, selected automatically to complement the location's authentic autumn vegetation and architectural palette.
+
+Create strong tonal separation through:
+
+- Crisp, interlocking stencil-cut color masses.
+- Selective ink overprinting and controlled color overlaps.
+- Subtle silkscreen mesh texture and authentic print grain.
+- Sparse, rhythmic leaf marks and simplified organic shapes.
+- Clean graphic edges with occasional natural ink imperfections.
+
+Reserve the original unprinted white paper for luminous highlights, architectural details, pathways and generous breathing space. Maintain a sophisticated balance between bold graphic shapes and delicate environmental details.
+
+TYPOGRAPHY
+
+Place the exact text "[City]" in the upper-left corner.
+
+Use a clean, SUIT-style sans-serif typeface in uppercase, Regular or Medium weight, with restrained letter spacing. Keep the typography small, precisely aligned and surrounded by sufficient negative space. It should feel like understated editorial titling rather than a dominant headline.
+
+ART DIRECTION
+
+Refined European travel-poster sensibility, Japanese-inspired graphic restraint, authentic three-color screenprinting, contemporary editorial composition, simplified architectural illustration, carefully balanced geometry and organic foliage.
+
+The final artwork should feel like a collectible destination poster produced by an independent print studio: artistic, location-specific, tactile, sophisticated and visually timeless.
+
+STRICT NEGATIVE CONSTRAINTS
+
+No additional lettering, captions, slogans, logos, borders, signatures or watermarks. No photorealistic rendering, 3D models, miniature models, dioramas, artificial landscapes, excessive detail, generic autumn scenery, gradients, glossy digital effects or additional ink colors.
+
+FINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that captures the unmistakable atmosphere and visual identity of [Place], [City], while preserving the beauty of traditional silkscreen printing.
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126596132361089448)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9fe9e04f42137fc2640daa69b1879e13cedacbd572a9703beac68cebe4f38543.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/57989a76ff5a652962c647185b64298856aaeea9ed8898d35ca8bc3c7a13f2ac.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/b41884348073e7c7030c3440087bdf9f9f966739472b49afdbfdbc5469927341.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/64f9d49132095041ebb5cf9e654fe05020c32fd91bc95bf2b3446f09eb437027.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a4df3c42a4a515371551a3f1ac59329f2f098ecaf308be3f292af1cd927d3bdb.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/61bf9054f9dc1347f55bf9ba6a90d477b3818f92604d3e60b863205cecaf981e.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+《江南春日・隔著春天看她》× Foreground Occlusion × 35mm Film Photography。
+
+整組照片保持同一位二十多歲成年東亞女性，五官、身材、髮型、服裝及配飾一致。肌膚白皙帶淡粉感，自然肌理，真實人體比例。
+
+簡約宋風髮髻，點綴精巧花簪與自然碎髮。身穿宋制褙子、宋抹與百褶長裙，自由設計富有春日氣息的多彩配色，清新明麗、雅致和諧。真實成衣結構、輕盈織物與自然穿著褶皺。
+
+江南水鄉春日美景，35mm膠片紀實抓拍，Fujifilm PRO 400H 色彩特徵，細微膠片顆粒，自然曝光，未經精修的掃描原片質感。
+
+借助自然前景遮擋、光學失焦與柔和自然光，使春景與人物相互交融，呈現若隱若現的朦朧美。
+
+每張自由隨機變化場景、行為、神態、姿態、景別、機位、遮擋方式與構圖，捕捉未經準備的自然瞬間。
+
+2:3直幅。左下角深藍色實心圓點，後接白色自然手寫體 DeepBlue。
+
+每張分別生成。
+
+n=6
+```
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126611993826353619-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126611993826353619)
+
+[![Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/media/prompts/blobs/9e604122c8413e345e3049a6206a1b2ef916ed8a6b71506f364725397ea5cc38.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126611993826353619-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.
+
+COMPOSITION & CAMERA:
+Vertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.
+
+WARDROBE:
+Oversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.
+
+SIGNATURE LIGHT EFFECT:
+Bright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.
+
+The glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.
+
+Replace any existing words with the exact customizable text: "YOUR NAME". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.
+
+LIGHTING & ATMOSPHERE:
+Dramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.
+
+PHOTOGRAPHIC STYLE:
+Luxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.
+
+QUALITY:
+Photorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.
+
+FORMAT:
+Vertical 9:16, high-resolution editorial photography.
+
+AVOID:
+Cartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.
+```
+
+## [GPT Image 2.6 work by @ZDuo\_MoreAi](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126621875061031055-body-prompt)
+
+[@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi/status/2126621875061031055)
+
+[![GPT Image 2.6 work by @ZDuo\_MoreAi](https://www.sandbase.ai/lab/media/prompts/blobs/ebdbf4908d65766d3557559cd5aefd629cb8daec2c52c6de67adbf8c41cf1f35.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126621875061031055-body-prompt)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126659047206322406)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9b92e735bfe50e10988231401fb31ec6457b7f347d984040d3c9dfa323cb4088.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/bbee19c205786e4c62866afb8fabe2f6842364f0820353cc5d5a77e26d804847.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c82d94fa1721a37e3c74712e017c1b611c741ebf32ae204d0dbdff64daa5c859.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/8ff52961527b61b138d7399c240571c60a5cd598365a6e5b16b13f42784df94f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/2e6f6f01e4e14027d2be60746b9f5c225c90ac08466d15e5a1c477b7c764bf0f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/ffe20274f24d635e887e2a9553092eeda93b3046da45ce6539a14179d85f7606.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+《江南春日・女友私人相冊》× Boyfriend POV × iPhone Snapshot。
+
+整組保持同一位二十多歲成年東亞女性，五官、髮型、身材、服裝及配飾一致。如有參考圖，僅參考面部特徵與個人氣質。
+
+自然淡妝，白皙粉嫩的真實肌膚，身形修長，肩頸舒展。唐風高髻，點綴白色毛絨球、蝴蝶髮飾、黃白小花與綠色長飄帶。
+
+身穿真實可穿著的藍粉色唐風齊胸襦裙，內搭米白短衫，裙頭繫帶固定，繡有粉白荷花與綠色荷葉，外罩米白真絲紗羅大袖衫。衣物結構合理，保留真實織物質感與自然褶皺。
+
+以男友第一人稱視角，隨手記錄她在春日江南水鄉遊玩的生活片段。
+
+每張獨立抽取不同的生活事件，由事件自然決定人物動作、表情、視線、環境、道具及拍攝角度。捕捉未經準備的真實瞬間與自然親密的互動。
+
+iPhone 原片直出，真實環境光與自然膚質，普通手機景深，隨手抓拍的構圖與生活氣息，如同私人手機相冊中的旅行回憶。
+
+2:3 直幅。左下角深藍色實心圓點與白色自然手寫體 DeepBlue 署名。
+
+每張分別生成，每張為獨立完整照片。
+
+n=6
+```
+
+## [GPT Image 2.6 work by @keizo\_creator](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126681907278889013-body-prompt)
+
+[@keizo_creator](https://x.com/keizo_creator/status/2126681907278889013)
+
+[![GPT Image 2.6 work by @keizo\_creator](https://www.sandbase.ai/lab/media/prompts/blobs/137c2181e6391aeab865a168b557f8febf2dcd8a1cc4786bf7fdcf0e29afc6ca.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126681907278889013-body-prompt)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126689067295473930)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e00357de785e8bc83b198df750e88e77f9b9ed0d0a6199da32eb55130f95d5c1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/205110df09450278f10d4faafa29583c73b6e8e6bce877de99ee905650b59d58.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/697d448afbd4e751c26fd04c6234807709b3cda993c37e025831ee18ee6fd620.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f11c579858c3ff02d2f60b73aa7053fb348ef3aa6100f928bdf06933713fe137.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e2f3be5f21f2240033af399198bcd734a462d584396a3165382d0a2d5b08e981.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a5d1a4da647c70ef9fc709cf97de5ac10693f155c75847d6a6aec90b12c05e9d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/2e55158273006306c6aefcecf38b7f9ec3e56eb1c008f75bb44cee78c58362b8.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a3da79cfdac6c833f73676ca7a42f6fb43fb6acd5daedae669ddcb1cc66dd460.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e38ab330c43e72bfd451a680f375472e9d209f5524f153710749f798783755ec.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間
+
+每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。
+
+深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。
+
+角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。
+
+以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整，與光線、人物輪廓及負空間形成精緻的視覺平衡。
+
+保持統一的藝術語言，自由變化人物姿態、觀看角度、門縫形態、光束方向、粉彩殘屑分布及整體構圖。細膩粉彩質感，大面積留白，安靜、克制，具有神秘感與收藏級藝術海報的美感。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+9:16 直式畫幅，每張分別生成。
+
+n=9
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126718065014608158)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/5c4afd13f70718438e60a62db6d4e99f79b68384085bfb816d2dd8ce84f9ec15.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/84917e619172dbfefc6ceaf566feaf4f3a2750bc842d74366779c4d486d05e1d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/cd7e720406b1ec93ff85fb1f2876a8b284ed7e59efb8e2efa1b61db59040271c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/60fe1f6afeb2087c9d83ed122674d7f79db26e61a36c052e8e4119063ecf1254.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c38f44774ecadd4fc9a793e6bdaeef095713421dd2aa138a6104cbc1cb3714b3.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a51b7fd5f4077c6bcc569c2fa6302515646e409a0fdc7d84dd1ec0b0dce59ad2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/dac45f0b00770afef7b707ac6383ea511c7c283987294d9e9446bec2a2f9bf20.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e0e66582732082f18e24fbe0f7ea309165e32b540fd627156033302a71ca879c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門動漫遊戲女性角色真人化 × MiniDV Handheld Camcorder × 私人影像日記 × 錄像截幀。
+
+每張獨立隨機抽取一位不同的熱門成年遊戲動漫女性角色，將她自然真人化。保留最具辨識度的髮型、神態、代表色與服裝特徵，呈現真實的人體比例、肌膚紋理、髮絲與衣料質感。
+
+根據她的性格、身份與原作世界觀，構思一段只有她會以這種方式度過的生活片段。場景、穿搭、動作、情緒及她與拍攝者的關係隨角色自由變化。每張從零構圖，拍攝者的位置和鏡頭朝向由當下正在發生的事決定。
+
+想像拍攝者已經錄了一會兒，在一個變化剛發生、畫面仍留著上一刻痕跡的瞬間截下一格。每張只抓住一個值得記住的細節，讓觀眾從光影、視線、動作或人物與環境的關係，讀出剛才發生了什麼。
+
+以 2000 年代消費級 MiniDV 手持攝影機呈現。保留早期 CCD 的電子成像色彩、標清畫面質感、有限的動態範圍與相對較深的景深。依當張的光線與動作，自然呈現自動曝光或白平衡的短暫變化、暗部細微電子噪點，或手持移動留下的輕微拖影。人物自然入鏡，像一段私人錄像裡恰好被留下的畫格。
+
+嚴格使用原生 9:16 豎版構圖，直接按此畫幅生成，不自動裁切。每張分別生成、逐張輸出，每張只有一個完整畫面。左下角加深藍實心圓點與極細字體「DeepBlue」。
+
+n=9
+```
+
+## [Image prompt by @aziz4ai](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126754544050634785-body-prompt)
+
+[@aziz4ai](https://x.com/aziz4ai/status/2126754544050634785)
+
+[![Image prompt by @aziz4ai](https://www.sandbase.ai/lab/media/prompts/blobs/cec274082ae17517e1aa9a24f67f812337bf66e17b4bffda8297b31182583046.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126754544050634785-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Brand Magic
+
+Turn any product into a stunning, premium advertising campaign inspired by the brand’s unique identity
+
+Just upload the product, enter the brand name, and let AI do the magic
+
+Prompt in the next comment ⬇️
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
 
 ## Contributing and rights
 

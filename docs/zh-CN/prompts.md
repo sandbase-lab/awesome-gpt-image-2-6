@@ -4477,3 +4477,288 @@ No artificial appearance, no watermark, no text.
 
 n=9
 ```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126508537883037710-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126508537883037710)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+《華夏七朝・貼身衣裳》× 歷史服飾圖鑑 × Editorial 人像 × 東方書法海報設計。
+
+本組共生成7張，從以下七種歷史女性內衣及對應下裝中不放回隨機抽取，七種各出現一次，每張只呈現一個朝代。
+
+漢代・抱腹：平面絲帛衣片圍裹腹部，以上下繫帶固定，自然形成布料褶皺。搭配漢代多片拼接的繫腰長裙，裙身自然垂墜。
+
+魏晉・兩當：前後兩片相對平直的衣身，肩部連接，兩側分片繫合。搭配魏晉多幅拼接長裙，裙身舒展，腰間繫束。
+
+唐代・訶子（推測復原）：略具挺度的絲織物圍裹胸部，形成無肩帶胸衣。搭配唐代高腰多幅長裙，裙腰提高至胸下或胸部。
+
+宋代・抹胸：柔軟絲羅胸腹衣片，頸後與腰後分別繫合，衣身向下包覆腹部。搭配宋代兩片式旋裙或細褶長裙，腰間繫帶，裙身修長輕盈。
+
+元代・合歡襟：無肩帶圍裹式衣身，前中襟縱向排列花扣，背部兩條緞帶斜向交叉固定。搭配元代繫腰長裙，採用符合時代特徵的織錦與紋樣。
+
+明代・主腰：有肩背心式衣身，前片完整，背部開合，肩部、腋下及腰部設置多組繫帶。搭配明代馬面裙，前後裙門平整，兩側褶襇清晰，腰部繫束。
+
+清代・肚兜：菱形或近菱形單片衣身，掛頸及腰後繫帶，覆蓋胸腹，傳統絲綢與吉祥刺繡。搭配清代漢族女性寬鬆繫腰長褲或清式裙裝。
+
+二十多歲的成年東亞女性，五官自然且具有個人特色，身形高挑纖長，胸部自然飽滿，腰腹平坦，細腰圓臀，肌膚白皙帶淡粉感。
+
+以相應朝代的出土服飾、歷史繪畫及服飾研究為造型依據，保留傳統平面裁剪、衣片結構、繫合方式及自然布料形態。內衣、下裝、腰線、髮式、妝容、配飾與外搭均符合對應朝代的穿著邏輯。
+
+自由探索符合時代特徵的面料、傳統色彩與織繡紋樣。每張獨立構思人物容貌、神態、姿態、場景、光影、拍攝角度及構圖，清晰展現內衣與下裝的完整制式。
+
+將對應朝代及內衣名稱設計為藝術標題。漢代參考漢隸，魏晉參考魏碑與行楷，唐代參考唐楷，宋代參考宋人書法，元代參考趙孟頫書風，明代參考明代版刻字體，清代參考清代館閣體。
+
+自由設計文字大小、疏密、排列方向、色彩與位置，使書法字形、服飾美學與攝影構圖自然融合，形成具有時代辨識度的藝術海報。
+
+真實肌膚紋理，細膩絲織物質感，人物與環境光影自然協調，兼具歷史文化氣息、女性美學與高級雜誌藝術指導質感。
+
+嚴格9:16直式獨立單圖，每張分別生成，不拼圖、不分屏、不自動裁切。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=7
+```
+
+## [@Goodmanprotocol 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126526376518033542-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126526376518033542)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+THREE-INK AUTUMN TRAVEL POSTER | DESTINATION-INSPIRED SILKSCREEN PRINT
+
+Create an elegant, airy, three-ink silkscreen travel poster celebrating the autumn atmosphere of [Place], [City].
+
+FORMAT & COMPOSITION
+
+- Vertical 4:5 aspect ratio.
+- Pure-white, uncoated paper background.
+- Authentic vintage-inspired travel poster aesthetic with contemporary graphic design sensibility.
+- A carefully composed, elevated oblique viewpoint that reveals the character and spatial layout of the location.
+
+SCENE SELECTION & ENVIRONMENT
+
+Automatically select the most visually distinctive and authentic location within the destination that best captures its autumn identity. This could be a tree-lined avenue, historic garden path, riverside promenade, temple approach, traditional street or quiet neighborhood corner.
+
+Prioritize genuine local character over generic seasonal scenery. Preserve recognizable architecture, indigenous vegetation, characteristic landscape details and authentic spatial relationships. The location should feel unmistakably connected to its actual destination.
+
+Use a pathway, riverside edge, steps or paving patterns to create a natural diagonal leading line through the composition. Keep the horizon understated and minimize the sky to maintain visual focus.
+
+VISUAL HIERARCHY & DETAILS
+
+Make one distinctive local landmark, architectural feature or environmental element the primary focal point.
+
+Include a small number of contemporary people enjoying the autumn atmosphere, illustrated as understated, naturally proportioned figures in relaxed everyday poses. They should complement the scenery rather than dominate it.
+
+Introduce a nearby autumn branch entering from one corner of the composition, creating a subtle foreground frame. Balance the bold foliage shapes with generous negative space and an airy, uncluttered layout.
+
+THREE-INK SCREENPRINT TECHNIQUE
+
+Use exactly three opaque, destination-inspired ink colors, selected automatically to complement the location's authentic autumn vegetation and architectural palette.
+
+Create strong tonal separation through:
+
+- Crisp, interlocking stencil-cut color masses.
+- Selective ink overprinting and controlled color overlaps.
+- Subtle silkscreen mesh texture and authentic print grain.
+- Sparse, rhythmic leaf marks and simplified organic shapes.
+- Clean graphic edges with occasional natural ink imperfections.
+
+Reserve the original unprinted white paper for luminous highlights, architectural details, pathways and generous breathing space. Maintain a sophisticated balance between bold graphic shapes and delicate environmental details.
+
+TYPOGRAPHY
+
+Place the exact text "[City]" in the upper-left corner.
+
+Use a clean, SUIT-style sans-serif typeface in uppercase, Regular or Medium weight, with restrained letter spacing. Keep the typography small, precisely aligned and surrounded by sufficient negative space. It should feel like understated editorial titling rather than a dominant headline.
+
+ART DIRECTION
+
+Refined European travel-poster sensibility, Japanese-inspired graphic restraint, authentic three-color screenprinting, contemporary editorial composition, simplified architectural illustration, carefully balanced geometry and organic foliage.
+
+The final artwork should feel like a collectible destination poster produced by an independent print studio: artistic, location-specific, tactile, sophisticated and visually timeless.
+
+STRICT NEGATIVE CONSTRAINTS
+
+No additional lettering, captions, slogans, logos, borders, signatures or watermarks. No photorealistic rendering, 3D models, miniature models, dioramas, artificial landscapes, excessive detail, generic autumn scenery, gradients, glossy digital effects or additional ink colors.
+
+FINAL RESULT: An authentic, minimalist, three-ink autumn travel poster that captures the unmistakable atmosphere and visual identity of [Place], [City], while preserving the beauty of traditional silkscreen printing.
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126596132361089448-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126596132361089448)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+《江南春日・隔著春天看她》× Foreground Occlusion × 35mm Film Photography。
+
+整組照片保持同一位二十多歲成年東亞女性，五官、身材、髮型、服裝及配飾一致。肌膚白皙帶淡粉感，自然肌理，真實人體比例。
+
+簡約宋風髮髻，點綴精巧花簪與自然碎髮。身穿宋制褙子、宋抹與百褶長裙，自由設計富有春日氣息的多彩配色，清新明麗、雅致和諧。真實成衣結構、輕盈織物與自然穿著褶皺。
+
+江南水鄉春日美景，35mm膠片紀實抓拍，Fujifilm PRO 400H 色彩特徵，細微膠片顆粒，自然曝光，未經精修的掃描原片質感。
+
+借助自然前景遮擋、光學失焦與柔和自然光，使春景與人物相互交融，呈現若隱若現的朦朧美。
+
+每張自由隨機變化場景、行為、神態、姿態、景別、機位、遮擋方式與構圖，捕捉未經準備的自然瞬間。
+
+2:3直幅。左下角深藍色實心圓點，後接白色自然手寫體 DeepBlue。
+
+每張分別生成。
+
+n=6
+```
+
+## [@Goodmanprotocol 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126611993826353619-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126611993826353619)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create an ultra-realistic, cinematic close-up fashion portrait of a young adult man with short, slightly messy dark brown hair, a thick, well-groomed full beard, and a strong masculine facial structure.
+
+COMPOSITION & CAMERA:
+Vertical 9:16 portrait, tightly framed from a slightly low camera angle, capturing the face, neck, shoulders, and upper chest. The subject looks directly down toward the camera with a calm, confident, intense expression. His head is slightly tilted, creating a powerful editorial presence.
+
+WARDROBE:
+Oversized black charcoal hoodie with a thick, naturally folded hood around the neck. The hoodie fabric should have realistic cotton texture, subtle wrinkles, and natural shadows.
+
+SIGNATURE LIGHT EFFECT:
+Bright, glowing crimson-red handwritten typography and abstract signature-like scribbles are projected across the subject's face, forehead, cheeks, beard, neck, and hoodie. The red markings resemble handwritten autographs, energetic calligraphy, and spontaneous graffiti strokes.
+
+The glowing red writing should follow the natural contours of the face and clothing, wrapping around the cheekbones, jawline, neck, and fabric folds. Create realistic red light spill illuminating the skin and hoodie beneath the projected lettering.
+
+Replace any existing words with the exact customizable text: "YOUR NAME". Mix the name with abstract handwritten flourishes and energetic signature strokes. The lettering should appear integrated into the lighting rather than like flat digital text.
+
+LIGHTING & ATMOSPHERE:
+Dramatic low-key cinematic lighting, deep shadows, subtle warm skin highlights, intense crimson-red projected light, and a dark teal-black studio background. High contrast between the red illumination and cool dark surroundings.
+
+PHOTOGRAPHIC STYLE:
+Luxury streetwear campaign, experimental fashion photography, underground editorial aesthetic, cinematic color grading, realistic skin pores, detailed beard texture, natural facial imperfections, sharp facial focus, shallow depth of field, professional full-frame camera photography.
+
+QUALITY:
+Photorealistic, extremely detailed, authentic photographic appearance, sophisticated composition, natural anatomy, realistic lighting interactions, no artificial CGI appearance.
+
+FORMAT:
+Vertical 9:16, high-resolution editorial photography.
+
+AVOID:
+Cartoon aesthetics, plastic skin, excessive retouching, distorted facial features, illegible cluttered typography, watermarks, logos, extra fingers, and artificial-looking neon effects.
+```
+
+## [@ZDuo\_MoreAi 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126621875061031055-body-prompt)
+
+[@ZDuo_MoreAi](https://x.com/ZDuo_MoreAi/status/2126621875061031055)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126659047206322406-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126659047206322406)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+《江南春日・女友私人相冊》× Boyfriend POV × iPhone Snapshot。
+
+整組保持同一位二十多歲成年東亞女性，五官、髮型、身材、服裝及配飾一致。如有參考圖，僅參考面部特徵與個人氣質。
+
+自然淡妝，白皙粉嫩的真實肌膚，身形修長，肩頸舒展。唐風高髻，點綴白色毛絨球、蝴蝶髮飾、黃白小花與綠色長飄帶。
+
+身穿真實可穿著的藍粉色唐風齊胸襦裙，內搭米白短衫，裙頭繫帶固定，繡有粉白荷花與綠色荷葉，外罩米白真絲紗羅大袖衫。衣物結構合理，保留真實織物質感與自然褶皺。
+
+以男友第一人稱視角，隨手記錄她在春日江南水鄉遊玩的生活片段。
+
+每張獨立抽取不同的生活事件，由事件自然決定人物動作、表情、視線、環境、道具及拍攝角度。捕捉未經準備的真實瞬間與自然親密的互動。
+
+iPhone 原片直出，真實環境光與自然膚質，普通手機景深，隨手抓拍的構圖與生活氣息，如同私人手機相冊中的旅行回憶。
+
+2:3 直幅。左下角深藍色實心圓點與白色自然手寫體 DeepBlue 署名。
+
+每張分別生成，每張為獨立完整照片。
+
+n=6
+```
+
+## [@keizo\_creator 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126681907278889013-body-prompt)
+
+[@keizo_creator](https://x.com/keizo_creator/status/2126681907278889013)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126689067295473930-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126689067295473930)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+動漫或遊戲女性角色 × 藍霧透光 × 粉彩筆殘屑 × 閉合瞬間
+
+每張獨立隨機抽取一位不同的熱門成年動漫或遊戲女性角色，保留其標誌性髮型、神情、服裝輪廓、配件與代表色。
+
+深灰背景中，一道即將閉合的不規則細門縫，薄薄藍霧讓穿過縫隙的光束清晰可見，細青粉彩筆殘屑在光束中央逐漸成焦，亮線隨門縫收窄。
+
+角色靠近光束，透過局部受光的髮絲、眉眼、服裝或標誌性配件顯露身份，其餘輪廓自然退入啞灰。根據角色自身的氣質、能力與故事，自由設計人物與光束、門縫及閉合瞬間的關係。
+
+以纖細霧白字體排版角色名稱及其對應作品名稱，文字位置、大小、方向與排列方式隨畫面構成自然調整，與光線、人物輪廓及負空間形成精緻的視覺平衡。
+
+保持統一的藝術語言，自由變化人物姿態、觀看角度、門縫形態、光束方向、粉彩殘屑分布及整體構圖。細膩粉彩質感，大面積留白，安靜、克制，具有神秘感與收藏級藝術海報的美感。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+9:16 直式畫幅，每張分別生成。
+
+n=9
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126718065014608158-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126718065014608158)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+熱門動漫遊戲女性角色真人化 × MiniDV Handheld Camcorder × 私人影像日記 × 錄像截幀。
+
+每張獨立隨機抽取一位不同的熱門成年遊戲動漫女性角色，將她自然真人化。保留最具辨識度的髮型、神態、代表色與服裝特徵，呈現真實的人體比例、肌膚紋理、髮絲與衣料質感。
+
+根據她的性格、身份與原作世界觀，構思一段只有她會以這種方式度過的生活片段。場景、穿搭、動作、情緒及她與拍攝者的關係隨角色自由變化。每張從零構圖，拍攝者的位置和鏡頭朝向由當下正在發生的事決定。
+
+想像拍攝者已經錄了一會兒，在一個變化剛發生、畫面仍留著上一刻痕跡的瞬間截下一格。每張只抓住一個值得記住的細節，讓觀眾從光影、視線、動作或人物與環境的關係，讀出剛才發生了什麼。
+
+以 2000 年代消費級 MiniDV 手持攝影機呈現。保留早期 CCD 的電子成像色彩、標清畫面質感、有限的動態範圍與相對較深的景深。依當張的光線與動作，自然呈現自動曝光或白平衡的短暫變化、暗部細微電子噪點，或手持移動留下的輕微拖影。人物自然入鏡，像一段私人錄像裡恰好被留下的畫格。
+
+嚴格使用原生 9:16 豎版構圖，直接按此畫幅生成，不自動裁切。每張分別生成、逐張輸出，每張只有一個完整畫面。左下角加深藍實心圓點與極細字體「DeepBlue」。
+
+n=9
+```
+
+## [@aziz4ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126754544050634785-body-prompt)
+
+[@aziz4ai](https://x.com/aziz4ai/status/2126754544050634785)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Brand Magic
+
+Turn any product into a stunning, premium advertising campaign inspired by the brand’s unique identity
+
+Just upload the product, enter the brand name, and let AI do the magic
+
+Prompt in the next comment ⬇️
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
