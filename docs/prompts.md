@@ -4762,3 +4762,246 @@ Prompt in the next comment ⬇️
 ```
 
 This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126860605932085301)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門動漫遊戲女性角色 × 立體派多重凝視 × 麥稈鑲嵌 × 左界折讀。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其最具辨識度的髮型、眉眼、服裝、配飾與人物氣質。
+
+海報左側邊界自然向內折轉，由纖維流向不同的彩色麥稈片拼嵌出唯一一張臉。一隻眼迎向觀眾，另一隻眼以不同視角融入相鄰折面，兩種凝視共用連續的眉線、鼻部與唇部結構，形成巧妙而完整的立體派多視角肖像。
+
+根據角色自身的代表色、造型與氣質，自由設計麥稈色彩、人物姿態、折面形態、幾何分割與構圖。
+
+利用麥稈細密平行的天然纖維與不同鋪貼方向產生的反光差異，使光澤、色彩和幾何切面共同塑造人物形態。
+
+以精緻的手工鑲嵌質感、克制的菱面構成及富有呼吸感的留白，呈現收藏級立體派藝術海報。
+
+根據每張作品的視覺構成，自由排版角色名稱及其對應作品名稱。
+
+嚴格2:3豎版。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+每張分別生成。
+
+n=6
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126893087490527354)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門動漫遊戲女性角色 × Sorayama Sexy Robot × Liquid Metal Morphing × 真人化仿生金屬藝術海報。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其標誌性髮型、五官神態、服裝輪廓與代表性物件。
+
+臉部保持真人化質感。露出的額頭、眼周、鼻樑、臉頰、嘴唇與下巴呈現自然膚色、細微皮膚紋理與柔和明暗，眼睛保有清晰虹膜與自然反光。鏡面銀色液態金屬沿髮際、鬢角與下顎外輪廓貼合，從下顎下方接入頸部，完整露出五官。
+
+將髮絲、頸肩、四肢與服裝重構為由鏡面銀色液態金屬一體成形的仿生機械形體。融合精密仿生構造、流線型鏡面曲面與流動凝固的形態，讓銀色弧帶沿肩側、身體邊緣或下方前景延伸。
+
+僅在最具角色辨識度的標誌性物件或局部細節保留原始代表色，並透過環境光在銀色金屬曲面上形成自然的有色反射。
+
+根據抽中角色的性格、能力與世界觀，自由設計機械構造、流體形變、人物姿態與空間構成。每張選取一處與該角色對應的原作場景，以具辨識度的建築、地形或道具輪廓交代背景。將場景細節安排在人物肩側與遠景，臉後保留低對比空間，讓背景光色自然映入金屬。
+
+將角色名稱及對應作品名稱融入整體藝術設計，自由運用極細字體、金屬蝕刻、立體字形或具有材質感的極簡排版，使文字與人物、光影及空間形成有機關係。
+
+明亮的未來主義藝術質感，柔和的真人臉部光影，細長清晰的鏡面高光，金屬邊緣微微暈光，優雅的女性仿生形體，克制的色彩與大面積留白。
+
+嚴格 9:16 直式構圖，每張分別生成，角色不重複。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @Naiknelofar788](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126926001905266913-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2126926001905266913)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Create a high-quality “Makeup Analysis Guide” infographic based on the portrait photo I uploaded. Make it feel professional and clean, like a modern beauty-magazine feature. Use the uploaded photo as the foundation, preserving the person’s real facial features and recognizability without excessive retouching. Prioritize visuals that highlight the key points, with minimal text and no long paragraphs. Use a 9:16 aspect ratio.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126976208122589295)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。
+
+從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。
+
+先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。
+
+半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。
+
+左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景。從小景中選一道能自然接上衣裝的痕跡，讓奶白細弧順著它原有的走勢延伸，中段正好成為角色一段有辨識度的衣裝外沿。最右端的磨亮琉璃映出同一條細弧的末段與左端同一幕小景的縮影。接縫與倒影在鏡片交界處接成一筆，從右端也能沿著衣緣讀回左端小景。
+
+保留角色標誌性的髮型、神情、衣裝與配飾。依她的姿態及衣裝輪廓決定曲面的起伏，讓人物融入同一件琉璃拼嵌。呈現通透的玻璃厚度、細緻片緣與克制的亮面反光。在較寬的留白處，以寬而細的字體排角色名，下一行小字排作品名。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+## [GPT Image 2.6 work by @aibabbler](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976711577235593-body-prompt)
+
+[@aibabbler](https://x.com/aibabbler/status/2126976711577235593)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @harboriis](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+
+[@harboriis](https://x.com/harboriis/status/2126980337863627168)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+A 3:4 portrait two-panel vertical diptych divided equally into a top panel and a bottom panel with a crisp horizontal split. TOP PANEL: Exact faithful reproduction of the uploaded image, preserving all original subjects, objects, poses, expressions, architectural structures, angles, realistic photographic lighting, textures, and composition. BOTTOM PANEL: A 1960s vintage Parisian mid-century pop-art illustration transformation of the uploaded image, strictly maintaining the exact same subjects, poses, angles, structures, and spatial layout without altering any posture, geometry, or adding unrequested objects or people, rendered with flat vector shapes, bold crisp black outlines, minimal shading, and subtle vintage screen-print paper grain, while automatically extracting the primary signature colors from the uploaded image and pairing them with harmonious mid-century geometric color blocks such as warm ivory, mustard yellow, burnt orange, muted teal, dusty pink, or deep slate blue across background planes for a clean, balanced retro editorial contrast, no extra text, no typography, no logos, no watermarks.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @Goodmanprotocol](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126986743920373807-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126986743920373807)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+VINTAGE CITYSCAPE ILLUSTRATION | UNIVERSAL TRAVEL POSTER
+
+Create a distinctive, handcrafted vintage travel poster celebrating [CITY / DESTINATION NAME], transforming its most recognizable landmarks, architecture, streets, and local transportation into an artistic graphic illustration.
+
+CITY IDENTITY & LANDMARKS
+
+Feature a carefully composed collection of iconic buildings, monuments, bridges, towers, historic architecture, and recognizable city landmarks associated with [CITY NAME]. Select structures that genuinely represent the destination and make the illustration instantly recognizable.
+
+Arrange the landmarks as an imaginative architectural collage, with overlapping buildings, varied heights, interesting silhouettes, and slightly exaggerated proportions. Preserve their defining architectural characteristics while simplifying them into bold graphic shapes.
+
+ILLUSTRATION STYLE
+
+Use a distinctive hand-drawn, screen-printed vintage poster aesthetic inspired by mid-century European travel illustrations.
+
+- Predominantly black architectural outlines and intricate hand-drawn details.
+- Repetitive geometric patterns, windows, brickwork, roof textures, arches, and decorative linework.
+- Slightly irregular shapes and imperfect ink strokes to create an authentic handmade appearance.
+- Flat graphic compositions with minimal shading.
+- Strong contrast between black illustrations and a warm ivory or pale cream background.
+- Sophisticated, playful, nostalgic visual character.
+
+CITY TYPOGRAPHY
+
+Display the destination name prominently across the middle of the composition.
+
+Use large, bold, hand-lettered uppercase typography with distinctive vintage poster lettering. Integrate the lettering naturally into the architectural composition, allowing buildings and illustrations to interact with the text.
+
+The city name must be spelled correctly, clearly readable, and visually dominant.
+
+LOCAL TRANSPORTATION & FOREGROUND
+
+Include one recognizable form of transportation associated with the destination, positioned prominently across the lower portion of the artwork.
+
+Examples include a vintage tram, bicycle, underground train, iconic bus, taxi, ferry, gondola, or local railway.
+
+Illustrate it using clean geometric shapes, bold outlines, minimal colors, and a simplified retro graphic appearance.
+
+COMPOSITION & LAYOUT
+
+- Vertical portrait travel poster.
+- A carefully balanced architectural collage occupying the upper and middle sections.
+- Large destination typography integrated into the composition.
+- Local transportation featured in the foreground.
+- Thin white or ivory poster border.
+- Solid, vibrant turquoise, teal, or destination-inspired colored background surrounding the central cream-colored artwork.
+- Clean visual hierarchy with a cohesive arrangement and intentional negative space.
+
+COLOUR PALETTE
+
+Use a restrained vintage print palette: predominantly black, warm ivory, muted cream, and one or two carefully selected accent colours inspired by the destination.
+
+Avoid gradients, photorealistic textures, excessive colours, and glossy digital effects.
+
+FINAL OUTPUT
+
+The result should resemble an authentic collectible illustrated travel poster designed by a skilled mid-century graphic artist.
+
+The illustration should feel artistic, architectural, locally recognizable, intricate, and timeless.
+
+IMPORTANT: Adapt the landmarks, architecture, transportation, and accent colours to the actual destination rather than reusing generic buildings or unrelated cultural symbols.
+
+No watermarks, no signatures, no additional captions, no slogans, no random lettering, and no decorative text beyond the correctly spelled destination name. Generate for shanghai
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2127053406519128261)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+動漫遊戲女角色 × 雙軸透視交換 × 壓凸描圖紙 × 逆坡補形。
+
+每張獨立生成，2:3 豎式藝術海報，適合手機端瀏覽。隨機抽取不同動漫遊戲女角色，同組不重複。保留角色標誌性髮型、五官神態、服裝與配件。
+
+以半透明紙張構成畫面，從描圖紙、硫酸紙、染色棉紙及纖維紙中選擇一種作為主要媒材，必要時搭配另一種。色彩依角色代表色與氣質決定。
+
+紙面形成一道淺折或窄台階。折階兩側各有一組壓凸透視線，分別朝相反方向消失，並在同一窄台階處交接換位，形成雙軸透視錯位。折面可斜向或縱向穿越畫面，依豎版構圖自由變化。
+
+利用紙張壓凸、折面與透光形成的明暗塑造人物。凸起處接光，凹陷處產生陰影。折階背光側投下反坡陰影，陰影邊緣逐步補出角色的側臉、眉眼、鼻樑、唇線與髮束，讓紙層起伏與陰影共同構成人物肖像，保持清晰的五官辨識度。
+
+以側光或透射光呈現紙張纖維、厚度與半透明層次。人物採近景或上半身構圖，視角與裁切依角色特徵決定，確保手機縮圖仍能辨認。
+
+每張可變化紙材、色彩、折線走向與補形細節，保留雙軸透視交換與逆坡補形，避免重複構圖。
+
+紙面只保留少量與角色相關的銅色或金屬色壓印圖形，其餘區域保持留白。
+
+角色名稱與作品名稱使用精緻字體。字體、大小、方向、分行及位置依構圖自由安排，可結合紙張邊界、折面與留白排版，不固定文字位置。角色名稱為主，作品名稱為輔，保持清晰易讀。
+
+整體呈現真實紙藝質感的實驗性藝術海報，突出透視交換與紙面陰影生成肖像的視覺效果。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @aziz4ai](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127066869102219498-body-prompt)
+
+[@aziz4ai](https://x.com/aziz4ai/status/2127066869102219498)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+BRAND UNIVERSE
+
+What if a brand became a surreal visual universe?
+
+One brand. One impossible idea. One iconic campaign.
+
+Prompt in the next comment ⬇️
+```
+
+## [GPT Image 2.6 work by @kajaykumarr\_](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127121890565374022-body-prompt)
+
+[@kajaykumarr_](https://x.com/kajaykumarr_/status/2127121890565374022)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**

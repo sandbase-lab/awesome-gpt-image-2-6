@@ -4,7 +4,7 @@
 
 来自 X 原作者的图片、动图与原始提示词，由 [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**164 个案例：138 条提示词 · 26 个作品示例** · Lab 数据日期：2026-11-28T21:05:29.477Z。
+**174 个案例：146 条提示词 · 28 个作品示例** · Lab 数据日期：2026-11-29T21:05:59.489Z。
 
 模型归属依据作者的原帖声明；具体变体可能未知，尚未由 SandBase 复跑。图片和提示词权利属于原作者。
 
@@ -5369,6 +5369,289 @@ Prompt in the next comment ⬇️
 ```
 
 此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126860605932085301)
+
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/2f429365285c21a4173fe9f12e69ca9a3ff3b5fbe98f17096dd8f1c48b659ecc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/634184fba61a48bec9fff738f062a9ced31811741d8be2d717321367113cd806.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/0a0e7a808300f71e1b57e3b2b9bcd71512f540782342ad94a861b131112e317a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/b297f7ceaa00fc803e456190aa19ebf9de65d155061fc4ba547920008ee6bc38.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/b7e66e101c2852cbd383681f413caa60673fb2d64b16111e9a7ba1dfacb3af0e.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126860605932085301-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+熱門動漫遊戲女性角色 × 立體派多重凝視 × 麥稈鑲嵌 × 左界折讀。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其最具辨識度的髮型、眉眼、服裝、配飾與人物氣質。
+
+海報左側邊界自然向內折轉，由纖維流向不同的彩色麥稈片拼嵌出唯一一張臉。一隻眼迎向觀眾，另一隻眼以不同視角融入相鄰折面，兩種凝視共用連續的眉線、鼻部與唇部結構，形成巧妙而完整的立體派多視角肖像。
+
+根據角色自身的代表色、造型與氣質，自由設計麥稈色彩、人物姿態、折面形態、幾何分割與構圖。
+
+利用麥稈細密平行的天然纖維與不同鋪貼方向產生的反光差異，使光澤、色彩和幾何切面共同塑造人物形態。
+
+以精緻的手工鑲嵌質感、克制的菱面構成及富有呼吸感的留白，呈現收藏級立體派藝術海報。
+
+根據每張作品的視覺構成，自由排版角色名稱及其對應作品名稱。
+
+嚴格2:3豎版。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+每張分別生成。
+
+n=6
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126893087490527354)
+
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/c0c2770c8c3a5585abbeb8815b555e69a508e92b792490419d554c326dcc0c95.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/5d291e4deb30ad6f36fa775d09c9b2fe6e9d410e16da7992dd603591d9daf7d2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/e1b975646a96ec7340d0595d270645c92ec4aedc820e9b65e0346fab88a15986.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/8442d9d9d71f75854347ce98b74e6213fc40d17b5ec750afbc86ef5fac2ed51e.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126893087490527354-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+熱門動漫遊戲女性角色 × Sorayama Sexy Robot × Liquid Metal Morphing × 真人化仿生金屬藝術海報。
+
+每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其標誌性髮型、五官神態、服裝輪廓與代表性物件。
+
+臉部保持真人化質感。露出的額頭、眼周、鼻樑、臉頰、嘴唇與下巴呈現自然膚色、細微皮膚紋理與柔和明暗，眼睛保有清晰虹膜與自然反光。鏡面銀色液態金屬沿髮際、鬢角與下顎外輪廓貼合，從下顎下方接入頸部，完整露出五官。
+
+將髮絲、頸肩、四肢與服裝重構為由鏡面銀色液態金屬一體成形的仿生機械形體。融合精密仿生構造、流線型鏡面曲面與流動凝固的形態，讓銀色弧帶沿肩側、身體邊緣或下方前景延伸。
+
+僅在最具角色辨識度的標誌性物件或局部細節保留原始代表色，並透過環境光在銀色金屬曲面上形成自然的有色反射。
+
+根據抽中角色的性格、能力與世界觀，自由設計機械構造、流體形變、人物姿態與空間構成。每張選取一處與該角色對應的原作場景，以具辨識度的建築、地形或道具輪廓交代背景。將場景細節安排在人物肩側與遠景，臉後保留低對比空間，讓背景光色自然映入金屬。
+
+將角色名稱及對應作品名稱融入整體藝術設計，自由運用極細字體、金屬蝕刻、立體字形或具有材質感的極簡排版，使文字與人物、光影及空間形成有機關係。
+
+明亮的未來主義藝術質感，柔和的真人臉部光影，細長清晰的鏡面高光，金屬邊緣微微暈光，優雅的女性仿生形體，克制的色彩與大面積留白。
+
+嚴格 9:16 直式構圖，每張分別生成，角色不重複。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@Naiknelofar788 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126926001905266913-body-prompt)
+
+[@Naiknelofar788](https://x.com/Naiknelofar788/status/2126926001905266913)
+
+[![@Naiknelofar788 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/5cb1c9cfb45cf4f0089bf864c2cfc1d904210b4b69476e12b7d239c7159f0052.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126926001905266913-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Create a high-quality “Makeup Analysis Guide” infographic based on the portrait photo I uploaded. Make it feel professional and clean, like a modern beauty-magazine feature. Use the uploaded photo as the foundation, preserving the person’s real facial features and recognizability without excessive retouching. Prioritize visuals that highlight the key points, with minimal text and no long paragraphs. Use a 9:16 aspect ratio.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2126976208122589295)
+
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/a8d5acb4a45f41b9df3ce9790aff99f41dc4c1ff1b4ba817c377237cad202122.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/41002d47f2be03eeea0f991526f6266a6d6849c9c11cab5b2182c36394fee5d0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/ea4520fbe8908199727b3620c25381804869061b58fefb1f506e7e11cc2e53f1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/5f123766487ba081f96faf731db909186c6968ba809b6bf6200f303bf48c226e.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/945784d6c7ae07f31961954519fd99b09adfbe233f5c3587c13d21177fc0719a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/f273d0e3b08a427969b6f5915c2c55011d8bdfb7a3abc0ca83457f69fb9f6504.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976208122589295-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。
+
+從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。
+
+先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。
+
+半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。
+
+左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景。從小景中選一道能自然接上衣裝的痕跡，讓奶白細弧順著它原有的走勢延伸，中段正好成為角色一段有辨識度的衣裝外沿。最右端的磨亮琉璃映出同一條細弧的末段與左端同一幕小景的縮影。接縫與倒影在鏡片交界處接成一筆，從右端也能沿著衣緣讀回左端小景。
+
+保留角色標誌性的髮型、神情、衣裝與配飾。依她的姿態及衣裝輪廓決定曲面的起伏，讓人物融入同一件琉璃拼嵌。呈現通透的玻璃厚度、細緻片緣與克制的亮面反光。在較寬的留白處，以寬而細的字體排角色名，下一行小字排作品名。
+
+左下深藍色實心圓點，後接極細字體「DeepBlue」。
+
+n=6
+```
+
+## [@aibabbler 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976711577235593-body-prompt)
+
+[@aibabbler](https://x.com/aibabbler/status/2126976711577235593)
+
+[![@aibabbler 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/media/prompts/blobs/50c6fd8bf1d880ebc7b358911fe96be0541724825cc89372ec9c4ee22305c25d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126976711577235593-body-prompt)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@harboriis 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+
+[@harboriis](https://x.com/harboriis/status/2126980337863627168)
+
+[![@harboriis 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/f5f8afb05f6f6cd3f1a8def733cb09f7cba4cd998775c77e192bc63c2d6c3f22.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+[![@harboriis 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/f48d6e80a6d576a353ed5bc61830ddc494cf3a8d0155ed0cfa9f650db3fe36a1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+[![@harboriis 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/5cab5627c9ce23766fe198202fae4c8cb99dfc0815b65065d0fe50537c96cb90.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+[![@harboriis 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/ad5f60b86220ad96575481bd498a3b8ea981298f7626af7a7ba810bf41948f42.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126980337863627168-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+A 3:4 portrait two-panel vertical diptych divided equally into a top panel and a bottom panel with a crisp horizontal split. TOP PANEL: Exact faithful reproduction of the uploaded image, preserving all original subjects, objects, poses, expressions, architectural structures, angles, realistic photographic lighting, textures, and composition. BOTTOM PANEL: A 1960s vintage Parisian mid-century pop-art illustration transformation of the uploaded image, strictly maintaining the exact same subjects, poses, angles, structures, and spatial layout without altering any posture, geometry, or adding unrequested objects or people, rendered with flat vector shapes, bold crisp black outlines, minimal shading, and subtle vintage screen-print paper grain, while automatically extracting the primary signature colors from the uploaded image and pairing them with harmonious mid-century geometric color blocks such as warm ivory, mustard yellow, burnt orange, muted teal, dusty pink, or deep slate blue across background planes for a clean, balanced retro editorial contrast, no extra text, no typography, no logos, no watermarks.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@Goodmanprotocol 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126986743920373807-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2126986743920373807)
+
+[![@Goodmanprotocol 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/51dc952a58491f1bfe2bb38a9f2307c3578c0dc37e1fbb6516e139a6ab2e4ecf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2126986743920373807-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+VINTAGE CITYSCAPE ILLUSTRATION | UNIVERSAL TRAVEL POSTER
+
+Create a distinctive, handcrafted vintage travel poster celebrating [CITY / DESTINATION NAME], transforming its most recognizable landmarks, architecture, streets, and local transportation into an artistic graphic illustration.
+
+CITY IDENTITY & LANDMARKS
+
+Feature a carefully composed collection of iconic buildings, monuments, bridges, towers, historic architecture, and recognizable city landmarks associated with [CITY NAME]. Select structures that genuinely represent the destination and make the illustration instantly recognizable.
+
+Arrange the landmarks as an imaginative architectural collage, with overlapping buildings, varied heights, interesting silhouettes, and slightly exaggerated proportions. Preserve their defining architectural characteristics while simplifying them into bold graphic shapes.
+
+ILLUSTRATION STYLE
+
+Use a distinctive hand-drawn, screen-printed vintage poster aesthetic inspired by mid-century European travel illustrations.
+
+- Predominantly black architectural outlines and intricate hand-drawn details.
+- Repetitive geometric patterns, windows, brickwork, roof textures, arches, and decorative linework.
+- Slightly irregular shapes and imperfect ink strokes to create an authentic handmade appearance.
+- Flat graphic compositions with minimal shading.
+- Strong contrast between black illustrations and a warm ivory or pale cream background.
+- Sophisticated, playful, nostalgic visual character.
+
+CITY TYPOGRAPHY
+
+Display the destination name prominently across the middle of the composition.
+
+Use large, bold, hand-lettered uppercase typography with distinctive vintage poster lettering. Integrate the lettering naturally into the architectural composition, allowing buildings and illustrations to interact with the text.
+
+The city name must be spelled correctly, clearly readable, and visually dominant.
+
+LOCAL TRANSPORTATION & FOREGROUND
+
+Include one recognizable form of transportation associated with the destination, positioned prominently across the lower portion of the artwork.
+
+Examples include a vintage tram, bicycle, underground train, iconic bus, taxi, ferry, gondola, or local railway.
+
+Illustrate it using clean geometric shapes, bold outlines, minimal colors, and a simplified retro graphic appearance.
+
+COMPOSITION & LAYOUT
+
+- Vertical portrait travel poster.
+- A carefully balanced architectural collage occupying the upper and middle sections.
+- Large destination typography integrated into the composition.
+- Local transportation featured in the foreground.
+- Thin white or ivory poster border.
+- Solid, vibrant turquoise, teal, or destination-inspired colored background surrounding the central cream-colored artwork.
+- Clean visual hierarchy with a cohesive arrangement and intentional negative space.
+
+COLOUR PALETTE
+
+Use a restrained vintage print palette: predominantly black, warm ivory, muted cream, and one or two carefully selected accent colours inspired by the destination.
+
+Avoid gradients, photorealistic textures, excessive colours, and glossy digital effects.
+
+FINAL OUTPUT
+
+The result should resemble an authentic collectible illustrated travel poster designed by a skilled mid-century graphic artist.
+
+The illustration should feel artistic, architectural, locally recognizable, intricate, and timeless.
+
+IMPORTANT: Adapt the landmarks, architecture, transportation, and accent colours to the actual destination rather than reusing generic buildings or unrelated cultural symbols.
+
+No watermarks, no signatures, no additional captions, no slogans, no random lettering, and no decorative text beyond the correctly spelled destination name. Generate for shanghai
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2127053406519128261)
+
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/e44d98e08f1ce29d435761cd518bf34df2d2ed57c58a8c51fbe5cd1552b3ce8c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/094de63e7b39cae39d0f56717e994a3661b87dd5c4b590b26feb4e3939ddb8ed.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/1c9d6ed261dea1fe61d2e857e526ac65e9b55a967ec4f4a3d5b9c8aec8657fac.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/a4267ddc2c19e111421aa78a10e09aa6852f57a9f60d614e5e2a05a84ba6db90.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/587dad1a2e6e34fb0f8d7e3e9035797e2d080717a18c983e52f9275b23449484.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+[![@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/43a298f0fa70ef16a32361fa787d68a2083f7c6b9bccf0de87327a25ebda6f04.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127053406519128261-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+動漫遊戲女角色 × 雙軸透視交換 × 壓凸描圖紙 × 逆坡補形。
+
+每張獨立生成，2:3 豎式藝術海報，適合手機端瀏覽。隨機抽取不同動漫遊戲女角色，同組不重複。保留角色標誌性髮型、五官神態、服裝與配件。
+
+以半透明紙張構成畫面，從描圖紙、硫酸紙、染色棉紙及纖維紙中選擇一種作為主要媒材，必要時搭配另一種。色彩依角色代表色與氣質決定。
+
+紙面形成一道淺折或窄台階。折階兩側各有一組壓凸透視線，分別朝相反方向消失，並在同一窄台階處交接換位，形成雙軸透視錯位。折面可斜向或縱向穿越畫面，依豎版構圖自由變化。
+
+利用紙張壓凸、折面與透光形成的明暗塑造人物。凸起處接光，凹陷處產生陰影。折階背光側投下反坡陰影，陰影邊緣逐步補出角色的側臉、眉眼、鼻樑、唇線與髮束，讓紙層起伏與陰影共同構成人物肖像，保持清晰的五官辨識度。
+
+以側光或透射光呈現紙張纖維、厚度與半透明層次。人物採近景或上半身構圖，視角與裁切依角色特徵決定，確保手機縮圖仍能辨認。
+
+每張可變化紙材、色彩、折線走向與補形細節，保留雙軸透視交換與逆坡補形，避免重複構圖。
+
+紙面只保留少量與角色相關的銅色或金屬色壓印圖形，其餘區域保持留白。
+
+角色名稱與作品名稱使用精緻字體。字體、大小、方向、分行及位置依構圖自由安排，可結合紙張邊界、折面與留白排版，不固定文字位置。角色名稱為主，作品名稱為輔，保持清晰易讀。
+
+整體呈現真實紙藝質感的實驗性藝術海報，突出透視交換與紙面陰影生成肖像的視覺效果。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@aziz4ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127066869102219498-body-prompt)
+
+[@aziz4ai](https://x.com/aziz4ai/status/2127066869102219498)
+
+[![@aziz4ai 分享的图片提示词](https://www.sandbase.ai/lab/media/prompts/blobs/5a12fa463590f0d1d4d1cd8dc3358a00d261f8d768f48e1de19e1f4b730dbb72.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127066869102219498-body-prompt)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+BRAND UNIVERSE
+
+What if a brand became a surreal visual universe?
+
+One brand. One impossible idea. One iconic campaign.
+
+Prompt in the next comment ⬇️
+```
+
+## [@kajaykumarr\_ 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127121890565374022-body-prompt)
+
+[@kajaykumarr_](https://x.com/kajaykumarr_/status/2127121890565374022)
+
+[![@kajaykumarr\_ 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/media/prompts/blobs/0a96b8b08a75d9f5eb78d4cf07ab8139e7e697ff9c53eb28d25a01d6d3f7f8b0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127121890565374022-body-prompt)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
 
 ## 贡献与权利
 
