@@ -5005,3 +5005,484 @@ Prompt in the next comment ⬇️
 自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
 
 **作品示例：作者未公开提示词。**
+
+## [@johnAGI168 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127247757316362583-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2127247757316362583)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+An intimate medium-full cinema still photograph captured at eye-to-slightly-low angle in a dimly lit evening living room, framing a young East Asian woman seated gracefully on a plush pale cream tufted fabric sofa, her torso anchored slightly right of center while her bare legs angle diagonally toward the lower-left edge, holding a quiet, warm, alluring stillness.
+
+She has delicate, supple, softly hydrated fair skin with warm natural undertones, fine even pores, faint rosy flush across her cheeks, soft natural lip sheen, and a gentle coy closed-lip smile. Her large dark luminous eyes carry bright moist catchlights as she gazes directly into the lens with her head tilted softly to the side. Her warm chestnut-brown hair is gathered into a loose, effortless low side bun with soft parted bangs and wispy curled tendrils framing her face and collarbone, paired with a tiny delicate gold drop earring. Leaning comfortably back into the sofa cushions, her left arm extends casually along the top of the backrest while her right arm bends gracefully, her slender fingers poised lightly near her collarbone. Her bare legs are softly bent and lightly stacked together toward the lower-left corner, one knee resting slightly higher over the other, thighs lightly pressed together.
+
+She wears a deep burgundy fine-spun cashmere-merino blend wrap sweater dress featuring a refined cable-knit texture, soft natural wool halo, deep plunging V-neckline, tailored waist, and long sleeves gently pushed at the wrists. As she leans back with her legs lightly stacked, the fitted short knit hem rides high up her thighs, leaving just a subtle, teasing sliver of dark black silk briefs barely glimpsed in the soft shadow beneath the raised hem.
+
+The surrounding room sits in deep muted slate-charcoal shadow, carrying thin atmospheric indoor air depth. Behind the sofa on a dark wood side table, a warm glowing cream pleated fabric lamp casts soft golden rim light across her hair strands and shoulders, while a smaller square lamp and ceramic mug sit softly out of focus to the left. Warm dappled patches of golden-amber light fall delicately across her lightly stacked thighs, the knit dress, and the tufted sofa fabric.
+
+Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, rendering creamy background bokeh, gentle highlight halation around the lamp shade, subtle subsurface scattering at the ears and skin edges, fine peach fuzz catching the warm rim light, tungsten-balanced color-negative rendition, and fine 35mm film grain across skin and cashmere knit. Real photographic frame captured on a real cinema camera, real human subject, real cashmere fabric and room atmosphere — no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy skin, no glossy digital highlights.
+```
+
+## [@johnAGI168 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127427026042728874-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2127427026042728874)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+A romantic medium-full cinema still photograph captured at eye level behind a snow-dusted black iron balcony railing on a winter night, framing a strikingly handsome young East Asian man and a breathtakingly beautiful young East Asian woman in an intimate face-to-face embrace in pure side profile, centered against a warmly lit window draped with glowing holiday string lights.
+
+On the left facing right, the handsome young East Asian man stands tall with refined, sculpted facial features, a clean sharp jawline, straight nose bridge, tousled warm golden-blonde hair, fine natural skin texture, and luminous amber-brown eyes gazing affectionately upward at her. He wears a plush dark chocolate-brown brushed shearling hooded coat with playful sculpted brown reindeer antlers on the hood resting loosely behind his hair, his arms wrapped securely around her and hands cradling firmly beneath her thighs and hips to support her full weight against his chest.
+
+On the right facing left, lifted completely off the ground in his embrace, the gorgeous young East Asian woman has delicate, exquisite features, fair luminous skin with a soft rosy winter flush, vivid emerald-green eyes, and a gentle, shy smile as she gazes down into his eyes. Her glossy midnight-black hair is gathered in a loose low bun with sleek face-framing strands brushing her cheek, topped with a crimson velvet Santa hat trimmed in fluffy white shearling with a soft pom-pom. She wears a tailored deep crimson velvet strapless mini dress edged along the bust with lush white faux-fur trim and matte black thigh-high stockings; her arms drape tenderly around the back of his neck and shoulders while her legs wrap tightly around his waist, thighs straddling and clamping around his hips with her stockinged legs hooked past his sides.
+
+Directly behind them, a dark wood-framed glass window is outlined with colorful glowing red, blue, green, and amber fairy lights and crowned at the top center by a small evergreen pine garland with tiny warm bulbs. Through the window glass on the right, a richly decorated Christmas tree radiates warm golden-amber light behind her silhouette, contrasting with soft cool winter air and delicate snowflakes drifting gently across the frame.
+
+Captured with a wide-latitude digital cinema look and a fast 50mm-equivalent vintage prime character at a wide aperture in an M1 cinematic narrative register, delivering dreamy circular bokeh on the holiday lights, soft highlight halation, natural subsurface scattering on both East Asian profiles, fine snowflakes catching light on hair strands, rich velvet and shearling textures, and fine 35mm film grain. Real photographic frame captured on a real cinema camera, real human subjects, real textiles and winter atmosphere — no text, no watermarks, no CGI, no rendered look, no plastic surfaces, no AI smoothness, no waxy skin.
+```
+
+## [@Ziha\_ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127654112305218038-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2127654112305218038)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create a vertical 3:4 before-and-after image split into two stacked panels of equal height.
+TOP PANEL (before): the original photograph exactly as provided, completely unedited -
+same subject, pose, background, colors and lighting, Full bleed to the panel edges.
+BOTTOM PANEL (after): the same person or people, still fully photographic and realistic, cut
+out from the original photo and placed centered on a warm cream off-white paper
+background. Keep their face, identity, expression, pose, clothing and proportions exactly as in the photo — never illustrate, stylize, smooth or redraw the subject. Clean cutout edges including hair. Replace the entire background with charming hand-drawn doodles in thin
+black pen line art - monoline, no fill, light and loose like a sketchbook, with a little
+character and personality in the linework, Use about eight doodle elements, balanced across the panel. Draw one or two simplified landmarks or buildings from the original background, one on each side of the subject at small scale. Add two or three small cartoon figures doing light actions that suit the scene – riding a bicycle, walking a dog, taking a photo, waving from a shop, holding a balloon. Add three or four small accents scattered in the open areas:a cloud, a sparkle or two, a paper plane with a dotted trail, a musical note, a few flowers or
+small plants near the ground. Compose it with breathing room. Keep every doodle at
+roughly a third of the subject's height or less, and rest the buildings and figures along a
+shared ground line so the panel has a clear horizon. Let the accents float higher in the
+empty upper corners to fill the space lightly. Leave a clear margin of untouched cream
+around the subject on all sides – doodles never overlap or touch them – and keep visible
+cream gaps between neighbouring elements so nothing clusters.
+Ground the subject with a thin sketchy horizontal line under the feet with a few short hatch
+marks and a soft natural shadow. Keep it light, not a dense scribble. Place a short
+handwritten caption in the open upper-left area: three lines, three to five words each, casual lowercase handwriting in thin black ink, warm and reflective in tone. Add one small red hand-drawn heart just below it with space around it. Everything in the lower panel is back line on cream, except three or four tiny color accents – a red heart, pink flowers, a
+yellow sparkle. The subject alone stays in full photographic color. Avoid: a cluttered or busy background, doodles filing every corner, doodles overlapping or touching the subject, large doodles rivaling the subject's size, three or more buildings, dense scribbled shadows, heavy thick linework, shading or crosshatching, long caption text, more than three lines of text, an illustrated or cartoon subject, changed face or identity, beautified skin, altered clothing or
+pose, colored or filled doodles, 3D rendering, side-by-side panels.
+```
+
+## [@iBigQiang 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2127949761638752369-body-prompt)
+
+[@iBigQiang](https://x.com/iBigQiang/status/2127949761638752369)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2128074988574085217-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2128074988574085217)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+成年東亞女性 × 多樣化超短上裝 × iPhone 抓拍 × Minimalist Editorial Typography。
+
+每張獨立隨機設計不同的超短款日常上裝，上胸完整包覆，衣物尺碼、衣長、鬆緊程度、廓形、材質與剪裁自由變化，保留真實布料張力、自然垂墜與動態褶皺。同組服裝結構各異。
+
+二十多歲成年東亞女性，白皙膚色，身材高挑修長，胸臀曲線明顯，腰身纖細。人物特徵、服裝、配色、髮型、場景與機位自由抽卡。
+
+每張隨機構思一件正在發生的生活小事，由朋友或伴侶用 iPhone 偶然捕捉人物尚未察覺鏡頭的瞬間。動作、表情與構圖自然隨性，保留真實肌膚、生活細節、普通光線及手機直出質感。
+
+依實際生成的服裝自由排版兩組簡潔文字：第一組為具體款式名稱，中英雙語；第二組為一句具有吸引力的中文賣點文案，說明其獨特設計如何提升身形美感、穿搭魅力或情緒價值。文案自然精煉，字體、字級、配色與位置依畫面自由設計。
+
+9:16，獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@johnAGI168 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2128150523597508657-body-prompt)
+
+[@johnAGI168](https://x.com/johnAGI168/status/2128150523597508657)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+A candid thigh-up mirror-selfie cinema still photograph captured vertically inside a modern fitness gym, framing a pretty young East Asian woman standing centered before a full-height wall mirror, holding a chunky white compact digital camera with a prominent round black lens barrel up at chest height in her left hand.
+
+She has delicate, youthful East Asian oval-heart facial features, fair natural skin with fine even pores and a soft rosy cheek flush, subtle winged eyeliner, soft dark brown eyes glancing down toward the camera body, and softly parted rose-pink lips. Her smooth shoulder-length warm chestnut-brown hair is side-parted, tucked neatly behind her ear on the left side of the frame while sweeping softly over her shoulder on the right. Standing with a relaxed shift in her hips, her right arm hangs naturally down by her side with fingers loosely curled, while her left hand cradles the white camera steady in front of her shoulder.
+
+She wears a fitted blush-pink matte stretch-modal short-sleeve athletic top featuring a deep U-neckline, a horizontal seam line beneath the bust, and a curved contoured hem hugging her narrow waist. Below, she wears relaxed pale dove-gray fleece-knit wide-leg sweatpants with a gathered elastic waistband, a white drawstring with silver metal tips hanging down the center, and clean vertical front dart seams.
+
+Behind her in the mirror reflection sits a dark modern gym interior with spatial depth — charcoal speckled rubber flooring, black weight machines on the left, a dark storage shelf unit on the right, and a silver barbell loaded with matte pastel-pink bumper weight plates entering the right edge. Across the upper mirror walls run cool-white linear LED light strips above bold abstract gray-and-white geometric patterned panels.
+
+Captured with a wide-latitude natural photographic look and a 35mm-to-50mm prime character at a wide aperture in an M1 candid narrative register, rendering realistic mirror reflection optics, gentle background depth falloff across the gym racks, natural subsurface scattering on her face and arms, fine peach fuzz, genuine matte stretch-jersey and cotton-fleece fabric textures, and subtle 35mm film grain. Real photographic frame captured on a real camera, real human subject, real athletic fabrics and gym environment — no beauty-filter blur, no CGI, no plastic surfaces, no AI smoothness, no waxy skin.
+```
+
+## [@MissDelulu9 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2128425217190150557-body-prompt)
+
+[@MissDelulu9](https://x.com/MissDelulu9/status/2128425217190150557)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create an ultra-realistic, high-definition vertical 9:16 Y2K-inspired photo collage featuring the same beautiful adult woman consistently in all three panels. Cute, glamorous Japanese beauty with long, voluminous silky dark hair, natural glowing skin, soft fox-eye makeup, long lashes, glossy pink lips, and delicate feminine features.
+
+TOP PANEL- extreme close-up selfie, looking directly into the camera with one eye open and the other eye playfully winking, soft strands of hair framing her face.
+
+MIDDLE PANEL- glamorous over-the-shoulder pose, body turned away while she looks back at the camera, long voluminous hair flowing naturally and softly crossing part of her face.
+
+BOTTOM PANEL- intimate close-up very near the lens, long hair naturally covering one eye, subtle cute pout, dreamy confident expression.
+
+Pale neutral background, authentic early-2000s Y2K digital camera aesthetic, iPhone direct flash photography, bright flash highlights, slight natural overexposure, soft shadows, vintage digital grain, subtle motion softness, candid imperfect framing.
+
+No text, no watermark, no distortion, no warped face, no asymmetrical eyes, no duplicate features, no face variation, no blurry facial details.
+```
+
+## [@kawagoe\_ai 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2128958019190841750-body-prompt)
+
+[@kawagoe_ai](https://x.com/kawagoe_ai/status/2128958019190841750)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@PixVerse\_JP 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129093459827126292-body-prompt)
+
+[@PixVerse_JP](https://x.com/PixVerse_JP/status/2129093459827126292)
+
+[播放动图 1](https://www.sandbase.ai/lab/media/prompts/blobs/6bffa57c2750c9234bee80a230f1e88f21b9f7fe25c0420b86d7db34dec06390.mp4)
+[播放动图 2](https://www.sandbase.ai/lab/media/prompts/blobs/8fc36cd01fa585f23306ac047af5fabc79b4a9fed743b4d1b499bf061e73de03.mp4)
+[播放动图 3](https://www.sandbase.ai/lab/media/prompts/blobs/dd12f0c0436b5bb03d8b1bc21c11737e98e4bdbdd3816e0ed2388b5641ef7ce0.mp4)
+[播放动图 4](https://www.sandbase.ai/lab/media/prompts/blobs/a7ab0683382c6fbd5b43ae06b74ae94bcfb6dfde977d53344e49a97e27cd9621.mp4)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@cai686888 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129136083292328084-body-prompt)
+
+[@cai686888](https://x.com/cai686888/status/2129136083292328084)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+改良短旗袍 × iPhone 随手抓拍 × 极简时尚杂志排版。
+
+二十多岁的成年东亚女性，皮肤白皙，身材高挑修长，纤腰丰胸，曲线自然优美。
+
+随机搭配不同款式的改良短旗袍，剪裁自然贴身，真实呈现面料张力、垂坠质感以及动作产生的细微褶皱。
+
+根据旗袍的设计风格，自由搭配发型、妆容、饰品、鞋履、生活场景及人物动作。
+
+捕捉人物未察觉镜头时的自然瞬间，不刻意摆拍，不局限于固定姿势，营造松弛、随性又高级的氛围。
+
+采用 iPhone 手机直出摄影风格，真实皮肤纹理、轻微噪点、自然环境光、真实光影层次，拒绝过度磨皮、塑料感及明显的 AI 痕迹。
+
+融入极简时尚杂志排版，自由设计两组文字：
+
+- 旗袍款式的中英文双语名称。
+- 一句符合服装实际设计特点的身材修饰或穿搭卖点。
+
+左下角固定放置深蓝色小圆点，后接白色极细字体「DeepBlue」。
+
+每张图片采用不同的旗袍款式、场景、人物姿势、表情及拍摄角度，避免重复构图。
+
+画面比例：9:16
+生成数量：6张
+输出形式：独立单图，禁止拼图。
+```
+
+## [@mehvishs25 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129234535674191932-body-prompt)
+
+[@mehvishs25](https://x.com/mehvishs25/status/2129234535674191932)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Create a delicate, elegant, hand-painted watercolor illustration inspired by the provided reference image.
+
+Use the reference image as the primary visual guide for the subject's appearance, facial features, hairstyle, clothing, accessories, colors, and overall aesthetic. Recreate the subject naturally in a beautiful new watercolor artwork rather than simply applying a watercolor filter to the original photograph. Preserve the recognizable identity and defining characteristics of the subject while interpreting the scene through an artistic illustration style.
+
+Use a minimalist Japanese-inspired editorial watercolor aesthetic, combining translucent watercolor washes, delicate hand-drawn ink outlines, subtle pencil details, soft pigment bleeding, natural color variations, layered brushwork, and authentic watercolor granulation.
+
+Use a muted pastel palette with warm ivory, dusty pink, soft lavender, sage green, powder blue, warm beige, earthy brown, and soft charcoal. Retain the reference image's overall color harmony while giving the artwork a gentle, naturally faded watercolor appearance.
+
+Place the subject against a warm off-white handmade watercolor paper background with visible cotton paper fibers, subtle natural grain, and generous clean negative space. Add a few understated watercolor splashes, tiny pigment marks, delicate leaves, petals, or abstract decorative details where appropriate.
+
+Render skin with natural warm watercolor tones and subtle blush. Illustrate clothing with soft brushwork, delicate folds, and fabric textures. Give the entire composition an authentic handmade appearance with fine, slightly imperfect ink outlines and organic watercolor edges.
+
+Use soft natural lighting, subtle translucent shadows, and gentle tonal transitions. Keep the overall artwork airy, sophisticated, understated, and timeless.
+
+The final result should resemble a professionally hand-painted illustration from a refined Japanese art and lifestyle magazine, with beautiful watercolor textures, elegant pastel colors, delicate details, and a clean artistic presentation.
+
+High-resolution artwork, portrait 3:4 aspect ratio. No text, captions, logos, signatures, watermarks, borders, or frames.
+
+Avoid photorealism, 3D rendering, anime styling, cartoonish proportions, thick comic outlines, vector graphics, digital airbrushing, glossy surfaces, excessive saturation, and artificial-looking textures.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129465828454039753-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2129465828454039753)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+真人化動漫遊戲女角色 × 360° 全景 × Tiny Planet 小行星投影 × 巨人尺度反差 × 寫實抓拍。
+
+每張隨機抽取一位不同作品的成年女角色，以成年東亞女性真人化呈現，保留最醒目的原作造型與氣質。
+
+將城市捲成小行星。道路沿球面延伸，高樓向四周放射，天空包住彎曲的天際線。人物與高樓落在同一球面，入鏡的街廓和摩天樓清楚襯出她遠高於整座城市的體量。
+
+從角色的性格或習慣出發，讓她以巨人的尺度重新使用一處城市空間。她的動作和城市的形狀或功能要有直接關係，一眼就能看懂她在玩什麼。每張可以有不同的情緒，從可愛、俏皮到狡黠、從容，依角色與當下情境自由決定。
+
+拍下姿態最有韻律、神情最有神的一拍。讓視線與身體動勢自然連向互動處，保留清楚的人物輪廓、自然的重心與五官比例。用球面的弧線襯托人物姿態，保留真實肌膚、衣料與建築質感。
+
+每張重新抽取城市、機位、姿態、表情與互動方式。
+
+9:16，逐張生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@AJCreatesAI 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129572899824787700-body-prompt)
+
+[@AJCreatesAI](https://x.com/AJCreatesAI/status/2129572899824787700)
+
+自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+完整提示词
+【画幅与抓拍】
+画幅构图：3:4 竖幅明亮浅灰白极简影棚胸上中近景肖像抓拍，平视视角，头顶与肩侧留出干净空间呼吸感。
+
+姿态神态：一只修长纤细的手自然轻抬至唇角斜下方，指尖优雅捏住一支极简银管哑光玫瑰色口红，将膏体轻轻点触在水润丰满的下唇边缘；头部微收，清亮黑瞳隔着几缕细碎刘海直勾勾锁住镜头，双唇自然微启松弛，充满细腻时尚美妆大片张力。
+【人物底盘与骨相】
+
+人物身份：23 岁东亚先锋时尚女模特，清透氛围感美妆广告大片妆容。
+
+脸型与骨相：柔和流畅的东亚鹅蛋小脸骨相，颅顶饱满蓬松、额头线条自然；太阳穴与颧颊平顺饱满显年轻胶原感，下颌缘干净柔和收拢至小巧圆润的下巴，颈部修长肩线轻盈。
+【五官精雕（核心辨识度）】
+
+眼型与眼睑：眼距适中，清澈深邃的圆润杏眼配自然流畅窄开扇双眼皮，眼尾柔和微扬，原生深黑褐大瞳孔透出清亮湿润眼神光，下睑带柔和自然卧蚕与极淡烟粉微醺眼影。
+
+睫毛与眉毛：原生轻盈微弯自然黑睫，根部自然成影，下睫毛清淡可见；柔雾灰黑色自然平直微弯眉，眉头毛流轻柔自然。
+鼻型精雕：山根自然挺立衔接眉心，鼻梁纤细秀气，鼻头小巧微圆带柔和轻翘感，鼻翼秀气收拢。
+唇部与人中：短人中配饱满立体的果冻水光唇，上唇唇峰柔和圆润、下唇饱满厚润，呈清透水润烟粉玫瑰色，唇面带自然通透水光与细腻唇纹。
+皮肤与细节：清透明亮的白皙好气色肤质，双颊与眼下扫一层清淡柔和的烟粉氛围腮红，受光面干净细腻，保留真实毛孔肌理与微弱自然高光。
+【造型与材质】
+
+发型饰品：乌黑蓬松的层次感锁骨狼尾短长发配轻薄细碎的过眉空气刘海，层次碎发轻盈包裹脸颊并延伸至锁骨处，指尖带极淡裸粉通透美甲光泽。
+
+穿搭材质：低饱和烟粉紫色细腻修身罗纹针织开衫与细吊带两件套，领口自然微敞露出一侧圆润肩头与纤细锁骨，清晰可见细密针织坑条肌理。
+【实景与画质】
+
+光影环境：干净明亮的浅灰白哑光影棚墙面背景，人物与后墙拉开自然空间纵深与极柔和的明暗渐变；大面积清亮柔和的正面侧向自然柔光照亮面部，肤色通透明亮干净，鼻侧与颈窝带清淡立体轮廓阴影。
+
+相机画质：哈苏 X2D 100C 中画幅数码相机配 90mm f/2.5 镜头直出，色彩中性真实清透，焦点锐利锁在近侧眼瞳与轻盈碎发上，微反差清晰，暗部层次干净通透。
+```
+
+## [@Waseem\_890Ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129800974135066821-body-prompt)
+
+[@Waseem_890Ai](https://x.com/Waseem_890Ai/status/2129800974135066821)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create a stunning minimalist travel photography diptych celebrating [CITY / COUNTRY / LANDMARK NAME].
+
+Split the composition into two equally sized vertical photographs:
+
+LEFT – Architectural Wonder: Capture the destination’s most iconic landmark from a dramatic low angle, highlighting its authentic architecture, intricate details, textures, and symmetry against a beautiful blue sky.
+
+RIGHT – Open Sky: Capture a dreamy blue sky filled with soft white clouds and a tiny airplane flying across, symbolizing freedom, travel, and adventure.
+
+PHOTOGRAPHIC STYLE:
+
+- Minimalist editorial travel photography.
+- Natural daylight and realistic details.
+- Deep blue skies and warm architectural tones.
+- Subtle vintage film aesthetic.
+- Fine film grain and photographic texture.
+- Clean white separation between both frames.
+
+IMPORTANT: Preserve the landmark's real architectural identity. No fictional structures or artificial alterations.
+
+FORMAT: Landscape 4:3, high-resolution, professional photorealistic quality.
+
+Two frames. One destination. Endless possibilities with AI. 🚀
+```
+
+## [@Ziha\_ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129816542179443076-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2129816542179443076)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 50% to the top and 50% to the bottom; the two sections should abut directly, with no borders or gaps.
+
+Top Section | Photography
+Based on the original photo, preserve the structure, proportions, pose, authentic textures, natural lighting, and original color palette of the subject(s). If multiple subjects are present, maintain their relative positioning, gaze, and interactions. To accommodate the vertical format, the background may be extended naturally, ensuring the subjects themselves are not distorted or stretched. The color grading should be subtle and restrained, evoking the aesthetic of an independent photography publication.
+
+Bottom Section | Symbol
+Identify the defining characteristics that make the photo instantly recognizable—whether it be a distinctive silhouette, a recurring structural pattern, or the specific spatial relationship or pose between subjects. Select one or two key elements and distill them into an abstract symbol composed of geometric color blocks, structural lines, and negative space. Omit the full scene and secondary details, while ensuring the connection between the symbol and the original photograph remains clear.
+
+Composition and Color
+Place the symbol in the center—or slightly off-center—of a warm-white or off-white paper background, surrounded by ample negative space. Extract two to three representative colors from the original photo, with the option to include a small, localized accent color. Drawing inspiration from deconstructivist Swiss graphic design and experimental brand identity, incorporate fine arcs, nodes, or tiny file reference numbers—positioned specifically to echo the structure of the subject. Maintain a single visual focal point; avoid large headlines, dense iconography, or commercial-style gradients.
+
+Print Texture
+Apply subtle paper grain, Risograph ink stippling, and slight registration shifts to the bottom section. While the geometric structures remain precise, the edges of the ink should bear the subtle imperfections characteristic of manual printing. The final piece should resemble a page from a design archive: the top section preserving a fleeting moment from the photograph, and the bottom section serving as a unique signature or "imprint" for that specific image.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@Goodmanprotocol 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129835366270321079-body-prompt)
+
+[@Goodmanprotocol](https://x.com/Goodmanprotocol/status/2129835366270321079)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create a hyper-realistic 3D typography artwork featuring the word [CUSTOM WORD], with enormous dimensional letters made entirely from colorful [CEREAL TYPE]. Pack each letter with individually detailed cereal pieces, realistic crunchy textures, and vibrant colors.
+
+Suspend the typography above an oversized [BOWL COLOR] cereal bowl as a thick stream of [MILK/LIQUID TYPE] pours from above, creating dramatic splashes and droplets across the letters. Add floating cereal pieces and suspended liquid particles for extra depth and movement.
+
+Use a rich [BACKGROUND COLOR] studio backdrop, bold commercial lighting, extreme macro details, realistic liquid physics, and premium food-advertising photography. Keep the typography bold, perfectly readable, sculptural, and visually irresistible.
+
+CUSTOMIZE:
+
+- Custom Word: [________]
+- Cereal Type: [________]
+- Cereal Colors: [________]
+- Background Color: [________]
+- Bowl Color: [________]
+- Milk/Liquid Type: [________]
+- Typography Style: [________]
+- Splash Intensity: [________]
+- Overall Mood: [________]
+```
+
+## [@mehvishs25 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2129955081797927286-body-prompt)
+
+[@mehvishs25](https://x.com/mehvishs25/status/2129955081797927286)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Create a highly photorealistic 4K DSLR-style outdoor fashion selfie, using the uploaded reference image as the exact identity reference for the woman. Preserve her facial features, face shape, eye color, skin tone, and overall appearance as closely as possible.
+
+Appearance: A beautiful young adult woman with naturally fair skin, soft green-hazel eyes, delicate facial features, subtle rosy lips, and naturally defined eyebrows. Her expression is relaxed, slightly playful, and confident as she looks directly into the camera.
+
+Hair: A short, tousled light-brown bob with soft side-swept bangs and naturally uneven layers. Add two small black hair clips with tiny white polka dots on one side. Keep individual strands and realistic hair texture.
+
+Clothing: An oversized ivory-cream T-shirt paired with dark charcoal denim dungarees. Include authentic denim stitching, natural fabric folds, and metallic shoulder buckles.
+
+Composition & Pose: A close chest-up selfie with a slightly tilted head. One hand is gently resting against her cheek, with the index finger touching near the side of her nose. Keep the hand relaxed and anatomically accurate.
+
+Background: A peaceful, lush public park filled with mature green trees, fresh grass, and scattered sunlight filtering through the foliage. Use a naturally blurred background with beautiful optical depth.
+
+Camera & Lighting: Authentic candid photography captured on a professional DSLR with an 85mm portrait lens. Warm afternoon sunlight, soft golden highlights, balanced exposure, natural shadows, and realistic skin tones.
+
+Realism: Extremely detailed skin pores, subtle natural imperfections, realistic eyelashes, fine hair strands, accurate fingers, and genuine fabric textures. Premium editorial photography with RAW image quality.
+
+Avoid: Artificial-looking skin, beauty filters, excessive smoothing, CGI appearance, distorted hands, extra fingers, exaggerated facial features, oversaturated colors, text, and watermarks.
+
+The final image should look like a genuine, casually captured photograph rather than an AI-generated fashion portrait.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@john\_my07 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130159705842667771-body-prompt)
+
+[@john_my07](https://x.com/john_my07/status/2130159705842667771)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+{
+  "task": "Create an ultra-photorealistic 4K DSLR outdoor fashion selfie.",
+  "reference_image": {
+    "identity_lock": true,
+    "instructions": "Use the uploaded reference image as the exact identity reference. Preserve the woman's facial structure, face shape, eye color, skin tone, and distinctive features. Do not change her identity."
+  },
+  "subject": {
+    "age": "Young adult woman",
+    "appearance": "Fair natural skin, delicate facial features, soft green-hazel eyes, naturally defined eyebrows, small straight nose, naturally glossy pink lips.",
+    "expression": "Relaxed, subtly playful and confident, looking directly into the camera."
+  },
+  "hairstyle": {
+    "color": "Light brown",
+    "style": "Short, naturally layered bob with a soft side part and slightly messy ends.",
+    "accessories": "Two small black hair clips decorated with tiny white polka dots on one side.",
+    "details": "Realistic individual hair strands and natural volume."
+  },
+  "outfit": {
+    "top": "Oversized cream-colored T-shirt.",
+    "bottom": "Dark charcoal denim dungarees.",
+    "details": "Authentic denim texture, visible stitching, natural fabric folds and realistic metallic buckles."
+  },
+  "pose": {
+    "framing": "Close-up portrait from the chest upward.",
+    "position": "Head slightly tilted.",
+    "hand_gesture": "One hand gently raised, with the index finger touching her cheek near the nose and the remaining fingers naturally curved.",
+    "style": "Casual, effortless, candid selfie."
+  },
+  "environment": {
+    "location": "Beautiful green public park.",
+    "background": "Tall leafy trees, vibrant green grass and soft sunlight filtering through the foliage.",
+    "depth_of_field": "Naturally blurred background with realistic optical bokeh."
+  },
+  "photography": {
+    "camera_style": "Professional DSLR RAW photography.",
+    "lens": "85mm portrait lens.",
+    "lighting": "Warm natural afternoon daylight with soft golden highlights.",
+    "color_grading": "Natural skin tones, fresh greens, subtle shadows and balanced contrast.",
+    "composition": "Authentic editorial fashion photography with a natural selfie perspective."
+  },
+  "quality": {
+    "resolution": "4K",
+    "details": [
+      "Visible natural skin pores",
+      "Subtle facial imperfections",
+      "Realistic eyelashes",
+      "Individual hair strands",
+      "Accurate facial proportions",
+      "Natural human anatomy",
+      "Realistic hands and fingers",
+      "Detailed fabric texture"
+    ]
+  },
+  "negative_prompt": [
+    "Plastic-looking skin",
+    "Excessive retouching",
+    "Artificial beauty filters",
+    "CGI",
+    "Illustration",
+    "Unnatural facial proportions",
+    "Distorted hands",
+    "Extra fingers",
+    "Blurry facial details",
+    "Overexposure",
+    "Oversaturated colors",
+    "Text",
+    "Watermarks"
+  ],
+  "final_instruction": "The final result must look like a genuine, naturally captured professional DSLR fashion selfie. Maintain the exact identity of the woman in the reference image."
+}
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@playboyxbt 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130374709720027647-body-prompt)
+
+[@playboyxbt](https://x.com/playboyxbt/status/2130374709720027647)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
