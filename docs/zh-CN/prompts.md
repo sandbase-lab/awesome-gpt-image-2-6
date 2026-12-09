@@ -5486,3 +5486,242 @@ The final image should look like a genuine, casually captured photograph rather 
 自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
 
 **作品示例：作者未公开提示词。**
+
+## [@Ziha\_ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130228257241096650-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2130228257241096650)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Create a premium MINI FIGURE vinyl toy collectible card based on the uploaded portrait.
+
+Overall Design
+Use a 3:4 landscape composition with a clean, modern designer-toy aesthetic inspired by lifestyle magazines. Soft, muted colors, natural lighting, realistic shadows, and shallow depth of field.
+
+Right Side – Vinyl Figure
+Transform the subject into a realistic 7–10 cm miniature matte vinyl figure with a cute big-head, small-body proportion, while preserving their recognizable identity.
+
+Accurately retain the original:
+
+Facial features, hairstyle, hair color, and accessories.
+
+Outfit design, colors, and textures.
+
+Original pose, gestures, and recognizable details.
+
+Use finely sculpted hair, detailed three-dimensional facial features, and a premium matte soft-vinyl finish. Add a small metal hanging loop on top of the head. Match the figure's expression to the original subject rather than using a generic smile.
+
+Place the figure on the right, naturally supported by a realistic human hand entering from the lower right. Ensure convincing scale, physical contact, shadows, and subtle reflections.
+
+Left Side – Typography
+Reserve approximately 38% of the layout for clean, unobstructed typography. Arrange vertically:
+
+A dark rounded label reading MINI FIGURE.
+
+A personalized 1–3-word English name, split across two lines in a friendly, bold rounded sans-serif font.
+
+A small four-point star beside the title.
+
+A short rounded color bar sampled from the subject's outfit.
+
+A 4–8-word caption reflecting the subject's personality or style.
+
+At the bottom: NO. 01 / ART TOY.
+
+Background & Color
+Extract a soft, muted color palette from the original photo. Keep the left text area clean and make the figure the visual focus. Use soft natural lighting, delicate shadows, and premium commercial product photography.
+
+Important Requirements
+
+Redesign the figure specifically for each uploaded photo; never reuse a generic template.
+
+Preserve the original hairstyle, outfit, and recognizable features.
+
+Avoid flat illustrations, cheap plastic appearances, and generic cartoon designs.
+
+The figure must look like a real, tangible collectible toy.
+
+Ensure all English text is accurate and legible.
+
+Keep the left-right layout clear, with no overlapping text or figures.
+
+No unnecessary decorations, brand logos, or watermarks.
+
+Output: One complete, premium-quality 3:4 landscape MINI FIGURE collectible card.
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@ozansihay 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130335900798222386-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130335900798222386)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
+```
+
+## [@imhanlin 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130423535785115876-body-prompt)
+
+[@imhanlin](https://x.com/imhanlin/status/2130423535785115876)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@banxing\_Nox 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130594961481752797-body-prompt)
+
+[@banxing_Nox](https://x.com/banxing_Nox/status/2130594961481752797)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130597193119887803-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2130597193119887803)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+87版《紅樓夢》古典影視美學 × 東方詩意電影攝影 × 性格化書法構圖 × 無意識女性魅力。
+
+以八十回脂評本《石頭記》為情節依據，借鑑87版電視劇的人物五官、妝髮、服飾、園林建築、室內陳設、色彩及表演美學，以成年女性重新演繹八位角色。
+
+依序獨立呈現以下八個原著場景：
+
+賢襲人｜第二十一回｜嬌嗔箴寶玉。晨起閨房，溫柔規勸寶玉，賢惠中流露嬌嗔與細膩心思。
+
+識寶釵｜第五十六回｜小惠全大體。議事之間兼顧眾人利益，端莊從容，洞察人情，展現成熟的處世智慧。
+
+慧紫鵑｜第五十七回｜情詞試寶玉。瀟湘館一帶，以黛玉將返回蘇州之言試探寶玉，神情靈動，兼具聰慧、俏皮與關切。
+
+勇晴雯｜第五十二回｜病補雀金裘。冬夜怡紅院，強撐病體，燈下修補孔雀毛捻線織成的雀金裘，病弱中透出倔強、傲氣與堅韌。
+
+俏平兒｜第五十二回｜情掩蝦鬚鐲。冬日怡紅院，私下向麝月交代失鐲之事，秀逸靈巧，兼具仁厚、機敏與處世分寸。
+
+敏探春｜第五十六回｜興利除宿弊。主持家務改革，與眾人商議大觀園管理事宜，英氣果敢、思維敏捷，展現從容自信的決策者氣質。
+
+憨湘雲｜第六十二回｜醉眠芍藥裀。醉臥花叢間的石磴，以鮫帕包裹芍藥花瓣作枕，落花滿身，扇子遺落，蜂蝶環繞，呈現天真豪爽、毫無拘束的自然情態。
+
+痴顰｜第五十七回｜慈姨媽愛語慰痴顰。與薛姨媽、寶釵交談，流露對親情與情感歸宿的渴望，清雅靈秀，兼具敏感、深情與嬌俏。
+
+依各自性格與原著情境，自由捕捉成年女性自然流露的獨特魅力，透過五官神態、靈動眼神、微表情、白皙肌膚、優美體態、古典衣裝及人物互動形成性格反差。保留真實肌膚紋理、自然碎髮、衣料垂墜與動態褶皺，服飾符合人物身份、季節與當下情境，避免刻意擺拍及媚態。
+
+以東方古典繪畫的疏密、虛實、留白與空間層次組織電影構圖，自由設計機位、景別、光影、色彩及敘事瞬間，呈現真實材質、細膩微表情與柔和的年代影像質感。
+
+將對應人物稱謂以性格化行楷大字融入畫面構圖，適度突出首字，依人物性格自由變化筆勢、字形、墨色、大小及疏密。賢則溫潤，識則端凝，慧則靈動，勇則峻拔，俏則秀逸，敏則利落，憨則灑脫，痴則婉轉。
+
+主文字整體尺度約占畫面長邊的三分之一至二分之一，以細仿宋小字呈現對應回數、情節名稱及符合原著的情境時間。依人物姿態、視線、光影與空間留白自由設計文字位置、排列方向及字級關係，使書法真正參與構圖，兼具古典文學氣韻、影視敘事及藝術海報的視覺張力。
+
+2:3直式，八位人物依序逐張獨立生成，每張僅呈現對應人物主題及文字，禁止拼圖、分屏及人物稱謂混用。左下深藍小圓點，後接白色極細體 DeepBlue。
+
+依序逐張獨立調用圖像生成工具，每次僅生成一張單圖（n=1），禁止拼圖及分屏，直至完成指定總張數。
+
+n=8
+```
+
+## [@danieldmai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130601495242383741-body-prompt)
+
+[@danieldmai](https://x.com/danieldmai/status/2130601495242383741)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+candid imperfect selfie of a cute couple sitting outside in New York
+```
+
+## [@0xbawan 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130614092205531525-body-prompt)
+
+[@0xbawan](https://x.com/0xbawan/status/2130614092205531525)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 本帖为左右对比，仅展示作者标注为 2.6 的第一张。
+
+```text
+【画幅与构图】16:9横屏，户外海边极近景特写人像摄影。构图截取年轻东亚女性右半边脸的局部（右眼、眉毛、鼻梁一侧与颧骨），占据画面右半部分；左侧为海风吹散的发丝与海天背景，焦点精准锁定在眼眸、睫毛与皮肤纹理上，自然浅景深虚化。
+
+【人物与微距细节】深棕色长发在强光下泛着暖栗色光泽，被海风吹得向画面左侧凌乱飘散，数缕极细碎发斜掠过脸颊与眼下。自然野生感深色眉毛，毛流感根根分明；右眼平视镜头，暖棕褐色虹膜清澈通透，瞳孔内清晰映出蓝天与海平面的反光；自然卷翘的上下睫毛，带有真实下眼睑纹理。极度真实的素颜肌肤质感，鼻梁、眼角与颧骨处清晰可见细微毛孔、自然绒毛及阳光照出的皮肤光泽高光，无厚重妆感。
+
+【场景与光影】画面左侧背景为晴朗海边，左下角可见浅灰白色海边礁石，中景为波光粼粼、泛着点点银白反光光斑的湛蓝大海，上方为晴朗蓝天与海平线处的柔和白云。明亮的直射自然日光从画面左前方照亮脸颊、鼻梁与发丝边缘，在鼻梁形成高光点，并在纷飞的发丝上打出通透的暖调边缘光。
+
+【画质与风格】实拍电影感纪实人像摄影，超高分辨率近摄镜头质感，真实光学景深与海面焦外光斑，保留真实毛孔与发丝细节，无磨皮、无AI塑料感、无过度修图。
+```
+
+## [@catsoup66 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130655741069693033-body-prompt)
+
+[@catsoup66](https://x.com/catsoup66/status/2130655741069693033)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130689458702041140-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2130689458702041140)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+成年動漫遊戲女主角 × Frutiger Aero × Inflatable PVC Art 充氣裝置藝術 × Travel Poster 旅遊招貼。
+
+每張獨立抽取一位成年動漫遊戲女主角，保留原作標誌性五官、髮型、衣裝、代表配色及人物氣質。
+
+將角色設計為一座巨型可遊玩的充氣水上樂園，依人物造型、專屬能力及原作意象，自由構思遊樂設施，使髮絲、衣裝、配飾及人物動作自然轉化為滑水道、漂浮平台、水上通道及其他趣味設施。
+
+保留真實充氣 PVC 材料的熱合接縫、充氣張力、柔軟形變及透明材質中的水光折射。
+
+融合 Frutiger Aero 的澄澈水體、晶瑩氣泡、鮮活自然景觀、透明曲面與千禧年代樂觀未來主義美學。
+
+以具有強烈度假吸引力的旅遊招貼呈現整座樂園，加入微小遊客的趣味活動，強化角色與人類之間的尺度反差，自由設計樂園名稱及廣告排版。
+
+2:3 直式，逐張獨立單圖，不重複。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@ALSK\_ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130707662077898957-body-prompt)
+
+[@ALSK_ai](https://x.com/ALSK_ai/status/2130707662077898957)
+
+自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+这次实测用的三组英文 Prompt（直接垫原图跑）
+
+1. 法线图 Normal
+Convert this exact 16:9 image into a clean, physically accurate view-space RGB surface normal map, preserving EVERY SINGLE PIXEL POSITION, silhouette, perspective line, and object geometry with 100% strict pixel-for-pixel alignment. Do not move, resize, crop, or omit any object. Flat horizontal floor facing up is bright green (RGB ~128,255,128), surfaces facing straight toward the camera are periwinkle blue-purple (RGB ~128,128,255), left walls facing right are cyan-teal, right walls facing left are pink-coral-orange, curved cylindrical energy canisters and spheres have smooth normal gradients. No lighting, no shadows, no albedo textures, no text, pure RGB normal map only.
+
+2. 深度图 Depth
+Convert this exact 16:9 image into a clean, smooth monochrome grayscale depth map, preserving EVERY SINGLE PIXEL POSITION, silhouette, perspective line, and object geometry with 100% strict pixel-for-pixel alignment. Closest foreground objects are bright white, midground walls, energy racks, and warp core smoothly transition through mid-gray, far back console is dark gray, and outer deep space through the central viewport is pure black (RGB 0,0,0). Smooth continuous depth gradients, clean sharp edges at silhouettes, pure grayscale only, no color, no lighting highlights, no textures.
+
+3. 空架子图 Empty Shelf
+Edit this exact 16:9 pixel art image while preserving EVERY OTHER PIXEL with 100% strict pixel-for-pixel alignment: REMOVE ONLY all the glowing energy core canisters and glowing crystals sitting on the four recessed side wall shelf racks (left and right walls), replacing them cleanly with empty dark recessed metallic shelf interiors matching the exact pixel art style and lighting. KEEP EVERYTHING ELSE 100% IDENTICAL AND UNMOVED.
+```
+
+## [@studiorouter 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130724296888639493-body-prompt)
+
+[@studiorouter](https://x.com/studiorouter/status/2130724296888639493)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@VynseDev 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130749010893754667-body-prompt)
+
+[@VynseDev](https://x.com/VynseDev/status/2130749010893754667)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+- Nano Banana Pro: sharpest, logo spot on, but the sticker sits a bit flat against the lid's angle
+
+- GPT Image 2.6: most believable. Follows the lid's tilt, white border, reflection. Warms up the whole photo a little
+
+- Seedream 5.5: most faithful to the file, kept the pill shape. Smallest and lowest resolution
+
+switching models was one click, same prompt, no new account
+```
