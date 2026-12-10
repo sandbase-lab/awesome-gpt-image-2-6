@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**205 examples: 169 prompts · 36 work examples** · Lab snapshot: 2026-12-09T21:05:49.679Z.
+**214 examples: 177 prompts · 37 work examples** · Lab snapshot: 2026-12-10T21:04:59.319Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -6486,6 +6486,302 @@ Automatically indexed from a photo/GIF post with an explicit prompt. Model attri
 - Seedream 5.5: most faithful to the file, kept the pill shape. Smallest and lowest resolution
 
 switching models was one click, same prompt, no new account
+```
+
+## [Image prompt by @Livvux](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130253321751441659-body-prompt)
+
+[@Livvux](https://x.com/Livvux/status/2130253321751441659)
+
+[![Image prompt by @Livvux](https://www.sandbase.ai/lab/media/prompts/blobs/a12527498419224b96ea96f58b24b1a882c991db745943389487ef51a62fc113.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130253321751441659-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+{
+  "scene": "Adult woman in a teal swimsuit on a striped towel by a terracotta hotel pool, tying up her hair.",
+  "camera": "Candid vertical smartphone photo, eye-level, slight wide angle.",
+  "light": "Hard noon sun, crisp shadows, natural skin texture."
+}
+```
+
+## [Image prompt by @harboriis](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130268217159651476-body-prompt)
+
+[@harboriis](https://x.com/harboriis/status/2130268217159651476)
+
+[![Image prompt by @harboriis](https://www.sandbase.ai/lab/media/prompts/blobs/f3b70897784ec27d5f0994f91b3f0d8815f9bb86631c580aa7bf241a4bd64cf2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130268217159651476-body-prompt)
+[![Image prompt by @harboriis](https://www.sandbase.ai/lab/media/prompts/blobs/b7460839076199e4f53581a224134dd1c8ea633b0b684bc5ba38a2fe2f96134f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130268217159651476-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 50% to the top and 50% to the bottom; the two sections should abut directly, with no borders or gaps.
+
+Top Section | Photography
+Based on the original photo, preserve the structure, proportions, pose, authentic textures, natural lighting, and original color palette of the subject(s). If multiple subjects are present, maintain their relative positioning, gaze, and interactions. To accommodate the vertical format, the background may be extended naturally, ensuring the subjects themselves are not distorted or stretched. The color grading should be subtle and restrained, evoking the aesthetic of an independent photography publication.
+
+Bottom Section | Symbol
+Identify the defining characteristics that make the photo instantly recognizable—whether it be a distinctive silhouette, a recurring structural pattern, or the specific spatial relationship or pose between subjects. Select one or two key elements and distill them into an abstract symbol composed of geometric color blocks, structural lines, and negative space. Omit the full scene and secondary details, while ensuring the connection between the symbol and the original photograph remains clear.
+
+Composition and Color
+Place the symbol in the center—or slightly off-center—of a warm-white or off-white paper background, surrounded by ample negative space. Extract two to three representative colors from the original photo, with the option to include a small, localized accent color. Drawing inspiration from deconstructivist Swiss graphic design and experimental brand identity, incorporate fine arcs, nodes, or tiny file reference numbers—positioned specifically to echo the structure of the subject. Maintain a single visual focal point; avoid large headlines, dense iconography, or commercial-style gradients.
+
+Print Texture
+Apply subtle paper grain, Risograph ink stippling, and slight registration shifts to the bottom section. While the geometric structures remain precise, the edges of the ink should bear the subtle imperfections characteristic of manual printing. The final piece should resemble a page from a design archive: the top section preserving a fleeting moment from the photograph, and the bottom section serving as a unique signature or "imprint" for that specific image.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @imMivra](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130604493524115940-body-prompt)
+
+[@imMivra](https://x.com/imMivra/status/2130604493524115940)
+
+[![Image prompt by @imMivra](https://www.sandbase.ai/lab/media/prompts/blobs/5402cebfc89ff4aed872e6d2e8a9d5a520850056309937d6fe7a4504a71271d0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130604493524115940-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create an ultra-realistic, glamorous three-panel fashion portrait collage featuring a stunning young woman with beautiful expressive eyes, flawless natural-looking skin, soft pink glossy lips, delicate facial features, and long, voluminous, naturally wavy dark brown hair.
+
+Outfit & Styling:
+She is wearing a beautiful deep plum-purple fitted ribbed top with elegant puff sleeves and a square neckline, paired with high-waisted ivory white tailored trousers and a stylish minimal gold belt. Add delicate silver floral earrings, a dainty butterfly necklace, and a sophisticated bracelet. Her makeup is soft glam with rosy blush, subtle eyeliner, and naturally glowing skin.
+
+Collage Composition – Three Different Poses:
+
+1. First Panel: A gorgeous waist-up three-quarter portrait. She slightly turns her shoulders toward the camera, gently smiles, and lets her wavy hair fall naturally over one shoulder.
+
+2. Second Panel: A close-up beauty portrait. She rests her cheek lightly against one hand, looking directly into the camera with a confident, charming expression.
+
+3. Third Panel: A candid seated pose. She gently touches her hair while looking downward with a soft smile, creating a natural and effortless fashion editorial moment.
+
+Background & Atmosphere:
+A sophisticated modern indoor setting with warm neutral beige walls, a softly illuminated window, subtle decorative elements, and delicate purple floral accents. Add minimal hand-drawn heart and crown doodles for a trendy social-media aesthetic.
+
+Photography Style:
+Professional DSLR photography, realistic skin texture, detailed facial features, soft direct flash photography, natural shadows, cinematic indoor lighting, shallow depth of field, editorial fashion photography, elegant composition, premium Instagram aesthetic, ultra-photorealistic 8K quality.
+
+Consistency & Quality:
+The exact same woman, facial identity, hairstyle, makeup, outfit, and accessories must remain consistent across all three panels. Each panel must have a distinctly different pose and facial expression.
+
+Clean white panel dividers, beautifully balanced composition, no duplicated poses, no distorted hands, no extra fingers, no artificial skin, no cartoon effects, no CGI appearance, no watermark, no unwanted text.
+
+Aspect Ratio: 4:5 vertical.
+Style: Luxury Instagram Fashion Photoshoot.
+```
+
+## [GPT Image 2.6 work by @lukfan](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130970841185939627-body-prompt)
+
+[@lukfan](https://x.com/lukfan/status/2130970841185939627)
+
+[![GPT Image 2.6 work by @lukfan](https://www.sandbase.ai/lab/media/prompts/blobs/747976fe11dcacae1fbfd7bc934d1e8521ae18482e3831a19c6d1500994b4e00.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130970841185939627-body-prompt)
+[![GPT Image 2.6 work by @lukfan](https://www.sandbase.ai/lab/media/prompts/blobs/57a6a0316ab1a020ab11dc2c1d4aebca52070e3763b87350be70fc3fca2e533c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130970841185939627-body-prompt)
+[![GPT Image 2.6 work by @lukfan](https://www.sandbase.ai/lab/media/prompts/blobs/7c6d217c8fd396f2804ff59a1573adbf0fff8b3b637edfe8b08aea25a6f69b4a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130970841185939627-body-prompt)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130980152473756098-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2130980152473756098)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/87c01851d59292de128cf2cbbe0cda5403b5abd3a4aafba4b2e9b50aa6595438.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130980152473756098-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/83fefec502f040308e14a251a37bec8c1af2d22a5267365def6091a02f4fc47c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130980152473756098-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/55afda71aade61dd8b1258f8dad73d55113b5774e4a21dda5d7e1aa2994537df.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130980152473756098-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+熱門成年動漫遊戲女角色 × Tabula Scalata 雙視角摺紙畫 × 角色雙重敘事。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，結合角色身份、性格、能力及原作故事，構思兩種具有鮮明反差的人物狀態。
+
+將兩幅完整的人物肖像分別繪製於連續風琴式摺紙結構的兩組斜面，使觀者從不同方向觀看時，分別看到角色不同狀態下的外貌、衣裝、神態及世界意象。
+
+兩幅畫作保留統一的角色辨識度，透過形態、色彩與情緒變化呈現具有原作內涵的雙重敘事。
+
+在作品旁巧妙配置一面反射鏡，使攝影畫面同時記錄摺紙畫的一側及鏡中呈現的另一側肖像。
+
+保留真實紙張摺痕、透視關係、鏡面反射與自然光影，使視角變換的成像原理清晰可辨。
+
+2:3 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @Gdgtify](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130985880764743781-body-prompt)
+
+[@Gdgtify](https://x.com/Gdgtify/status/2130985880764743781)
+
+[![Image prompt by @Gdgtify](https://www.sandbase.ai/lab/media/prompts/blobs/2e6500fdfe74e7068973e395ae9b6e260afd17d951f6798906cc7972843df49d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130985880764743781-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+2x2 grid, 16:9, do this for hard decades: (* WOLFRAM MATHEMATICA: CONCEPTUAL WORDMARK *)
+(* SUBJECT = "[SUBJECT]" *)
+
+Graphics[{
+  Black, Thickness[0.003],
+  
+  (* AI_INFERENCE: Evaluate each character of [SUBJECT] as a mathematical/conceptual diagram *)
+  Table[
+    Module[{concept = AI_INFER("Select unique sub-topic of [SUBJECT] for letter " <> char)},
+      {
+        Arrow[AI_INFER("Directional flow/vector lines shaping " <> char)],
+        Dashed, Line[AI_INFER("Trajectory/wave paths shaping " <> char)],
+        Circle[AI_INFER("Orbital/curved geometry shaping " <> char)]
+      }
+    ],
+    {char, Characters["[SUBJECT]"]}
+  ]
+  
+}, Background -> White, AspectRatio -> 1/3]
+
+(* VISUAL EXECUTION: Render this code as a flat, high-contrast 2D vector graphic. Every letter must remain instantly readable while functioning as a clever, fine-line conceptual diagram of [SUBJECT]. *)
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131004317721346232)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/dcb1ab054462bcfe25f00694765a5f8152692ab4bf3966291246acd7e43179a9.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/95cbdfd68fd5bf851a7138f1fa3ba310a9c9fa3b04af8bcc8a94ca76649ebdf0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/12a93d31ae86186f4c20b5b66af82fc591d1d5af6d25f1c63021fca8b63f153e.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/17c64a553b994482416ddab1adf104f69b60cb4a22574c8701bb3fa9e5732c0d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3485f53d265e3f950fbda1b9a205746649c2939d66a79177552d37d3ea0d324b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c66f4207e421961909d36a3c7f2e9dc33cbdc45e8ba6204d4eba2b81f1c747a5.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/15df97f5be7ad66a041fc1efebfc89742d9e78ec9209e2c761979404eebd5cd3.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/bde57149917056470faacb87a761bf02a7124cce9d837c289c0749cafae3489d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/20897caa86b1c98da86fc95a6b88b3e60a8a3d71e80c0062b325f8f39dd01b1b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e57628ad889200cec2aa4a4b43d294fdb38bf8b3b12070e7cb4d4c308488b763.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/de57a04e9d83a2cb7d570741dcc5715b433977d66aadea8bd978d16781de962d.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131004317721346232-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+成年動漫遊戲女角色 × Feminine Focal Points 女性魅力視覺引導 × Body-conscious Garment Construction 人體曲線導向剪裁 × iPhone 自然抓拍。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，以成年東亞女性真人化呈現，保留原作標誌性五官、髮型、身材特徵及人物氣質。
+
+根據角色自身的形態特徵與人物氣質，自由選擇最具女性魅力的身體部位作為視覺焦點。
+
+匹配真實存在且具有獨特視線引導效果的女性服飾款式，透過立體剪裁、垂墜褶襉、曲線拼接、線條收束、局部露膚、材質反差及自然布料張力，使觀眾的視線自然集中於所選部位。
+
+自由選擇服飾款式、面料、配色、日常活動及生活場景，讓女性魅力在人物無意識的動作與自然姿態中流露。
+
+以朋友或伴侶視角的 iPhone 日常抓拍呈現，捕捉人物未察覺鏡頭的瞬間。保留真實肌膚紋理、自然微表情、零散髮絲、衣料受力褶皺、現場光線及偶然構圖，允許合理的拍攝瑕疵。
+
+無美顏、無磨皮、無棚拍布光、無刻意擺拍，呈現真實生活照片的自然質感。
+
+批次內角色、主要視覺焦點及服飾款式不重複。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131041622645522806)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/cd3876e701d7644ca4c42c4a6992efc4eb2d9b2f7ad80061f12697eb1c6a384b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/26df9812ddf49f3c78e6dcdbf3761d9f59e51221130c89339cb1ecbaae8556b3.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/d5d545e1d9ce3baa301abc0d07bd2d8e214cb79c4a5fd346ad473818dabba4bf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9a95f926b8861cc68b561573d70fd2fa988f886e56bbf0827dc430cc719c51bc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9284c9bb97c33c4df725ebd4d4a43214e2f576749b60eb8c0ee4b7d031782901.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/7d15b7af6ae8c51b9434225bc0d3e6e50517291e193d508e12d1cc8235909550.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6d58a554ea0935df50c906a90488f815a576e414eba43d15ef297963b7e754dc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/55f3f7ab6a3be8b667e9cc22ad8abfa3aec072c190f27af8aff38f615419bcad.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f1931bdcb030950591c16efc7f534b833578acc2d115d63d4d074cc02d016d42.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e979bfc66c591a0b2e2b8ccabb13b28718f32018dc5d698cfaee07690b7aede5.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/cf8437c40fba27d2ea6c669ca62ddb9b202f91bcbefb521089983013aaa78b29.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/06f292e47622cc0608fb457cdac0b6731a16e784b02b70d43c81f986ec64fe22.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131041622645522806-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+紅樓夢・金陵十二釵 × Gongbi 工筆重彩 × Handmade Paper 手工紙 × Papercut 鏤空剪紙 × 詩詞藝術書籤。
+
+依序為金陵十二釵正冊中的十二位人物，各設計一款具有收藏價值的東方古典文創書籤。
+
+以精美細膩的工筆重彩描繪成年化人物形象，保留原著人物的容貌特徵、衣裝、性格與古典氣質。
+
+從人物相關的原著詩詞、判詞及命運意象中提取具有辨識度的元素，將其轉化為書籤的異形輪廓、鏤空結構及工筆畫面，使人物與詩詞意境自然融合。
+
+依序獨立呈現以下十二款書籤：
+
+01｜林黛玉：清雅纖弱，煙青與淡粉配色，融入瀟湘翠竹、飄落花瓣及葬花意象，以竹葉與落花構成自然鏤空。題詞「質本潔來還潔去」。
+
+02｜薛寶釵：端莊豐美，月白與淡金配色，融入白海棠、金鎖及雪意，以圓潤舒展的花枝構成鏤空輪廓。題詞「淡極始知花更艷」。
+
+03｜賈元春：雍容華貴，朱紅與泥金配色，融入宮殿、鳳冠及盛放榴花，以宮闕飛簷與榴花構成華麗鏤空。題詞「榴花開處照宮闈」。
+
+04｜賈探春：英氣明慧，秋香與青碧配色，融入斷線風箏、遠帆及海浪，以風箏飄帶與流動水紋構成修長輪廓。題詞「一帆風雨路三千」。
+
+05｜史湘雲：爽朗灑脫，胭脂與翠綠配色，融入醉臥芍藥、花瓣及流雲，以繁茂芍藥與舒展雲紋構成鏤空。題詞「湘江水逝楚雲飛」。
+
+06｜妙玉：孤高清冷，雪白與寒青配色，融入古梅、茶盞及積雪，以疏朗梅枝構成空靈鏤空。題詞「欲潔何曾潔」。
+
+07｜賈迎春：溫柔沉靜，淡杏與柔紫配色，融入棋局、垂柳及飄零花枝，以棋格與低垂柳葉構成婉約鏤空。題詞「金閨花柳質」。
+
+08｜賈惜春：清寂淡然，灰青與素白配色，融入畫卷、青燈及古佛意象，以卷軸輪廓與蓮花構成疏簡鏤空。題詞「獨臥青燈古佛旁」。
+
+09｜王熙鳳：明艷凌厲，正紅與玄金配色，融入鳳凰、華美珠翠及冰山意象，以鳳羽與冰裂紋構成富有張力的鏤空。題詞「機關算盡太聰明」。
+
+10｜賈巧姐：質樸清秀，嫩綠與麥黃配色，融入鄉野田園、紡車及桑麻，以藤蔓與紡車輪廓構成自然鏤空。題詞「偶因濟劉氏，巧得遇恩人」。
+
+11｜李紈：溫婉持重，素青與米白配色，融入稻香村、桃李花枝及書卷，以桃李枝葉構成清雅鏤空。題詞「桃李春風結子完」。
+
+12｜秦可卿：柔媚典雅，藕荷與煙紫配色，融入海棠、夢境及太虛幻境的縹緲雲霧，以花枝與流雲構成夢幻鏤空。題詞「情天情海幻情身」。
+
+每款書籤以精緻的中文書法呈現對應人物姓名及指定題詞，保留原文，不擅自改寫。
+
+十二款作品保持統一的工藝水準與系列設計語言，依人物特徵自由設計書籤材質、紙張色彩、異形輪廓、鏤空形態、題字排版及流蘇配飾，兼具古典文人雅趣與現代文創商品的精緻感。
+
+以高級博物館文創商品攝影呈現，完整展示單款書籤，保留真實紙張纖維、切割邊緣與自然光影。鏤空結構具有真實可製作性，畫面乾淨雅致。
+
+2:3 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=12
+```
+
+## [Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+
+[@ShamsAmin56](https://x.com/ShamsAmin56/status/2131106664929710157)
+
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/285da85a611e6f19d2f2656359ae443917f8dc32d8020cff850e81af834e0e44.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/bd9d1ef012f702a70a896a2c3cd0f79167ec375cf82529adbd426c7218e9e200.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/b5f443e4e5a33a234f149c7a9343fa892633ed9388fae3985627969bb50761e7.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/7a0f00a6f80b90e4c6408be6de96acba80735da4019dec5e42dbc51bd09c2b98.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/f79d0d552bc1e1ac758279f01fe9b2f8346c754f91321f5ef47ebb0e60946c47.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/bf61808acb3742db2a8c21cf5f5dd52ae27a25894cd2a49927f1dd357cd154e8.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/6c99e298995374d3bd1020a3ef63c0944417e78a9775da8f5e375ee1cd0349e3.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/3a5a6e1ade341f44fddaca5dac03679b5a5e0a7242dce5da73fa94dbe6cc95f0.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/eeba394be7a0e6b2bc71166978b186265152d1c8b98bc8d49cc5e45435fb0c69.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/a926d69b69d8c09c0dc7f75ac50be2b4011eb1c1f3033ba38044a70a3595dc72.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/2ed9639d68daace0826483e41d0b19a976a74ac08afb30a1b2bf9bee533c9aa7.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/571fe6f601dcb9f32f92afa0a4338ead2ffd19d8938a08b486856105679129fb.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/d48a4fb59a9030d66a4d5fe3e5a23998323996a06d41303b823e6f6eebb04812.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/7a876c6bc93fdd92672dd9d92890dda57dfb2e4220f400a3f599573411ea4fb7.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/f196166db13fd1eeb29c50dadbee5a494ce29ff0be4b39d58f217f315c170ff5.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/be0204f78645ae5909cc0a0259a7213d566095a9c39378d100253f39c4e5e5c9.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/159230d6d76f6dbbe5612057091d612dd65dfa056d9fcce353358a3f32a951ca.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/d37d17f969859574081d2c5e12b489b1d9b2d5e25e406d695b0b8d755813779a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+[![Image prompt by @ShamsAmin56](https://www.sandbase.ai/lab/media/prompts/blobs/7836aefb3fbcaa30934b9e9d584fa506c2fb88f2fd2686e5926650ca5e0b27fb.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131106664929710157-body-prompt)
+
+Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Generic commercial perfume bottle, copied product design, repetitive bottle anatomy, conventional rectangular glass bottle, excessive exposed glass, fully transparent fragrance reservoir, unrecognizable perfume anatomy, literal animal figurine, miniature architectural souvenir, nonfunctional decorative sculpture, missing atomizer, generic cap, plastic appearance, synthetic rubber, fake wood grain, artificial stone texture, unrealistic leather, uniform material roughness, unrealistic metallic reflections, excessive gloss, artificial CGI appearance, inaccurate material thickness, floating objects, additional colors, conflicting color temperatures, colored light spill, inaccurate material hues, orange color cast, blue-tinted shadows, artificial neon illumination, emissive glass, generic typography, misspelled branding, accented brand names, special characters, illegible typography, open packaging, oversized packaging, dominant packaging, small product in frame, distracting environment, sharp background, recognizable background details, sharp foreground, deep depth of field, flat composition, insufficient spatial separation, artificial Gaussian blur, fake bokeh overlays, foreground covering the perfume, blurred product branding, excessive bloom, oversaturation, excessive sharpening, watermark.
+
+FINAL CREATIVE RULE:
+Never replicate an existing perfume design. Every generation must introduce an original bottle anatomy, distinctive material combination, unique typography, matching packaging geometry, harmonious three-color palette and a photographic composition specifically tailored to the selected inspiration.
 ```
 
 ## Contributing and rights
