@@ -5959,3 +5959,244 @@ Generic commercial perfume bottle, copied product design, repetitive bottle anat
 FINAL CREATIVE RULE:
 Never replicate an existing perfume design. Every generation must introduce an original bottle anatomy, distinctive material combination, unique typography, matching packaging geometry, harmonious three-color palette and a photographic composition specifically tailored to the selected inspiration.
 ```
+
+## [@Ziha\_ai 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130514631496282502-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2130514631496282502)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。
+
+```text
+Using the only material provided by my uploaded photo, create a 3:4 vertical and horizontal cross-section image. The top and bottom two images are vertically aligned and full-color, with the same composition, proportions, and original light colors preserved.
+
+The lower half is re-drawn with a botanical line technique, focusing on the most recognizable outline and posture, using sparse and delicate lines to convey the transitions and overlaps. The background is omitted, leaving only a few details that can explain the environment. Three to four colors are extracted from the photo, using off-white or light colors to paint the main body, and dark ink to outline the details.
+
+A slightly off-center low-saturation solid color circle is placed behind the main body, covering part of the circle, allowing the branches, folds, or other recognizable outlines to naturally extend beyond the circle. Warm white background is applied around the edges, avoiding thick painting, gradient, dense lines, noise, decorative edges, or three-dimensional shadows.
+
+In the clean white space at the lower right corner of the entire work, two lines of small text are arranged horizontally, aligned to the right. On the right side, at least 5% of the image width is left, and at the bottom, at least 3% of the image height is left. The first line uses the main subject, posture, or scene of the photo as the basis, and writes a short and specific English title, presented in an elegant and easy-to-read diagonal line. Each line is named separately. The second line uses a smaller, unlined font, and each character is printed in
+
+full
+```
+
+此提示词需要参考输入图；本页未提供，请准备自己有权使用的素材。
+
+## [@architectburak 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+
+[@architectburak](https://x.com/architectburak/status/2131151912800035051)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**
+
+## [@Alyssa4aicreate 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131181395523358921-body-prompt)
+
+[@Alyssa4aicreate](https://x.com/Alyssa4aicreate/status/2131181395523358921)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Create a 9:16 vertical conceptual art poster titled "STILL WARM", combining surreal still-life photography with vintage editorial typography.
+
+Turn one feeling, comfort that outlasts the cold, into a visual metaphor built from familiar objects and an unexpected physical relationship: a hand-knitted forest-green wool mitten lies open on a warm ivory surface, cradling a perfectly round snowball that has not melted at all, while a thin ribbon of steam rises from the mitten's cuff as if the mitten were a cup of something hot. Beside it, a cranberry-red enamel mug sits empty and upside down, its job already taken over. The image should communicate its meaning even without text.
+
+Corner text: COLD OUTSIDE / WARM WITHIN
+Caption: "Some warmth doesn't need a fire."
+
+Art direction: oversized high-contrast Didone serif for the title, paired with flowing vintage copperplate calligraphy in cranberry red for the caption. Let the typography overlap and tuck behind the objects through natural occlusion and meaningful spatial relationships.
+
+Use realistic studio photography, authentic wool fibres and granular snow texture, soft directional window light, natural shadows, subtle analog film grain and generous negative space on a warm ivory background, with forest green and cranberry red as the only accent colours.
+
+The result should feel like a collectible conceptual art poster. One single image, never a collage or multi-panel layout. No people, no hands, no logos, no watermarks.
+
+—
+
+Inspired by Larus Canus
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131220425548197937)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+Apple 2026 最新全產品線 × Steve Jobs × Jony Ive × Emotional Design 感性設計 × Translucent Material 半透明材質 × Apple 官網級產品攝影。
+
+假設喬布斯與強尼・艾維一直共同領導 Apple 的產品創新與設計團隊，延續兩人對科技、人文、美感及使用體驗的探索，重新演繹 2026 年 Apple 最新全系列產品。
+
+每張獨立抽取一款 Apple 最新已正式發布的硬體產品、原廠配件或產品組合，將 iPhone 18 Pro 與 iPhone Duo 納入本批創作範圍，批次內主體不重複。
+
+以 Apple 官網展示的最新一代產品為設計基礎，準確保留其標誌性外形、機身比例、物理結構及核心功能，在此基礎上自由探索具有原創性的材質、細節與功能創新。
+
+從初代 iMac、iBook、iPod 等經典產品中提取鮮活而富有親和力的色彩、半透明材質及感性設計語言，結合當代精密製造工藝，形成符合現代 Apple 產品美學的全新設計。
+
+依據產品的功能及結構，合理結合有色半透明聚碳酸酯、玻璃、精密金屬與其他適合的工業材料。透過半透明外層若隱若現地呈現內部金屬結構與精密部件，使色彩具有真實的材料厚度、透光層次及細膩質感，保留合理的結構強度與製造邏輯。
+
+以真實量產級工業設計原型的商業棚拍方式呈現，利用大型柔光光源、自然反射、接觸陰影及準確的材質光學效果，展現接近 Apple 官網實物攝影的視覺質感，避免廉價透明塑膠感、過度晶瑩剔透、人工發光及明顯的 3D 渲染感。
+
+以產品本身為絕對視覺核心，根據產品特徵自由選擇最具表現力的展示角度、構圖、配色與背景。
+
+採用 Apple 官方網站的極簡視覺語言與 San Francisco 字體風格，統一在畫面上方中央配置小型單色 Apple Logo，依背景明暗選用黑色或白色。
+
+畫面文案僅保留三個層級：正式產品名稱為最大字級；依產品核心特點創作一句簡短、巧妙且具有 Apple 廣告風格的英文宣傳語，字級次之；「Hello Again.」作為最低調的系列標語，以最小字級呈現。
+
+整體保持克制、精密、自然、富有情感的 Apple 品牌美學，呈現一款具有真實上市可能性的當代產品。
+
+嚴格 4:5 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131243318336196980)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+植物標本 × Cyanotype 植物藍曬 × Kirigami 立體剪紙 × Shadow Art 投影藝術 × 粗刀木刻。
+
+創作一件由同一張藝術紙構成的超現實混合媒材作品。
+
+每張獨立抽取一種具有鮮明輪廓的植物，結合其自然生長形態與象徵意義，自由構思一個具有詩意或趣味反差的視覺故事。
+
+在紙面以粗刀木刻構建簡潔的地景、建築或微型人物活動，保留粗獷刀痕、大面積墨塊及手工印壓質感。
+
+將植物的一部分沿自然輪廓鏤切並折起，使原本平面的植物形態從紙面生長為具有真實厚度、彎曲結構及空間高度的立體剪紙。
+
+以定向光線使立體植物在紙面投下清晰的真實陰影，並讓陰影與預先形成的植物藍曬輪廓精準銜接，使實體紙雕、自然投影及深藍色植物印相形成一個連續的視覺形態。
+
+巧妙安排木刻人物或微型景物與三種植物形態產生空間互動，使紙雕的高度、投影的延伸及藍曬的輪廓共同推動故事發展。
+
+自由選擇植物、剪紙結構、光線方向、配色與構圖，探索平面圖像、立體實體及光影之間的視覺轉換。
+
+以高精度藝術品攝影呈現紙張纖維、切割邊緣、自然折痕及可信的實體投影，保持極簡構圖與充足留白。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131272553893413282)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+大宋女子百態 × 宋代服飾考據 × Cinematic Editorial Portrait × Integrated Editorial Typography。
+
+依序呈現十位不同身份的成年宋代女性：皇后、妃嬪、命婦、官宦千金、富商家眷、歌伎、侍婢、市井婦人、農婦、比丘尼。
+
+參考宋代出土服飾、傳世人物畫與服飾禮制，依人物年代、身份及場合，還原相應的衣裝形制、面料、配色、紋樣、妝髮與首飾，突出不同身份的服飾差異。
+
+根據人物身份構思生動的生活片段，以自然動作展現衣裝廓形、垂墜與細節，捕捉女性無意識流露的神態與氣質。
+
+真實東方面孔，自然光影，細膩的皮膚與織物質感，融合宋畫構成美學的寫實電影人像攝影。
+
+以人物身份為主標題，標註畫面中實際可辨認的主要服飾名稱及各自的簡短形制特點。採用繁體中文，融合東方字體美學與高級雜誌資訊排版，字體、大小、疏密及位置依畫面構成自由變化，保持文字清晰、圖文對應及服飾細節的可讀性。
+
+場景、配色、姿態、景別、機位與排版各異。
+
+9:16 直式，逐張獨立單圖，左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=10
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131334850217156906)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+中國歷代名妓 × 極簡宋式美學 × Editorial Portrait Photography 雜誌人像攝影 × 性格化書法構圖 × 無意識女性魅力。
+
+每張獨立抽取一位中國歷史上有文獻記載的真實名妓，以成年時期進行藝術演繹，批次內人物不重複。
+
+依據人物所處時代的女性審美、服飾形制、妝髮、身份、性格、才情及人生經歷，塑造具有個人辨識度的五官、體態與氣質。
+
+結合人物性格及歷史背景，自由構思具有生活氣息的私密情境，營造曖昧、慵懶而含蓄香豔的氛圍。
+
+依人物特徵，自由捕捉成年女性自然流露的獨特魅力，透過五官神態、眼神、微表情、肌膚、體態、古典衣裝及自然肢體語言形成性格反差。保留真實肌膚紋理、自然碎髮、衣料垂墜與動態褶皺，避免刻意擺拍及媚態。
+
+以極簡宋式美學的清雅設色、簡素陳設、疏密關係、虛實留白及空間秩序組織畫面，保留人物所處時代的服飾與妝髮特徵。
+
+融合高級 Editorial 人像攝影，自由設計機位、景別、光影、色彩及敘事瞬間。真實攝影質感，乾淨色面，柔和明暗，克制修飾，低噪點。
+
+將人物姓名以性格化書法大字融入畫面構圖，依人物性格、才情及人生境遇，自由變化書體、筆勢、字形、墨色、大小及疏密。
+
+主文字整體尺度約占畫面長邊的三分之一至二分之一，以細仿宋小字呈現人物朝代、歷史身份及有可靠文獻依據的代表性詩詞或人物評語。
+
+依人物姿態、視線、衣裝輪廓、光影及空間留白，自由設計文字位置、排列方向與字級關係，使人物、書法與負空間共同構成具有古典文學氣韻與現代雜誌設計美感的視覺作品。
+
+2:3 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=12
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131384346611466362)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+動漫遊戲女角色 × 1980s OVA 八十年代動畫美學 × Sunjeong Manhwa 韓國純情漫畫 × Ligne Claire 歐洲清線漫畫 × Swiss Style 瑞士國際主義平面設計。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，批次內角色不重複，保留原作標誌性的五官、髮型、身材特徵及人物氣質。
+
+融合八十年代手繪動畫富有張力的人物造型與色塊光影、韓國純情漫畫細膩的女性神態與優美人體曲線，以及歐洲清線漫畫乾淨、流暢而富有辨識度的輪廓線條。
+
+根據角色自身的性格、能力、衣裝、代表色及故事背景，自由構思人物姿態、視角、構圖與視覺創意。
+
+將角色自身的象徵意象提煉為具有獨特辨識度的平面圖形，運用瑞士國際主義平面設計的構成秩序、非對稱平衡與負空間，使人物輪廓、色塊、圖形及留白形成統一的視覺語言。
+
+保持純粹的二維動漫美感，精緻而克制的細節表現，乾淨的色彩與線條，富有藝術感、設計感及視覺衝擊力的構圖，適度留白，畫面疏密有序，具有獨立藝術作品的完成度。
+
+2:3 直式，每張獨立構思、獨立生成、獨立單圖呈現。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [@DeepBlueX0 分享的图片提示词](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131423244553183599)
+
+依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。
+
+```text
+動漫遊戲女角色 × 3D Cel Rendering 三維賽璐璐渲染 × Single-line Drawing 單線插畫。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，保留原作核心辨識特徵。
+
+以簡潔的三維賽璐璐渲染呈現人物，結合角色自身的外貌、衣裝、專屬道具及能力，自由構思二維線描與三維實體相互轉化的視覺創意。
+
+運用一根連續且不間斷的線條構成角色相關形態，使同一形態從純粹的平面線描逐漸展開為色面，獲得厚度、體積與立體光影，再自然收束為平面線描。
+
+未實體化的部分僅保留線條與背景留白，實體化的部分呈現完整的三維賽璐璐質感，使線描與立體形態共同構成不可分割的完整畫面。
+
+根據角色特徵自由設計轉化位置、人物動作、構圖、視角及整體配色，突出形態轉化產生的超現實視覺錯覺。
+
+簡潔色面，適度負空間，避免發光描邊及裝飾性環繞線條。
+
+2:3 直式，逐張獨立單圖。
+左下深藍小圓點，後接白色極細體 DeepBlue。
+n=6
+```
+
+## [@kimmonismus 的 GPT Image 2.6 作品](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131426309981282776-body-prompt)
+
+[@kimmonismus](https://x.com/kimmonismus/status/2131426309981282776)
+
+自动收录：作者展示了 GPT Image 2.6 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。
+
+**作品示例：作者未公开提示词。**

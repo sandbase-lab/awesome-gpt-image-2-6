@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/gpt-image-2-6).
 
-**214 examples: 177 prompts · 37 work examples** · Lab snapshot: 2026-12-10T21:04:59.319Z.
+**224 examples: 185 prompts · 39 work examples** · Lab snapshot: 2026-12-11T21:06:18.080Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -6783,6 +6783,316 @@ Generic commercial perfume bottle, copied product design, repetitive bottle anat
 FINAL CREATIVE RULE:
 Never replicate an existing perfume design. Every generation must introduce an original bottle anatomy, distinctive material combination, unique typography, matching packaging geometry, harmonious three-color palette and a photographic composition specifically tailored to the selected inspiration.
 ```
+
+## [Image prompt by @Ziha\_ai](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130514631496282502-body-prompt)
+
+[@Ziha_ai](https://x.com/Ziha_ai/status/2130514631496282502)
+
+[![Image prompt by @Ziha\_ai](https://www.sandbase.ai/lab/media/prompts/blobs/a50e0e02f5a00b4e43a02c687ed834a1f63f6079b0c616d346fc3b468ec1af94.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130514631496282502-body-prompt)
+[![Image prompt by @Ziha\_ai](https://www.sandbase.ai/lab/media/prompts/blobs/b8f5e59494c5783628f46b97593f422661d0d9039e7eb3e269547cbcb6087e3a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130514631496282502-body-prompt)
+[![Image prompt by @Ziha\_ai](https://www.sandbase.ai/lab/media/prompts/blobs/5fce2e36fecc7e5f8d219398a5c4ad8e83abbafcf805db3e6848298cb3c09cc1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2130514631496282502-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Using the only material provided by my uploaded photo, create a 3:4 vertical and horizontal cross-section image. The top and bottom two images are vertically aligned and full-color, with the same composition, proportions, and original light colors preserved.
+
+The lower half is re-drawn with a botanical line technique, focusing on the most recognizable outline and posture, using sparse and delicate lines to convey the transitions and overlaps. The background is omitted, leaving only a few details that can explain the environment. Three to four colors are extracted from the photo, using off-white or light colors to paint the main body, and dark ink to outline the details.
+
+A slightly off-center low-saturation solid color circle is placed behind the main body, covering part of the circle, allowing the branches, folds, or other recognizable outlines to naturally extend beyond the circle. Warm white background is applied around the edges, avoiding thick painting, gradient, dense lines, noise, decorative edges, or three-dimensional shadows.
+
+In the clean white space at the lower right corner of the entire work, two lines of small text are arranged horizontally, aligned to the right. On the right side, at least 5% of the image width is left, and at the bottom, at least 3% of the image height is left. The first line uses the main subject, posture, or scene of the photo as the basis, and writes a short and specific English title, presented in an elegant and easy-to-read diagonal line. Each line is named separately. The second line uses a smaller, unlined font, and each character is printed in
+
+full
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [GPT Image 2.6 work by @architectburak](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+
+[@architectburak](https://x.com/architectburak/status/2131151912800035051)
+
+[![GPT Image 2.6 work by @architectburak](https://www.sandbase.ai/lab/media/prompts/blobs/a9f018ed506fb3c7fd1b179570cd3c86b6f68e1005e66f2599e98657de03e302.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+[![GPT Image 2.6 work by @architectburak](https://www.sandbase.ai/lab/media/prompts/blobs/12ae212282e8ed1960ab18c794cb12a243bf53eb5abf765f7255616937a1b0af.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+[![GPT Image 2.6 work by @architectburak](https://www.sandbase.ai/lab/media/prompts/blobs/3c34473021ec38612889573ba8e625223228709a22a7ae718a40e1ba2fa0a500.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+[![GPT Image 2.6 work by @architectburak](https://www.sandbase.ai/lab/media/prompts/blobs/df97c79f53689946b039d16c953b3ab999289ec87935f094982a01d299bbd7d2.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131151912800035051-body-prompt)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @Alyssa4aicreate](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131181395523358921-body-prompt)
+
+[@Alyssa4aicreate](https://x.com/Alyssa4aicreate/status/2131181395523358921)
+
+[![Image prompt by @Alyssa4aicreate](https://www.sandbase.ai/lab/media/prompts/blobs/27d3a5ca45af8e0ab799f927e8e6c660d7c1090bf10306b2fc59cc0fc12b5010.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131181395523358921-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Create a 9:16 vertical conceptual art poster titled "STILL WARM", combining surreal still-life photography with vintage editorial typography.
+
+Turn one feeling, comfort that outlasts the cold, into a visual metaphor built from familiar objects and an unexpected physical relationship: a hand-knitted forest-green wool mitten lies open on a warm ivory surface, cradling a perfectly round snowball that has not melted at all, while a thin ribbon of steam rises from the mitten's cuff as if the mitten were a cup of something hot. Beside it, a cranberry-red enamel mug sits empty and upside down, its job already taken over. The image should communicate its meaning even without text.
+
+Corner text: COLD OUTSIDE / WARM WITHIN
+Caption: "Some warmth doesn't need a fire."
+
+Art direction: oversized high-contrast Didone serif for the title, paired with flowing vintage copperplate calligraphy in cranberry red for the caption. Let the typography overlap and tuck behind the objects through natural occlusion and meaningful spatial relationships.
+
+Use realistic studio photography, authentic wool fibres and granular snow texture, soft directional window light, natural shadows, subtle analog film grain and generous negative space on a warm ivory background, with forest green and cranberry red as the only accent colours.
+
+The result should feel like a collectible conceptual art poster. One single image, never a collage or multi-panel layout. No people, no hands, no logos, no watermarks.
+
+—
+
+Inspired by Larus Canus
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131220425548197937)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1a3f982fae8e32222ff0d7ff267a5e270eba20b7af305164a777c267d0f30523.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/69ec7188ebfc62c69ab27f26701cbff6274126d5e2741a6db87b6e9560bd967f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/72c5f5371faeed8da7b509ee9dc8c84d2ca3bbff2fae02b3b628eb97090cfe6f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/626467948ba6aa11318f99469d9d6df32d8d92cff1b13bc97e87d0d670e4cf98.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6c2569fd0cd9642a17269dee2d60e3240c7a5573f4fc638206bd8a2270e809bf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1811cc33c7682db0bf919a3a894170830d33ce98f0c83c43f40ebcf92e024894.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3f69c612c659fd2b7fe96ef2a15866960017245b685487e912eae3a67bbf86cf.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/91db222dee6379f0f82ba80d77fb10a03c27638e13947390d92cad6f4968f906.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e047fb99da14b205b74ce3bd430cfc93507d1452908796f53e33a27fcd4136b6.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131220425548197937-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Apple 2026 最新全產品線 × Steve Jobs × Jony Ive × Emotional Design 感性設計 × Translucent Material 半透明材質 × Apple 官網級產品攝影。
+
+假設喬布斯與強尼・艾維一直共同領導 Apple 的產品創新與設計團隊，延續兩人對科技、人文、美感及使用體驗的探索，重新演繹 2026 年 Apple 最新全系列產品。
+
+每張獨立抽取一款 Apple 最新已正式發布的硬體產品、原廠配件或產品組合，將 iPhone 18 Pro 與 iPhone Duo 納入本批創作範圍，批次內主體不重複。
+
+以 Apple 官網展示的最新一代產品為設計基礎，準確保留其標誌性外形、機身比例、物理結構及核心功能，在此基礎上自由探索具有原創性的材質、細節與功能創新。
+
+從初代 iMac、iBook、iPod 等經典產品中提取鮮活而富有親和力的色彩、半透明材質及感性設計語言，結合當代精密製造工藝，形成符合現代 Apple 產品美學的全新設計。
+
+依據產品的功能及結構，合理結合有色半透明聚碳酸酯、玻璃、精密金屬與其他適合的工業材料。透過半透明外層若隱若現地呈現內部金屬結構與精密部件，使色彩具有真實的材料厚度、透光層次及細膩質感，保留合理的結構強度與製造邏輯。
+
+以真實量產級工業設計原型的商業棚拍方式呈現，利用大型柔光光源、自然反射、接觸陰影及準確的材質光學效果，展現接近 Apple 官網實物攝影的視覺質感，避免廉價透明塑膠感、過度晶瑩剔透、人工發光及明顯的 3D 渲染感。
+
+以產品本身為絕對視覺核心，根據產品特徵自由選擇最具表現力的展示角度、構圖、配色與背景。
+
+採用 Apple 官方網站的極簡視覺語言與 San Francisco 字體風格，統一在畫面上方中央配置小型單色 Apple Logo，依背景明暗選用黑色或白色。
+
+畫面文案僅保留三個層級：正式產品名稱為最大字級；依產品核心特點創作一句簡短、巧妙且具有 Apple 廣告風格的英文宣傳語，字級次之；「Hello Again.」作為最低調的系列標語，以最小字級呈現。
+
+整體保持克制、精密、自然、富有情感的 Apple 品牌美學，呈現一款具有真實上市可能性的當代產品。
+
+嚴格 4:5 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=9
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131243318336196980)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/689ee7c7afd2d76c61dbfba37cb8784397db85dc173b1d11a43f895bea6b68bd.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/4265a8aea010955f9265b5043c51c195ebb91e699cccf3848d65ac185fc5211b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/755048feeb60ef80b0c19d4787462bea5843621475a75143a3563d0c38ee2964.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f1746a3a72404889fa8720cd2fc2300dfa00587076a769265eaca827b2730440.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/0c3d23667242915c473d76653b85c7cecc017e6124d28e81e5478606aa762c02.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/72d2bd21850781af2484231f852ad693c233884446497f585188d1fcdd0cfa44.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131243318336196980-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+植物標本 × Cyanotype 植物藍曬 × Kirigami 立體剪紙 × Shadow Art 投影藝術 × 粗刀木刻。
+
+創作一件由同一張藝術紙構成的超現實混合媒材作品。
+
+每張獨立抽取一種具有鮮明輪廓的植物，結合其自然生長形態與象徵意義，自由構思一個具有詩意或趣味反差的視覺故事。
+
+在紙面以粗刀木刻構建簡潔的地景、建築或微型人物活動，保留粗獷刀痕、大面積墨塊及手工印壓質感。
+
+將植物的一部分沿自然輪廓鏤切並折起，使原本平面的植物形態從紙面生長為具有真實厚度、彎曲結構及空間高度的立體剪紙。
+
+以定向光線使立體植物在紙面投下清晰的真實陰影，並讓陰影與預先形成的植物藍曬輪廓精準銜接，使實體紙雕、自然投影及深藍色植物印相形成一個連續的視覺形態。
+
+巧妙安排木刻人物或微型景物與三種植物形態產生空間互動，使紙雕的高度、投影的延伸及藍曬的輪廓共同推動故事發展。
+
+自由選擇植物、剪紙結構、光線方向、配色與構圖，探索平面圖像、立體實體及光影之間的視覺轉換。
+
+以高精度藝術品攝影呈現紙張纖維、切割邊緣、自然折痕及可信的實體投影，保持極簡構圖與充足留白。
+
+9:16 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131272553893413282)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/52b16d0a60d9f28ab5cae77d82462e9617fd78d411b8c389211a503a214c7647.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/990f7f0d42a389c37bcb8750c6d764ffae52644e50a863271b7e9a1c40564fd4.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a9df2dd35d74c86d6ff582e1b8d554bfd8394f5b9b9e9667b36509696564eadc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c858905dde4fd1183e04d6f37c769a9ba7a32fd332797869a6b240bdaf2f6cdc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/aa1410a7a04bc8968aa76b43fcfaa8a4addc9bd20f3f0cec3f30dfa48206e5e4.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/9449083cc30aa700eceb85b8664f2d0720dfb911d7657d9e186801717886fa10.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3dd1d725ce1b5341bcfbcbb7f04d94d4c80d527d99d28ebbb08ef5374c60419b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/f05da46629e3c273536448a5ebfc59aa17ef7871e46363037ec0d0c3ac8c885a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/0360df1c5ef818ba1116830e9d9171b5abb1e4a55f66b50eaf5fcdb53f9f9d4f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/cbf60e01bc6e6c504ceceb18d03367b7f7f8d14c3d429858b837b6bb9d5e2dfc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3c31b7ec31e4889b3cac6c783fd8ed255a6adac4ef35570d4fa6eef028d67872.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1d5d8afd1adf4a73a36a577b3646c0d39090c86204078a34857ac34210a139a4.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131272553893413282-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+大宋女子百態 × 宋代服飾考據 × Cinematic Editorial Portrait × Integrated Editorial Typography。
+
+依序呈現十位不同身份的成年宋代女性：皇后、妃嬪、命婦、官宦千金、富商家眷、歌伎、侍婢、市井婦人、農婦、比丘尼。
+
+參考宋代出土服飾、傳世人物畫與服飾禮制，依人物年代、身份及場合，還原相應的衣裝形制、面料、配色、紋樣、妝髮與首飾，突出不同身份的服飾差異。
+
+根據人物身份構思生動的生活片段，以自然動作展現衣裝廓形、垂墜與細節，捕捉女性無意識流露的神態與氣質。
+
+真實東方面孔，自然光影，細膩的皮膚與織物質感，融合宋畫構成美學的寫實電影人像攝影。
+
+以人物身份為主標題，標註畫面中實際可辨認的主要服飾名稱及各自的簡短形制特點。採用繁體中文，融合東方字體美學與高級雜誌資訊排版，字體、大小、疏密及位置依畫面構成自由變化，保持文字清晰、圖文對應及服飾細節的可讀性。
+
+場景、配色、姿態、景別、機位與排版各異。
+
+9:16 直式，逐張獨立單圖，左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=10
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131334850217156906)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c1b5fbf1678a0247a31fa686e1c92a8759d59f6ef1d7a22308b8d0c58ca4b47f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/849543cc8f4cd18fc3ae56e66d6f34ef64a0eb680efa2107751f4bd347417836.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e8160880419f05cd532984cdc901b5e39f0a09fea45346e79fbfcecf34c9e4b7.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/e38cb108854dd274b3faf3202a0e6a3a4aca62ec0d90d1410898d820b6377d22.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/1ebcf951410cf8d989e9f409f9c3ad61c24e667f18a16796c13027ae505a810c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/089d7614a5718c267716d01f734343318ef19cec1e1904ad2f5d2b5b354777c1.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/d5cfdc8eecd45766c615fad2a71517ada92a9e8ca75b5ed45fda80b3b72ee851.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/768d470a6727b28784c58d79e6c3352668a1da8ed0edbbd10ea7e67d56ab6e45.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/ff9a24c1ce8f527754c308fb56384785ddc4bdadb4a6d50da3f834b9092d6596.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/ebe25c852f8dcb7fd3cde28d2eaefeb6413516698d371b6f3101e0d12dbc9266.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/dfcc4046cc52cd4c6b7a2e4278322f28c8ce031a94c17a63d8347c7b17781f89.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/248d62c71fbde58e3a6c4361d97d01c73f34d01e607971251ccd872cb382993a.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131334850217156906-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+中國歷代名妓 × 極簡宋式美學 × Editorial Portrait Photography 雜誌人像攝影 × 性格化書法構圖 × 無意識女性魅力。
+
+每張獨立抽取一位中國歷史上有文獻記載的真實名妓，以成年時期進行藝術演繹，批次內人物不重複。
+
+依據人物所處時代的女性審美、服飾形制、妝髮、身份、性格、才情及人生經歷，塑造具有個人辨識度的五官、體態與氣質。
+
+結合人物性格及歷史背景，自由構思具有生活氣息的私密情境，營造曖昧、慵懶而含蓄香豔的氛圍。
+
+依人物特徵，自由捕捉成年女性自然流露的獨特魅力，透過五官神態、眼神、微表情、肌膚、體態、古典衣裝及自然肢體語言形成性格反差。保留真實肌膚紋理、自然碎髮、衣料垂墜與動態褶皺，避免刻意擺拍及媚態。
+
+以極簡宋式美學的清雅設色、簡素陳設、疏密關係、虛實留白及空間秩序組織畫面，保留人物所處時代的服飾與妝髮特徵。
+
+融合高級 Editorial 人像攝影，自由設計機位、景別、光影、色彩及敘事瞬間。真實攝影質感，乾淨色面，柔和明暗，克制修飾，低噪點。
+
+將人物姓名以性格化書法大字融入畫面構圖，依人物性格、才情及人生境遇，自由變化書體、筆勢、字形、墨色、大小及疏密。
+
+主文字整體尺度約占畫面長邊的三分之一至二分之一，以細仿宋小字呈現人物朝代、歷史身份及有可靠文獻依據的代表性詩詞或人物評語。
+
+依人物姿態、視線、衣裝輪廓、光影及空間留白，自由設計文字位置、排列方向與字級關係，使人物、書法與負空間共同構成具有古典文學氣韻與現代雜誌設計美感的視覺作品。
+
+2:3 直式，逐張獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=12
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131384346611466362)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/a78edef9285865e957a145745ec91d3f7622cb18d977dd5ead39b5b49f63846b.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/fda21a4c32be89db4294d185750f8fa16936ef99d5d617b2e1ead6c42a33308f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/382f21b27ca5bc778e80382fd0cc8b735f2475d8845759ddc3304626e9d43f60.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/28942c086f6b7818144903d5ba9bd2572d70e7a6f8e6a6d3c67a827370cc1bfc.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/fe774261d1aa48ef87c546a1c1799c10725b0ccf7ac4458f0aed7c173a336164.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/fe859d032ca66cb106d2c47e9ccb7b851c2051e8abbe5cdf8ec9c760c9a4467f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131384346611466362-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+動漫遊戲女角色 × 1980s OVA 八十年代動畫美學 × Sunjeong Manhwa 韓國純情漫畫 × Ligne Claire 歐洲清線漫畫 × Swiss Style 瑞士國際主義平面設計。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，批次內角色不重複，保留原作標誌性的五官、髮型、身材特徵及人物氣質。
+
+融合八十年代手繪動畫富有張力的人物造型與色塊光影、韓國純情漫畫細膩的女性神態與優美人體曲線，以及歐洲清線漫畫乾淨、流暢而富有辨識度的輪廓線條。
+
+根據角色自身的性格、能力、衣裝、代表色及故事背景，自由構思人物姿態、視角、構圖與視覺創意。
+
+將角色自身的象徵意象提煉為具有獨特辨識度的平面圖形，運用瑞士國際主義平面設計的構成秩序、非對稱平衡與負空間，使人物輪廓、色塊、圖形及留白形成統一的視覺語言。
+
+保持純粹的二維動漫美感，精緻而克制的細節表現，乾淨的色彩與線條，富有藝術感、設計感及視覺衝擊力的構圖，適度留白，畫面疏密有序，具有獨立藝術作品的完成度。
+
+2:3 直式，每張獨立構思、獨立生成、獨立單圖呈現。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+## [Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+
+[@DeepBlueX0](https://x.com/DeepBlueX0/status/2131423244553183599)
+
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/6c828a53ac911944f2081fae19d1f1dd8e0edf9fc666fcb6307b8ebe9b7d17ec.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/7be34013e7c0287e16f1df4eacc6f6e58cdb3976de91dfb192842497ab617e3f.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/c334e64942ef2bcc4ad689029f1594c23883eb8a3a9fee8d0c1e589215b808ad.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+[![Image prompt by @DeepBlueX0](https://www.sandbase.ai/lab/media/prompts/blobs/3574d2358584306c33099877e734ad7be69996600ef099032239dade3dacef7c.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131423244553183599-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+動漫遊戲女角色 × 3D Cel Rendering 三維賽璐璐渲染 × Single-line Drawing 單線插畫。
+
+每張獨立抽取一位不同的成年動漫遊戲女性角色，保留原作核心辨識特徵。
+
+以簡潔的三維賽璐璐渲染呈現人物，結合角色自身的外貌、衣裝、專屬道具及能力，自由構思二維線描與三維實體相互轉化的視覺創意。
+
+運用一根連續且不間斷的線條構成角色相關形態，使同一形態從純粹的平面線描逐漸展開為色面，獲得厚度、體積與立體光影，再自然收束為平面線描。
+
+未實體化的部分僅保留線條與背景留白，實體化的部分呈現完整的三維賽璐璐質感，使線描與立體形態共同構成不可分割的完整畫面。
+
+根據角色特徵自由設計轉化位置、人物動作、構圖、視角及整體配色，突出形態轉化產生的超現實視覺錯覺。
+
+簡潔色面，適度負空間，避免發光描邊及裝飾性環繞線條。
+
+2:3 直式，逐張獨立單圖。
+左下深藍小圓點，後接白色極細體 DeepBlue。
+n=6
+```
+
+## [GPT Image 2.6 work by @kimmonismus](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131426309981282776-body-prompt)
+
+[@kimmonismus](https://x.com/kimmonismus/status/2131426309981282776)
+
+[![GPT Image 2.6 work by @kimmonismus](https://www.sandbase.ai/lab/media/prompts/blobs/71e4538d2a8990194792c4c3d05182d2aafa0ebe3897915d783fb229c133beaa.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131426309981282776-body-prompt)
+[![GPT Image 2.6 work by @kimmonismus](https://www.sandbase.ai/lab/media/prompts/blobs/d6f325fdcde7d4991e7a88f097692b95ab58ffdc211390d0ade2caac1532af41.jpg)](https://www.sandbase.ai/lab/prompts/gpt-image-2-6/2131426309981282776-body-prompt)
+
+Automatically indexed: the author showed a GPT Image 2.6 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
 
 ## Contributing and rights
 
